@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "products": [
   {
    "id": "optimum-nutrition__micronized-creatine-powder-unflavoured-100-g-bfcm",
@@ -226,7 +226,7 @@
      "price": 6999,
      "compareAt": 8509,
      "pricePerKg": 3086,
-     "available": true,
+     "available": false,
      "url": "https://www.optimumnutrition.co.in/products/bsn-syntha-6-protein-powder-5-lbs-2-27-kg-chocolate-milkshake-ultra-premium-protein-matrix-whey-protein-micellar-casein-for-muscle-recovery-copy?variant=68357040570594"
     }
    ]
@@ -343,29 +343,6 @@
      "pricePerKg": null,
      "available": true,
      "url": "https://www.optimumnutrition.co.in/products/optimum-nutrition-gold-standard-100-whey-vanilla-ice-cream-pack-of-5-single-serve-sachets-wgs?variant=48267256234210"
-    }
-   ]
-  },
-  {
-   "id": "optimum-nutrition__performance-whey-protein-powder-1kg-chocolate-milkshake-wgs-1",
-   "slug": "optimum-nutrition-performance-whey-protein-powder-1kg-chocolate-milkshake-wgs-1",
-   "store": "optimum-nutrition",
-   "storeName": "Optimum Nutrition India",
-   "brand": "Optimum Nutrition",
-   "brandSlug": "optimum-nutrition",
-   "title": "Performance Whey Protein Powder 1Kg (Chocolate Milkshake)",
-   "category": "whey-protein",
-   "image": "https://cdn.shopify.com/s/files/1/0738/8649/9042/files/748927071320_1_5ed99bc6-4ee5-4524-b46c-558db6c88dd4.jpg?v=1756964077",
-   "url": "https://www.optimumnutrition.co.in/products/performance-whey-protein-powder-1kg-chocolate-milkshake-wgs-1",
-   "variants": [
-    {
-     "label": "1 kg",
-     "kg": 1,
-     "price": 3019,
-     "compareAt": 3109,
-     "pricePerKg": 3019,
-     "available": true,
-     "url": "https://www.optimumnutrition.co.in/products/performance-whey-protein-powder-1kg-chocolate-milkshake-wgs-1?variant=48315293466850"
     }
    ]
   },
@@ -3222,6 +3199,75 @@
    ]
   },
   {
+   "id": "beastlife__performance-fermented-yeast-protein-with-ultrasorb-tech-blueberry-1-kg",
+   "slug": "beastlife-performance-fermented-yeast-protein-with-ultrasorb-tech-blueberry-1-kg",
+   "store": "beastlife",
+   "storeName": "Beastlife",
+   "brand": "Beastlife",
+   "brandSlug": "beastlife",
+   "title": "Performance Fermented Yeast Protein with Ultrasorb Tech | Blueberry| 1 kg",
+   "category": "other",
+   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/Splash_444d883d-3fec-40c0-b9d8-a27d89e9656d.png?v=1795687816",
+   "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-blueberry-1-kg",
+   "variants": [
+    {
+     "label": "1 kg",
+     "kg": 1,
+     "price": 1799,
+     "compareAt": 2999,
+     "pricePerKg": 1799,
+     "available": true,
+     "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-blueberry-1-kg?variant=51887107014873"
+    }
+   ]
+  },
+  {
+   "id": "beastlife__pro-concentrate-whey-protein-with-ultrasorb-tech-mango-500g",
+   "slug": "beastlife-pro-concentrate-whey-protein-with-ultrasorb-tech-mango-500g",
+   "store": "beastlife",
+   "storeName": "Beastlife",
+   "brand": "Beastlife",
+   "brandSlug": "beastlife",
+   "title": "Pro Concentrate Whey Protein with Ultrasorb Tech | Mango | 500g",
+   "category": "whey-protein",
+   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/Splash_2.png?v=1795884509",
+   "url": "https://beastlife.in/products/pro-concentrate-whey-protein-with-ultrasorb-tech-mango-500g",
+   "variants": [
+    {
+     "label": "0.5 kg",
+     "kg": 0.5,
+     "price": 2999,
+     "compareAt": 5999,
+     "pricePerKg": 5998,
+     "available": true,
+     "url": "https://beastlife.in/products/pro-concentrate-whey-protein-with-ultrasorb-tech-mango-500g?variant=51887601352921"
+    }
+   ]
+  },
+  {
+   "id": "beastlife__pro-concentrate-whey-protein-with-ultrasorb-tech-cookies-cream-500g",
+   "slug": "beastlife-pro-concentrate-whey-protein-with-ultrasorb-tech-cookies-cream-500g",
+   "store": "beastlife",
+   "storeName": "Beastlife",
+   "brand": "Beastlife",
+   "brandSlug": "beastlife",
+   "title": "Pro Concentrate Whey Protein with Ultrasorb Tech | Cookies & Cream | 500g",
+   "category": "whey-protein",
+   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/Splash_63937820-c821-41c7-9a55-1c054386db53.png?v=1795884400",
+   "url": "https://beastlife.in/products/pro-concentrate-whey-protein-with-ultrasorb-tech-cookies-cream-500g",
+   "variants": [
+    {
+     "label": "0.5 kg",
+     "kg": 0.5,
+     "price": 2999,
+     "compareAt": 5999,
+     "pricePerKg": 5998,
+     "available": true,
+     "url": "https://beastlife.in/products/pro-concentrate-whey-protein-with-ultrasorb-tech-cookies-cream-500g?variant=51887233597657"
+    }
+   ]
+  },
+  {
    "id": "beastlife__beastlife-steel-shaker-700-ml",
    "slug": "beastlife-beastlife-steel-shaker-700-ml",
    "store": "beastlife",
@@ -3506,7 +3552,7 @@
    "brandSlug": "beastlife",
    "title": "Pro Concentrate Whey Protein with Ultrasorb Tech | Malai Kulfi | 500g",
    "category": "whey-protein",
-   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/5_03f06082-b7dd-4a2e-b583-da974e552204.png?v=1795691175",
+   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/Splash_3.png?v=1795884564",
    "url": "https://beastlife.in/products/pro-concentrate-whey-protein-with-ultrasorb-tech-malai-kulfi-500g",
    "variants": [
     {
@@ -3529,7 +3575,7 @@
    "brandSlug": "beastlife",
    "title": "Pro Concentrate Whey Protein with Ultrasorb Tech | Strawberry | 500g",
    "category": "whey-protein",
-   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/5_188116a8-6271-441b-9552-a08f33a4a732.png?v=1795691972",
+   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/Splash_5.png?v=1795884700",
    "url": "https://beastlife.in/products/pro-concentrate-whey-protein-with-ultrasorb-tech-strawberry-500g",
    "variants": [
     {
@@ -3552,7 +3598,7 @@
    "brandSlug": "beastlife",
    "title": "Pro Concentrate Whey Protein with Ultrasorb Tech | Rich Chocolate | 500g",
    "category": "whey-protein",
-   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/5_3bd765f1-eaf0-4372-9fec-e7bd19aed285.png?v=1795690283",
+   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/Splash_1.png?v=1795884453",
    "url": "https://beastlife.in/products/pro-concentrate-whey-protein-with-ultrasorb-tech-rich-chocolate-500g",
    "variants": [
     {
@@ -3659,29 +3705,6 @@
    ]
   },
   {
-   "id": "beastlife__beastlife-gym-towel-gift",
-   "slug": "beastlife-beastlife-gym-towel-gift",
-   "store": "beastlife",
-   "storeName": "Beastlife",
-   "brand": "Beastlife",
-   "brandSlug": "beastlife",
-   "title": "BeastLife Gym Towel - GIFT",
-   "category": "other",
-   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/Towel-6_packof1.jpg?v=1754661416",
-   "url": "https://beastlife.in/products/beastlife-gym-towel-gift",
-   "variants": [
-    {
-     "label": "Standard",
-     "kg": null,
-     "price": 283,
-     "compareAt": 299,
-     "pricePerKg": null,
-     "available": true,
-     "url": "https://beastlife.in/products/beastlife-gym-towel-gift?variant=51620406853849"
-    }
-   ]
-  },
-  {
    "id": "beastlife__beastlife-lift-wrist-band-gift",
    "slug": "beastlife-beastlife-lift-wrist-band-gift",
    "store": "beastlife",
@@ -3765,9 +3788,9 @@
     {
      "label": "4 kg",
      "kg": 4,
-     "price": 3200,
+     "price": 2499,
      "compareAt": 6999,
-     "pricePerKg": 800,
+     "pricePerKg": 625,
      "available": true,
      "url": "https://beastlife.in/products/anabolic-mass-gainer-belgian-chocolate-4kg-with-creatine-monohydrate-unflavoured-50g?variant=50890871636185"
     }
@@ -6684,7 +6707,7 @@
      "price": 1473,
      "compareAt": 1599,
      "pricePerKg": null,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/testo-booster-capsules-90n?variant=47539900809433"
     }
    ]
@@ -8409,7 +8432,7 @@
      "price": 860,
      "compareAt": 933,
      "pricePerKg": null,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/testo-booster-capsules-60n?variant=46745578504409"
     }
    ]
@@ -9343,7 +9366,7 @@
    "brandSlug": "beastlife",
    "title": "3X Strength Veg omega 3 6 9 | 60 N",
    "category": "other",
-   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/OmegaIngrediient.png?v=1795775586",
+   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/OmegaIngrediient_4bb6ee03-24cc-4c6d-b2e2-4f0ba92b6a87.png?v=1795934023",
    "url": "https://beastlife.in/products/3x-strength-veg-omega-3-6-9-flaxseed-oil-60n",
    "variants": [
     {
@@ -9366,7 +9389,7 @@
    "brandSlug": "beastlife",
    "title": "3X Strength Veg omega 3 6 9 | 30N",
    "category": "other",
-   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/flaxseed_oil_30.jpg?v=1760616656",
+   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/Omega_Ingrediient_30n.png?v=1795933707",
    "url": "https://beastlife.in/products/3x-strength-veg-omega-3-6-9-flaxseed-oil-30n",
    "variants": [
     {
@@ -11505,7 +11528,7 @@
    "brandSlug": "neverold",
    "title": "NVROLD Signature Oversized Tee",
    "category": "other",
-   "image": "https://cdn.shopify.com/s/files/1/2857/5536/files/DSC03877_3a6eb337-e2ca-4e01-94a1-379152fd7c1b.jpg?v=1794429303",
+   "image": "https://cdn.shopify.com/s/files/1/2857/5536/files/DSC03877_ab62d551-dff4-42ff-a4f2-c671d52c9ebb_2.jpg?v=1795856886",
    "url": "https://rippedupnutrition.com/products/nvrold-signature-oversized-tee",
    "variants": [
     {
@@ -15009,7 +15032,7 @@
      "price": 8999,
      "compareAt": 14999,
      "pricePerKg": 4972,
-     "available": false,
+     "available": true,
      "url": "https://rippedupnutrition.com/products/whey-protein-isolate-core-series?variant=44159848513676"
     },
     {
@@ -15018,7 +15041,7 @@
      "price": 17099,
      "compareAt": 29998,
      "pricePerKg": 4723,
-     "available": false,
+     "available": true,
      "url": "https://rippedupnutrition.com/products/whey-protein-isolate-core-series?variant=39709287219340"
     },
     {

@@ -1,6 +1,29 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "products": [
+  {
+   "id": "optimum-nutrition__gold-standard-100-isolate-whey-protein-powder-2-lbs-930-g-chocolate-blend-for-ultra-fast-absorption",
+   "slug": "optimum-nutrition-gold-standard-100-isolate-whey-protein-powder-2-lbs-930-g-chocolate-blend-for-ultra-fast-absorption",
+   "store": "optimum-nutrition",
+   "storeName": "Optimum Nutrition India",
+   "brand": "Optimum Nutrition",
+   "brandSlug": "optimum-nutrition",
+   "title": "Gold Standard 100% Isolate Whey Protein Powder - 2lbs/930g (Chocolate Bliss), 25g protein, Hydrolysed and Whey Protein Isolate blend",
+   "category": "whey-protein",
+   "image": "https://cdn.shopify.com/s/files/1/0738/8649/9042/files/748927073409_1_2454fb6b-9df5-466f-a188-24054579966e.jpg?v=1790063193",
+   "url": "https://www.optimumnutrition.co.in/products/gold-standard-100-isolate-whey-protein-powder-2-lbs-930-g-chocolate-blend-for-ultra-fast-absorption",
+   "variants": [
+    {
+     "label": "0.907 kg",
+     "kg": 0.907,
+     "price": 8399,
+     "compareAt": 11999,
+     "pricePerKg": 9258,
+     "available": true,
+     "url": "https://www.optimumnutrition.co.in/products/gold-standard-100-isolate-whey-protein-powder-2-lbs-930-g-chocolate-blend-for-ultra-fast-absorption?variant=48252587376866"
+    }
+   ]
+  },
   {
    "id": "optimum-nutrition__micronized-creatine-powder-unflavoured-100-g-bfcm",
    "slug": "optimum-nutrition-micronized-creatine-powder-unflavoured-100-g-bfcm",
@@ -209,29 +232,6 @@
    ]
   },
   {
-   "id": "optimum-nutrition__bsn-syntha-6-protein-powder-5-lbs-2-27-kg-chocolate-milkshake-ultra-premium-protein-matrix-whey-protein-micellar-casein-for-muscle-recovery-copy",
-   "slug": "optimum-nutrition-bsn-syntha-6-protein-powder-5-lbs-2-27-kg-chocolate-milkshake-ultra-premium-protein-matrix-whey-protein-micellar-casein-for-muscle-recovery-copy",
-   "store": "optimum-nutrition",
-   "storeName": "Optimum Nutrition India",
-   "brand": "BSN",
-   "brandSlug": "bsn",
-   "title": "BSN Syntha 6 Protein Powder - 5 lbs, 2.27 kg (Chocolate Milkshake), Ultra Premium Protein Matrix (Whey Protein, Micellar Casein), for Muscle Recovery.",
-   "category": "whey-protein",
-   "image": "https://cdn.shopify.com/s/files/1/0738/8649/9042/files/PSLH7N6CECYC6FPB_1_1b3058be-be8a-44f6-aaf9-dc7d8dc919e4.jpg?v=1779947080",
-   "url": "https://www.optimumnutrition.co.in/products/bsn-syntha-6-protein-powder-5-lbs-2-27-kg-chocolate-milkshake-ultra-premium-protein-matrix-whey-protein-micellar-casein-for-muscle-recovery-copy",
-   "variants": [
-    {
-     "label": "2.268 kg",
-     "kg": 2.268,
-     "price": 6999,
-     "compareAt": 8509,
-     "pricePerKg": 3086,
-     "available": false,
-     "url": "https://www.optimumnutrition.co.in/products/bsn-syntha-6-protein-powder-5-lbs-2-27-kg-chocolate-milkshake-ultra-premium-protein-matrix-whey-protein-micellar-casein-for-muscle-recovery-copy?variant=68357040570594"
-    }
-   ]
-  },
-  {
    "id": "optimum-nutrition__optimum-nutrition-on-gold-standard-pre-workout-142-5g-15-single-serve-packs-fruit-punch-flavor-for-energy-focus-power-endurance-performance-copy",
    "slug": "optimum-nutrition-optimum-nutrition-on-gold-standard-pre-workout-142-5g-15-single-serve-packs-fruit-punch-flavor-for-energy-focus-power-endurance-performance-copy",
    "store": "optimum-nutrition",
@@ -251,29 +251,6 @@
      "pricePerKg": 4428,
      "available": true,
      "url": "https://www.optimumnutrition.co.in/products/optimum-nutrition-on-gold-standard-pre-workout-142-5g-15-single-serve-packs-fruit-punch-flavor-for-energy-focus-power-endurance-performance-copy?variant=68356430102754"
-    }
-   ]
-  },
-  {
-   "id": "optimum-nutrition__gold-standard-100-whey-protein-powder-vanilla-ice-cream-2-lbs",
-   "slug": "optimum-nutrition-gold-standard-100-whey-protein-powder-vanilla-ice-cream-2-lbs",
-   "store": "optimum-nutrition",
-   "storeName": "Optimum Nutrition India",
-   "brand": "Optimum Nutrition",
-   "brandSlug": "optimum-nutrition",
-   "title": "Gold Standard 100% Whey Protein Powder | Vanilla Ice Cream | 2 lbs",
-   "category": "whey-protein",
-   "image": "https://cdn.shopify.com/s/files/1/0738/8649/9042/files/1118947_1_0d12eadf-5d89-4047-b8bf-cd016c35724d.webp?v=1763957919",
-   "url": "https://www.optimumnutrition.co.in/products/gold-standard-100-whey-protein-powder-vanilla-ice-cream-2-lbs",
-   "variants": [
-    {
-     "label": "0.907 kg",
-     "kg": 0.907,
-     "price": 3779,
-     "compareAt": 3779,
-     "pricePerKg": 4166,
-     "available": false,
-     "url": "https://www.optimumnutrition.co.in/products/gold-standard-100-whey-protein-powder-vanilla-ice-cream-2-lbs?variant=47574798368994"
     }
    ]
   },
@@ -3199,6 +3176,52 @@
    ]
   },
   {
+   "id": "beastlife__isorich-blend-whey-protein-with-ultrasorb-tech-chocolate-500-g",
+   "slug": "beastlife-isorich-blend-whey-protein-with-ultrasorb-tech-chocolate-500-g",
+   "store": "beastlife",
+   "storeName": "Beastlife",
+   "brand": "Beastlife",
+   "brandSlug": "beastlife",
+   "title": "Isorich Blend Whey Protein with Ultrasorb Tech | Chocolate | 500 g",
+   "category": "whey-protein",
+   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/Chocolate_-_Splash.png?v=1795770978",
+   "url": "https://beastlife.in/products/isorich-blend-whey-protein-with-ultrasorb-tech-chocolate-500-g",
+   "variants": [
+    {
+     "label": "0.5 kg",
+     "kg": 0.5,
+     "price": 2399,
+     "compareAt": 3999,
+     "pricePerKg": 4798,
+     "available": true,
+     "url": "https://beastlife.in/products/isorich-blend-whey-protein-with-ultrasorb-tech-chocolate-500-g?variant=51891956318425"
+    }
+   ]
+  },
+  {
+   "id": "beastlife__isorich-blend-whey-protein-with-ultrasorb-tech-vanilla-500-g",
+   "slug": "beastlife-isorich-blend-whey-protein-with-ultrasorb-tech-vanilla-500-g",
+   "store": "beastlife",
+   "storeName": "Beastlife",
+   "brand": "Beastlife",
+   "brandSlug": "beastlife",
+   "title": "Isorich Blend Whey Protein with Ultrasorb Tech | Vanilla | 500 g",
+   "category": "whey-protein",
+   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/Vanilla_-_Splash.png?v=1795771023",
+   "url": "https://beastlife.in/products/isorich-blend-whey-protein-with-ultrasorb-tech-vanilla-500-g",
+   "variants": [
+    {
+     "label": "0.5 kg",
+     "kg": 0.5,
+     "price": 2399,
+     "compareAt": 3999,
+     "pricePerKg": 4798,
+     "available": true,
+     "url": "https://beastlife.in/products/isorich-blend-whey-protein-with-ultrasorb-tech-vanilla-500-g?variant=51891957596377"
+    }
+   ]
+  },
+  {
    "id": "beastlife__performance-fermented-yeast-protein-with-ultrasorb-tech-blueberry-1-kg",
    "slug": "beastlife-performance-fermented-yeast-protein-with-ultrasorb-tech-blueberry-1-kg",
    "store": "beastlife",
@@ -3236,9 +3259,9 @@
     {
      "label": "0.5 kg",
      "kg": 0.5,
-     "price": 2999,
-     "compareAt": 5999,
-     "pricePerKg": 5998,
+     "price": 1899,
+     "compareAt": 2999,
+     "pricePerKg": 3798,
      "available": true,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-with-ultrasorb-tech-mango-500g?variant=51887601352921"
     }
@@ -3259,9 +3282,9 @@
     {
      "label": "0.5 kg",
      "kg": 0.5,
-     "price": 2999,
-     "compareAt": 5999,
-     "pricePerKg": 5998,
+     "price": 1899,
+     "compareAt": 2999,
+     "pricePerKg": 3798,
      "available": true,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-with-ultrasorb-tech-cookies-cream-500g?variant=51887233597657"
     }
@@ -3558,9 +3581,9 @@
     {
      "label": "0.5 kg",
      "kg": 0.5,
-     "price": 2999,
-     "compareAt": 5999,
-     "pricePerKg": 5998,
+     "price": 1899,
+     "compareAt": 2999,
+     "pricePerKg": 3798,
      "available": true,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-with-ultrasorb-tech-malai-kulfi-500g?variant=51887696969945"
     }
@@ -3581,9 +3604,9 @@
     {
      "label": "0.5 kg",
      "kg": 0.5,
-     "price": 2999,
-     "compareAt": 5999,
-     "pricePerKg": 5998,
+     "price": 1899,
+     "compareAt": 2999,
+     "pricePerKg": 3798,
      "available": true,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-with-ultrasorb-tech-strawberry-500g?variant=51887808217305"
     }
@@ -3604,9 +3627,9 @@
     {
      "label": "0.5 kg",
      "kg": 0.5,
-     "price": 2999,
-     "compareAt": 5999,
-     "pricePerKg": 5998,
+     "price": 1899,
+     "compareAt": 2999,
+     "pricePerKg": 3798,
      "available": true,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-with-ultrasorb-tech-rich-chocolate-500g?variant=51887552889049"
     }
@@ -7581,7 +7604,7 @@
      "price": 449,
      "compareAt": 649,
      "pricePerKg": 561,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/beastlife-peanut-butter-crunchy-coffee-800g?variant=47347052478681"
     }
    ]
@@ -9364,7 +9387,7 @@
    "storeName": "Beastlife",
    "brand": "Beastlife",
    "brandSlug": "beastlife",
-   "title": "3X Strength Veg omega 3 6 9 | 60 N",
+   "title": "3X Strength Veg omega 3 6 7 & 9 | 60 N",
    "category": "other",
    "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/OmegaIngrediient_4bb6ee03-24cc-4c6d-b2e2-4f0ba92b6a87.png?v=1795934023",
    "url": "https://beastlife.in/products/3x-strength-veg-omega-3-6-9-flaxseed-oil-60n",
@@ -9387,7 +9410,7 @@
    "storeName": "Beastlife",
    "brand": "Beastlife",
    "brandSlug": "beastlife",
-   "title": "3X Strength Veg omega 3 6 9 | 30N",
+   "title": "3X Strength Veg omega 3 6 7 & 9 | 30N",
    "category": "other",
    "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/Omega_Ingrediient_30n.png?v=1795933707",
    "url": "https://beastlife.in/products/3x-strength-veg-omega-3-6-9-flaxseed-oil-30n",
@@ -12225,7 +12248,7 @@
      "price": 799,
      "compareAt": 1149,
      "pricePerKg": 7990,
-     "available": true,
+     "available": false,
      "url": "https://rippedupnutrition.com/products/nvrold-classic-rib-tank?variant=62682402881676"
     },
     {
@@ -13830,7 +13853,7 @@
      "price": 949,
      "compareAt": 1599,
      "pricePerKg": 47450,
-     "available": true,
+     "available": false,
      "url": "https://rippedupnutrition.com/products/pure-himalayan-shilajit-gold-resin?variant=42303785861260"
     }
    ]

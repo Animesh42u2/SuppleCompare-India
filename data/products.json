@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "products": [
   {
    "id": "optimum-nutrition__gold-standard-100-isolate-whey-protein-powder-2-lbs-930-g-chocolate-blend-for-ultra-fast-absorption",
@@ -324,29 +324,6 @@
    ]
   },
   {
-   "id": "optimum-nutrition__gold-standard-100-whey-protein-powder-vanilla-ice-cream-5-lbs-wgs",
-   "slug": "optimum-nutrition-gold-standard-100-whey-protein-powder-vanilla-ice-cream-5-lbs-wgs",
-   "store": "optimum-nutrition",
-   "storeName": "Optimum Nutrition India",
-   "brand": "Optimum Nutrition",
-   "brandSlug": "optimum-nutrition",
-   "title": "Gold Standard 100% Whey Protein Powder | Vanilla Ice Cream | 5 lbs",
-   "category": "whey-protein",
-   "image": "https://cdn.shopify.com/s/files/1/0738/8649/9042/files/1118910_1_af26fc31-6747-4679-8e5f-00dc04b9aecd.webp?v=1759920832",
-   "url": "https://www.optimumnutrition.co.in/products/gold-standard-100-whey-protein-powder-vanilla-ice-cream-5-lbs-wgs",
-   "variants": [
-    {
-     "label": "2.268 kg",
-     "kg": 2.268,
-     "price": 9849,
-     "compareAt": 9849,
-     "pricePerKg": 4343,
-     "available": true,
-     "url": "https://www.optimumnutrition.co.in/products/gold-standard-100-whey-protein-powder-vanilla-ice-cream-5-lbs-wgs?variant=48266992615650"
-    }
-   ]
-  },
-  {
    "id": "optimum-nutrition__serious-mass-weight-gainer-vanilla-flavour-1kg-wgs-1",
    "slug": "optimum-nutrition-serious-mass-weight-gainer-vanilla-flavour-1kg-wgs-1",
    "store": "optimum-nutrition",
@@ -412,29 +389,6 @@
      "pricePerKg": 6184,
      "available": true,
      "url": "https://www.optimumnutrition.co.in/products/gold-standard-100-whey-protein-powder-double-rich-chocolate-152-g-wgs-1?variant=48315221377250"
-    }
-   ]
-  },
-  {
-   "id": "optimum-nutrition__gold-standard-100-whey-protein-powder-double-rich-chocolate-1-7-kg-wgs",
-   "slug": "optimum-nutrition-gold-standard-100-whey-protein-powder-double-rich-chocolate-1-7-kg-wgs",
-   "store": "optimum-nutrition",
-   "storeName": "Optimum Nutrition India",
-   "brand": "Optimum Nutrition",
-   "brandSlug": "optimum-nutrition",
-   "title": "Gold Standard 100% Whey Protein Powder | Double Rich Chocolate | 1.7 kg",
-   "category": "whey-protein",
-   "image": "https://cdn.shopify.com/s/files/1/0738/8649/9042/files/748927068344_1.jpg?v=1771583182",
-   "url": "https://www.optimumnutrition.co.in/products/gold-standard-100-whey-protein-powder-double-rich-chocolate-1-7-kg-wgs",
-   "variants": [
-    {
-     "label": "1.7 kg",
-     "kg": 1.7,
-     "price": 7649,
-     "compareAt": 7649,
-     "pricePerKg": 4499,
-     "available": true,
-     "url": "https://www.optimumnutrition.co.in/products/gold-standard-100-whey-protein-powder-double-rich-chocolate-1-7-kg-wgs?variant=48264089665762"
     }
    ]
   },
@@ -591,7 +545,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1358,
+     "price": 1298,
      "compareAt": 1807,
      "pricePerKg": null,
      "available": true,
@@ -614,9 +568,9 @@
     {
      "label": "0.25 kg",
      "kg": 0.25,
-     "price": 1924,
+     "price": 1798,
      "compareAt": 2466,
-     "pricePerKg": 7696,
+     "pricePerKg": 7192,
      "available": true,
      "url": "https://www.optimumnutrition.co.in/products/opti-men-advanced-multivitamins-for-men-60-tablets-micronized-creatine-powder-250g-citrus-orange?variant=67706640335074"
     }
@@ -637,9 +591,9 @@
     {
      "label": "0.25 kg",
      "kg": 0.25,
-     "price": 1924,
+     "price": 1798,
      "compareAt": 2906,
-     "pricePerKg": 7696,
+     "pricePerKg": 7192,
      "available": true,
      "url": "https://www.optimumnutrition.co.in/products/1170383_1118952_combo?variant=67706315473122"
     }
@@ -660,7 +614,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1558,
+     "price": 1498,
      "compareAt": 2093,
      "pricePerKg": null,
      "available": true,
@@ -1212,9 +1166,9 @@
     {
      "label": "0.907 kg",
      "kg": 0.907,
-     "price": 5749,
+     "price": 5079,
      "compareAt": 5749,
-     "pricePerKg": 6337,
+     "pricePerKg": 5599,
      "available": true,
      "url": "https://www.optimumnutrition.co.in/products/unflavored-optimum-nutrition-on-gold-standard-100-whey-protein-powder-2-lb-907-g?variant=47294699340002"
     }
@@ -2708,7 +2662,7 @@
      "label": "Standard",
      "kg": null,
      "price": 559,
-     "compareAt": 666,
+     "compareAt": 849,
      "pricePerKg": null,
      "available": true,
      "url": "https://www.optimumnutrition.co.in/products/optimum-nutrition-on-fish-oil-60-capsules-1000-mg-fish-oil-180-mg-epa-120mg-dha?variant=46675884802274"
@@ -3176,6 +3130,29 @@
    ]
   },
   {
+   "id": "beastlife__beastlife-eye-mask-copy",
+   "slug": "beastlife-beastlife-eye-mask-copy",
+   "store": "beastlife",
+   "storeName": "Beastlife",
+   "brand": "Beastlife",
+   "brandSlug": "beastlife",
+   "title": "BeastLife Eye Mask - Gift",
+   "category": "other",
+   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/gt_eye_mask.png?v=1796129979",
+   "url": "https://beastlife.in/products/beastlife-eye-mask-copy",
+   "variants": [
+    {
+     "label": "Standard",
+     "kg": null,
+     "price": 236,
+     "compareAt": 249,
+     "pricePerKg": null,
+     "available": true,
+     "url": "https://beastlife.in/products/beastlife-eye-mask-copy?variant=52015414706393"
+    }
+   ]
+  },
+  {
    "id": "beastlife__isorich-blend-whey-protein-with-ultrasorb-tech-chocolate-500-g",
    "slug": "beastlife-isorich-blend-whey-protein-with-ultrasorb-tech-chocolate-500-g",
    "store": "beastlife",
@@ -3446,7 +3423,7 @@
      "price": 999,
      "compareAt": 1799,
      "pricePerKg": 1998,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/super-micronized-creatine-monohydrate-500-g-copy?variant=51917962838233"
     }
    ]
@@ -4481,7 +4458,7 @@
      "price": 7999,
      "compareAt": 14999,
      "pricePerKg": 1333,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-chocolate-6-kg?variant=48484456497369"
     }
    ]
@@ -6339,7 +6316,7 @@
      "price": 1498,
      "compareAt": 1799,
      "pricePerKg": 2996,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/creatine-monohydrate-unflavoured-500g-plastic-shaker-red?variant=47770969538777"
     }
    ]
@@ -6742,9 +6719,9 @@
    "storeName": "Beastlife",
    "brand": "Beastlife",
    "brandSlug": "beastlife",
-   "title": "3X Strength Veg omega 3 6 9 | 45 Day Pack",
+   "title": "3X Strength Veg omega 3 6 7 & 9 | 45 Day Pack",
    "category": "other",
-   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/Omega-3_6_9Flaxseedoilomegacapsules30_3_c3075b5d-a3e7-450b-96b1-cd6d4427c286.png?v=1767527321",
+   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/Omega-3_6_9_Flaxseed_oil_omega_capsules_30___3_1.png?v=1796038221",
    "url": "https://beastlife.in/products/3x-strength-veg-omega-3-6-9-90n",
    "variants": [
     {
@@ -6914,7 +6891,7 @@
      "price": 999,
      "compareAt": 1799,
      "pricePerKg": 1998,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/super-micronized-creatine-monohydrate-500g?variant=47657807970521"
     }
    ]
@@ -8386,7 +8363,7 @@
      "price": 491,
      "compareAt": 533,
      "pricePerKg": null,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/testo-booster-capsules-30n?variant=46745567658201"
     }
    ]
@@ -8432,7 +8409,7 @@
      "price": 491,
      "compareAt": 533,
      "pricePerKg": null,
-     "available": false,
+     "available": true,
      "url": "https://beastlife.in/products/himalayan-shilajit-capsules-30n?variant=46745582829785"
     }
    ]
@@ -12158,7 +12135,7 @@
      "price": 799,
      "compareAt": 1149,
      "pricePerKg": 7990,
-     "available": true,
+     "available": false,
      "url": "https://rippedupnutrition.com/products/nvrold-classic-rib-tank?variant=62682402619532"
     },
     {
@@ -12203,7 +12180,7 @@
      "price": 799,
      "compareAt": 1149,
      "pricePerKg": 7990,
-     "available": true,
+     "available": false,
      "url": "https://rippedupnutrition.com/products/nvrold-classic-rib-tank?variant=62682402750604"
     },
     {

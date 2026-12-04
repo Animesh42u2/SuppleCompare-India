@@ -1,6 +1,52 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-04",
  "products": [
+  {
+   "id": "optimum-nutrition__gold-standard-100-whey-protein-powder-double-rich-chocolate-5-lbs-bfcm",
+   "slug": "optimum-nutrition-gold-standard-100-whey-protein-powder-double-rich-chocolate-5-lbs-bfcm",
+   "store": "optimum-nutrition",
+   "storeName": "Optimum Nutrition India",
+   "brand": "Optimum Nutrition",
+   "brandSlug": "optimum-nutrition",
+   "title": "Gold Standard 100% Whey Protein Powder | Double Rich Chocolate | 5 lbs",
+   "category": "whey-protein",
+   "image": "https://cdn.shopify.com/s/files/1/0738/8649/9042/files/748927065732_1_d73795fe-ef01-4c1c-abfc-c6eabf5656e6.jpg?v=1773298006",
+   "url": "https://www.optimumnutrition.co.in/products/gold-standard-100-whey-protein-powder-double-rich-chocolate-5-lbs-bfcm",
+   "variants": [
+    {
+     "label": "2.268 kg",
+     "kg": 2.268,
+     "price": 11329,
+     "compareAt": 11329,
+     "pricePerKg": 4995,
+     "available": true,
+     "url": "https://www.optimumnutrition.co.in/products/gold-standard-100-whey-protein-powder-double-rich-chocolate-5-lbs-bfcm?variant=68356108583138"
+    }
+   ]
+  },
+  {
+   "id": "optimum-nutrition__gold-standard-100-whey-protein-907-g-2-lbs-double-rich-chocolate-bfcm",
+   "slug": "optimum-nutrition-gold-standard-100-whey-protein-907-g-2-lbs-double-rich-chocolate-bfcm",
+   "store": "optimum-nutrition",
+   "storeName": "Optimum Nutrition India",
+   "brand": "Optimum Nutrition",
+   "brandSlug": "optimum-nutrition",
+   "title": "Gold Standard 100% Whey Protein | 907 g (2 lbs) | Double Rich Chocolate",
+   "category": "whey-protein",
+   "image": "https://cdn.shopify.com/s/files/1/0738/8649/9042/files/748927065725_1_872e2270-f183-4b16-9679-60f0c2cab58e.jpg?v=1791372160",
+   "url": "https://www.optimumnutrition.co.in/products/gold-standard-100-whey-protein-907-g-2-lbs-double-rich-chocolate-bfcm",
+   "variants": [
+    {
+     "label": "0.907 kg",
+     "kg": 0.907,
+     "price": 5079,
+     "compareAt": 5079,
+     "pricePerKg": 5600,
+     "available": true,
+     "url": "https://www.optimumnutrition.co.in/products/gold-standard-100-whey-protein-907-g-2-lbs-double-rich-chocolate-bfcm?variant=68356032757986"
+    }
+   ]
+  },
   {
    "id": "optimum-nutrition__gold-standard-100-isolate-whey-protein-powder-2-lbs-930-g-chocolate-blend-for-ultra-fast-absorption",
    "slug": "optimum-nutrition-gold-standard-100-isolate-whey-protein-powder-2-lbs-930-g-chocolate-blend-for-ultra-fast-absorption",
@@ -251,29 +297,6 @@
      "pricePerKg": 4428,
      "available": true,
      "url": "https://www.optimumnutrition.co.in/products/optimum-nutrition-on-gold-standard-pre-workout-142-5g-15-single-serve-packs-fruit-punch-flavor-for-energy-focus-power-endurance-performance-copy?variant=68356430102754"
-    }
-   ]
-  },
-  {
-   "id": "optimum-nutrition__unflavoured-optimum-nutrition-on-gold-standard-100-whey-protein-powder-2-lb-907-g-wgs",
-   "slug": "optimum-nutrition-unflavoured-optimum-nutrition-on-gold-standard-100-whey-protein-powder-2-lb-907-g-wgs",
-   "store": "optimum-nutrition",
-   "storeName": "Optimum Nutrition India",
-   "brand": "Optimum Nutrition",
-   "brandSlug": "optimum-nutrition",
-   "title": "Unflavoured Optimum Nutrition (ON) Gold Standard 100% Whey Protein Powder - 2 lb, 907 g",
-   "category": "whey-protein",
-   "image": "https://cdn.shopify.com/s/files/1/0738/8649/9042/files/748927072457_1_0ac342c8-c0e1-48f9-b9b8-857e132a4e3e.jpg?v=1782188875",
-   "url": "https://www.optimumnutrition.co.in/products/unflavoured-optimum-nutrition-on-gold-standard-100-whey-protein-powder-2-lb-907-g-wgs",
-   "variants": [
-    {
-     "label": "0.907 kg",
-     "kg": 0.907,
-     "price": 4999,
-     "compareAt": 4999,
-     "pricePerKg": 5510,
-     "available": true,
-     "url": "https://www.optimumnutrition.co.in/products/unflavoured-optimum-nutrition-on-gold-standard-100-whey-protein-powder-2-lb-907-g-wgs?variant=48266944413922"
     }
    ]
   },
@@ -1560,7 +1583,7 @@
      "price": 6759,
      "compareAt": 6759,
      "pricePerKg": 3380,
-     "available": true,
+     "available": false,
      "url": "https://www.optimumnutrition.co.in/products/optimum-nutrition-on-performance-whey-protein-powder-24g-protein-2kg-chocolate-milkshake-ultra-filtered-and-concentrated-all-whey-protein?variant=46820096082146"
     }
    ]
@@ -3121,9 +3144,9 @@
     {
      "label": "0.5 kg",
      "kg": 0.5,
-     "price": 2399,
+     "price": 2799,
      "compareAt": 3999,
-     "pricePerKg": 4798,
+     "pricePerKg": 5598,
      "available": true,
      "url": "https://beastlife.in/products/isorich-blend-whey-protein-with-ultrasorb-tech-chocolate-500-g?variant=51891956318425"
     }
@@ -3144,9 +3167,9 @@
     {
      "label": "0.5 kg",
      "kg": 0.5,
-     "price": 2399,
+     "price": 2799,
      "compareAt": 3999,
-     "pricePerKg": 4798,
+     "pricePerKg": 5598,
      "available": true,
      "url": "https://beastlife.in/products/isorich-blend-whey-protein-with-ultrasorb-tech-vanilla-500-g?variant=51891957596377"
     }
@@ -3167,9 +3190,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 1799,
+     "price": 2199,
      "compareAt": 2999,
-     "pricePerKg": 1799,
+     "pricePerKg": 2199,
      "available": true,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-blueberry-1-kg?variant=51887107014873"
     }
@@ -3190,9 +3213,9 @@
     {
      "label": "0.5 kg",
      "kg": 0.5,
-     "price": 1899,
+     "price": 2299,
      "compareAt": 2999,
-     "pricePerKg": 3798,
+     "pricePerKg": 4598,
      "available": true,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-with-ultrasorb-tech-mango-500g?variant=51887601352921"
     }
@@ -3213,9 +3236,9 @@
     {
      "label": "0.5 kg",
      "kg": 0.5,
-     "price": 1899,
+     "price": 2299,
      "compareAt": 2999,
-     "pricePerKg": 3798,
+     "pricePerKg": 4598,
      "available": true,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-with-ultrasorb-tech-cookies-cream-500g?variant=51887233597657"
     }
@@ -3236,7 +3259,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1052,
+     "price": 999,
      "compareAt": 1499,
      "pricePerKg": null,
      "available": true,
@@ -3328,9 +3351,9 @@
     {
      "label": "0.5 kg",
      "kg": 0.5,
-     "price": 499,
+     "price": 799,
      "compareAt": 1601,
-     "pricePerKg": 998,
+     "pricePerKg": 1598,
      "available": true,
      "url": "https://beastlife.in/products/roti-protein-mix-roti-2-0-500-g-copy?variant=51917968244953"
     }
@@ -3351,9 +3374,9 @@
     {
      "label": "0.319 kg",
      "kg": 0.319,
-     "price": 799,
+     "price": 699,
      "compareAt": 1423,
-     "pricePerKg": 2505,
+     "pricePerKg": 2191,
      "available": true,
      "url": "https://beastlife.in/products/creatine-monohydrate-peach-319-g-copy?variant=51917965131993"
     }
@@ -3374,9 +3397,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 3239,
+     "price": 2999,
      "compareAt": 3599,
-     "pricePerKg": 3239,
+     "pricePerKg": 2999,
      "available": true,
      "url": "https://beastlife.in/products/performance-whey-protein-blend-cold-coffee-1kg?variant=48324490952921"
     }
@@ -3397,9 +3420,9 @@
     {
      "label": "4 kg",
      "kg": 4,
-     "price": 11699,
+     "price": 9999,
      "compareAt": 12999,
-     "pricePerKg": 2925,
+     "pricePerKg": 2500,
      "available": true,
      "url": "https://beastlife.in/products/performance-yeast-whey-protein-blend-cold-coffee-4kg?variant=51201382285529"
     }
@@ -3420,9 +3443,9 @@
     {
      "label": "2 kg",
      "kg": 2,
-     "price": 6119,
+     "price": 5999,
      "compareAt": 6799,
-     "pricePerKg": 3060,
+     "pricePerKg": 3000,
      "available": true,
      "url": "https://beastlife.in/products/performance-yeast-whey-protein-blend-cold-coffee-2kg?variant=51201298858201"
     }
@@ -3443,9 +3466,9 @@
     {
      "label": "4 kg",
      "kg": 4,
-     "price": 11699,
+     "price": 9999,
      "compareAt": 12999,
-     "pricePerKg": 2925,
+     "pricePerKg": 2500,
      "available": true,
      "url": "https://beastlife.in/products/performance-yeast-whey-protein-blend-chocolate-4kg?variant=51201239613657"
     }
@@ -3466,9 +3489,9 @@
     {
      "label": "2 kg",
      "kg": 2,
-     "price": 6119,
+     "price": 5999,
      "compareAt": 6799,
-     "pricePerKg": 3060,
+     "pricePerKg": 3000,
      "available": true,
      "url": "https://beastlife.in/products/performance-yeast-whey-protein-blend-chocolate-2kg?variant=51197453172953"
     }
@@ -3489,9 +3512,9 @@
     {
      "label": "0.5 kg",
      "kg": 0.5,
-     "price": 1899,
+     "price": 2299,
      "compareAt": 2999,
-     "pricePerKg": 3798,
+     "pricePerKg": 4598,
      "available": true,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-with-ultrasorb-tech-malai-kulfi-500g?variant=51887696969945"
     }
@@ -3512,9 +3535,9 @@
     {
      "label": "0.5 kg",
      "kg": 0.5,
-     "price": 1899,
+     "price": 2299,
      "compareAt": 2999,
-     "pricePerKg": 3798,
+     "pricePerKg": 4598,
      "available": true,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-with-ultrasorb-tech-strawberry-500g?variant=51887808217305"
     }
@@ -3535,9 +3558,9 @@
     {
      "label": "0.5 kg",
      "kg": 0.5,
-     "price": 1899,
+     "price": 2299,
      "compareAt": 2999,
-     "pricePerKg": 3798,
+     "pricePerKg": 4598,
      "available": true,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-with-ultrasorb-tech-rich-chocolate-500g?variant=51887552889049"
     }
@@ -3742,9 +3765,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 1799,
+     "price": 2199,
      "compareAt": 2999,
-     "pricePerKg": 1799,
+     "pricePerKg": 2199,
      "available": false,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-vanilla-1-kg?variant=49042037702873"
     }
@@ -3765,9 +3788,9 @@
     {
      "label": "0.5 kg",
      "kg": 0.5,
-     "price": 1999,
+     "price": 2199,
      "compareAt": 2999,
-     "pricePerKg": 3998,
+     "pricePerKg": 4398,
      "available": true,
      "url": "https://beastlife.in/products/pre-digested-hydrolyzed-pea-protein-lemon-lime-flavour-500g?variant=50513688625369"
     }
@@ -3788,9 +3811,9 @@
     {
      "label": "0.5 kg",
      "kg": 0.5,
-     "price": 1999,
+     "price": 2199,
      "compareAt": 2999,
-     "pricePerKg": 3998,
+     "pricePerKg": 4398,
      "available": true,
      "url": "https://beastlife.in/products/pre-digested-hydrolyzed-pea-protein-mango-flavour-500g?variant=50513694064857"
     }
@@ -3811,9 +3834,9 @@
     {
      "label": "2 kg",
      "kg": 2,
-     "price": 3199,
+     "price": 3999,
      "compareAt": 5799,
-     "pricePerKg": 1600,
+     "pricePerKg": 2000,
      "available": true,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-mango-2-kg?variant=50525649961177"
     }
@@ -3834,9 +3857,9 @@
     {
      "label": "0.21 kg",
      "kg": 0.21,
-     "price": 799,
+     "price": 899,
      "compareAt": 1499,
-     "pricePerKg": 3805,
+     "pricePerKg": 4281,
      "available": true,
      "url": "https://beastlife.in/products/pre-workout-fruit-punch-210g?variant=49183584223449"
     }
@@ -3903,9 +3926,9 @@
     {
      "label": "2.5 kg",
      "kg": 2.5,
-     "price": 1899,
+     "price": 1999,
      "compareAt": 4399,
-     "pricePerKg": 760,
+     "pricePerKg": 800,
      "available": true,
      "url": "https://beastlife.in/products/anabolic-mass-gainer-with-ultrasorb-tech-no-maltodextrin-butterscotch-2-5kg?variant=48787420446937"
     }
@@ -3926,9 +3949,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 999,
+     "price": 1099,
      "compareAt": 1999,
-     "pricePerKg": 999,
+     "pricePerKg": 1099,
      "available": true,
      "url": "https://beastlife.in/products/anabolic-mass-gainer-with-ultrasorb-tech-no-maltodextrin-butterscotch-1-kg?variant=48783916400857"
     }
@@ -3949,7 +3972,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 921,
+     "price": 799,
      "compareAt": 999,
      "pricePerKg": null,
      "available": true,
@@ -3972,9 +3995,9 @@
     {
      "label": "0.1 kg",
      "kg": 0.1,
-     "price": 999,
+     "price": 1098,
      "compareAt": 1698,
-     "pricePerKg": 9990,
+     "pricePerKg": 10980,
      "available": true,
      "url": "https://beastlife.in/products/combo-pack-creatine-nano-400-unflavoured-100-g-preworkout-fruit-punch-105-g?variant=49256506327257"
     }
@@ -3995,9 +4018,9 @@
     {
      "label": "0.105 kg",
      "kg": 0.105,
-     "price": 999,
+     "price": 1313,
      "compareAt": 2053,
-     "pricePerKg": 9514,
+     "pricePerKg": 12505,
      "available": true,
      "url": "https://beastlife.in/products/pre-workout-fruit-punch-105g-creatine-monohydrate-shikanji-125g-shaker-neon-500ml?variant=49084684402905"
     }
@@ -4041,9 +4064,9 @@
     {
      "label": "2 kg",
      "kg": 2,
-     "price": 3748,
+     "price": 4699,
      "compareAt": 7132,
-     "pricePerKg": 1874,
+     "pricePerKg": 2350,
      "available": true,
      "url": "https://beastlife.in/products/performance-protein-cold-coffee-2kg-creatine-monohydrate-unflavoured-249g?variant=49016736121049"
     }
@@ -4064,9 +4087,9 @@
     {
      "label": "0.105 kg",
      "kg": 0.105,
-     "price": 699,
+     "price": 998,
      "compareAt": 1548,
-     "pricePerKg": 6657,
+     "pricePerKg": 9505,
      "available": true,
      "url": "https://beastlife.in/products/pre-workout-fruit-punch-105g-creatine-monohydrate-unflavoured-100g?variant=49028120871129"
     }
@@ -4087,9 +4110,9 @@
     {
      "label": "0.105 kg",
      "kg": 0.105,
-     "price": 699,
+     "price": 814,
      "compareAt": 1298,
-     "pricePerKg": 6657,
+     "pricePerKg": 7752,
      "available": true,
      "url": "https://beastlife.in/products/pre-workout-fruit-punch-105g-neon-shaker-450ml?variant=49028120707289"
     }
@@ -4110,9 +4133,9 @@
     {
      "label": "0.105 kg",
      "kg": 0.105,
-     "price": 799,
+     "price": 998,
      "compareAt": 1648,
-     "pricePerKg": 7610,
+     "pricePerKg": 9505,
      "available": true,
      "url": "https://beastlife.in/products/pre-workout-fruit-punch-105g-creatine-monohydrate-shikanji-125g?variant=49028118020313"
     }
@@ -4156,7 +4179,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1999,
+     "price": 2499,
      "compareAt": 2499,
      "pricePerKg": null,
      "available": true,
@@ -4202,7 +4225,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 599,
+     "price": 631,
      "compareAt": 799,
      "pricePerKg": null,
      "available": true,
@@ -4225,7 +4248,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 236,
+     "price": 249,
      "compareAt": 249,
      "pricePerKg": null,
      "available": true,
@@ -4271,9 +4294,9 @@
     {
      "label": "2.5 kg",
      "kg": 2.5,
-     "price": 1899,
+     "price": 1999,
      "compareAt": 3914,
-     "pricePerKg": 760,
+     "pricePerKg": 800,
      "available": true,
      "url": "https://beastlife.in/products/anabolic-mass-gainer-with-ultrasorb-tech-no-maltodextrin-cookies-cream-2-5kg?variant=48787427164377"
     }
@@ -4294,9 +4317,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 999,
+     "price": 1099,
      "compareAt": 1778,
-     "pricePerKg": 999,
+     "pricePerKg": 1099,
      "available": true,
      "url": "https://beastlife.in/products/anabolic-mass-gainer-with-ultrasorb-tech-no-maltodextrin-cookies-cream-1-kg?variant=48787427131609"
     }
@@ -4317,9 +4340,9 @@
     {
      "label": "0.031 kg",
      "kg": 0.031,
-     "price": 150,
+     "price": 159,
      "compareAt": 159,
-     "pricePerKg": 4777,
+     "pricePerKg": 5064,
      "available": false,
      "url": "https://beastlife.in/products/pro-whey-protein-travel-pack-sachet-mango-31-4-g-30-days-self-life?variant=48791969562841"
     }
@@ -4340,7 +4363,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 549,
+     "price": 1199,
      "compareAt": 1199,
      "pricePerKg": null,
      "available": false,
@@ -4363,7 +4386,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 758,
+     "price": 799,
      "compareAt": 799,
      "pricePerKg": null,
      "available": true,
@@ -4386,9 +4409,9 @@
     {
      "label": "6 kg",
      "kg": 6,
-     "price": 7999,
+     "price": 9599,
      "compareAt": 14999,
-     "pricePerKg": 1333,
+     "pricePerKg": 1600,
      "available": true,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-chocolate-6-kg?variant=48484456497369"
     }
@@ -4418,8 +4441,8 @@
     {
      "label": "L",
      "kg": null,
-     "price": 799,
-     "compareAt": 999,
+     "price": 1497,
+     "compareAt": 2265,
      "pricePerKg": null,
      "available": true,
      "url": "https://beastlife.in/products/knee-support-pair?variant=48732745203929"
@@ -4427,8 +4450,8 @@
     {
      "label": "XL",
      "kg": null,
-     "price": 799,
-     "compareAt": 999,
+     "price": 1497,
+     "compareAt": 2265,
      "pricePerKg": null,
      "available": false,
      "url": "https://beastlife.in/products/knee-support-pair?variant=48732745236697"
@@ -4450,7 +4473,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1883,
+     "price": 1577,
      "compareAt": 2043,
      "pricePerKg": null,
      "available": false,
@@ -4473,9 +4496,9 @@
     {
      "label": "6 kg",
      "kg": 6,
-     "price": 7999,
+     "price": 8999,
      "compareAt": 15999,
-     "pricePerKg": 1333,
+     "pricePerKg": 1500,
      "available": true,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-cold-coffee-6-kg?variant=48484456464601"
     }
@@ -4519,9 +4542,9 @@
     {
      "label": "2.5 kg",
      "kg": 2.5,
-     "price": 1899,
+     "price": 1999,
      "compareAt": 3499,
-     "pricePerKg": 760,
+     "pricePerKg": 800,
      "available": true,
      "url": "https://beastlife.in/products/anabolic-mass-gainer-with-ultrasorb-tech-no-maltodextrin-malai-kulfi-2-5-kg?variant=48494774649049"
     }
@@ -4542,7 +4565,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1999,
+     "price": 2499,
      "compareAt": 2499,
      "pricePerKg": null,
      "available": true,
@@ -4565,9 +4588,9 @@
     {
      "label": "0.115 kg",
      "kg": 0.115,
-     "price": 1348,
+     "price": 1124,
      "compareAt": 1698,
-     "pricePerKg": 11722,
+     "pricePerKg": 9774,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-shikanji-115g-preworkout-sex-on-the-beach-105g?variant=48588483756249"
     }
@@ -4588,9 +4611,9 @@
     {
      "label": "0.305 kg",
      "kg": 0.305,
-     "price": 3898,
+     "price": 3198,
      "compareAt": 5913,
-     "pricePerKg": 12780,
+     "pricePerKg": 10485,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-shikanji-305g-anabolic-mass-gainer-2-5kg-belgian-chocolate?variant=48588475498713"
     }
@@ -4611,9 +4634,9 @@
     {
      "label": "0.25 kg",
      "kg": 0.25,
-     "price": 3898,
+     "price": 3198,
      "compareAt": 5913,
-     "pricePerKg": 15592,
+     "pricePerKg": 12792,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-unflavoured-250g-anabolic-mass-gainer-2-5kg-belgian-chocolate?variant=48588467372249"
     }
@@ -4634,9 +4657,9 @@
     {
      "label": "0.115 kg",
      "kg": 0.115,
-     "price": 1898,
+     "price": 1598,
      "compareAt": 2678,
-     "pricePerKg": 16504,
+     "pricePerKg": 13896,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-shikanji-115g-anabolic-mass-gainer-1kg-belgian-chocolate?variant=48588458459353"
     }
@@ -4657,9 +4680,9 @@
     {
      "label": "0.1 kg",
      "kg": 0.1,
-     "price": 1898,
+     "price": 1598,
      "compareAt": 2678,
-     "pricePerKg": 18980,
+     "pricePerKg": 15980,
      "available": true,
      "url": "https://beastlife.in/products/creatine-nano-400-unflavoured-100g-anabolic-mass-gainer-1kg-belgian-chocolate?variant=48588454199513"
     }
@@ -4680,9 +4703,9 @@
     {
      "label": "0.305 kg",
      "kg": 0.305,
-     "price": 5198,
+     "price": 4899,
      "compareAt": 7798,
-     "pricePerKg": 17043,
+     "pricePerKg": 16062,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-shikanji-305-g-performance-protein-2kg-cold-coffee?variant=48588443549913"
     }
@@ -4703,9 +4726,9 @@
     {
      "label": "0.25 kg",
      "kg": 0.25,
-     "price": 5198,
+     "price": 4899,
      "compareAt": 7798,
-     "pricePerKg": 20792,
+     "pricePerKg": 19596,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-unflavoured-250g-performance-protein-2kg-cold-coffee?variant=48588439224537"
     }
@@ -4726,9 +4749,9 @@
     {
      "label": "0.115 kg",
      "kg": 0.115,
-     "price": 2698,
+     "price": 2799,
      "compareAt": 3898,
-     "pricePerKg": 23461,
+     "pricePerKg": 24339,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-shikanji-115g-performance-protein-1kg-cold-coffee?variant=48588431196377"
     }
@@ -4749,9 +4772,9 @@
     {
      "label": "0.1 kg",
      "kg": 0.1,
-     "price": 2698,
+     "price": 2799,
      "compareAt": 3898,
-     "pricePerKg": 26980,
+     "pricePerKg": 27990,
      "available": true,
      "url": "https://beastlife.in/products/creatine-nano-400-unflavoured-100g-performance-protein-1kg-cold-coffee?variant=48588425429209"
     }
@@ -4772,9 +4795,9 @@
     {
      "label": "0.305 kg",
      "kg": 0.305,
-     "price": 5198,
+     "price": 4899,
      "compareAt": 7198,
-     "pricePerKg": 17043,
+     "pricePerKg": 16062,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-shikanji-305-g-performance-protein-2kg-chocolate?variant=48588420874457"
     }
@@ -4795,9 +4818,9 @@
     {
      "label": "0.25 kg",
      "kg": 0.25,
-     "price": 5198,
+     "price": 4899,
      "compareAt": 7198,
-     "pricePerKg": 20792,
+     "pricePerKg": 19596,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-unflavoured-250g-performance-protein-2kg-chocolate?variant=48588415631577"
     }
@@ -4818,9 +4841,9 @@
     {
      "label": "0.115 kg",
      "kg": 0.115,
-     "price": 2698,
+     "price": 2799,
      "compareAt": 3568,
-     "pricePerKg": 23461,
+     "pricePerKg": 24339,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-shikanji-115g-performance-protein-1kg-chocolate?variant=48588411240665"
     }
@@ -4841,9 +4864,9 @@
     {
      "label": "0.1 kg",
      "kg": 0.1,
-     "price": 2698,
+     "price": 2799,
      "compareAt": 3568,
-     "pricePerKg": 26980,
+     "pricePerKg": 27990,
      "available": true,
      "url": "https://beastlife.in/products/creatine-nano-400-unflavoured-100g-performance-protein-1kg-chocolate?variant=48588407308505"
     }
@@ -4864,9 +4887,9 @@
     {
      "label": "0.115 kg",
      "kg": 0.115,
-     "price": 5398,
+     "price": 6399,
      "compareAt": 8898,
-     "pricePerKg": 46939,
+     "pricePerKg": 55643,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-shikanji-115g-isorich-blend-whey-protein-924g-rich-double-chocolate?variant=48588403867865"
     }
@@ -4887,9 +4910,9 @@
     {
      "label": "0.305 kg",
      "kg": 0.305,
-     "price": 9998,
+     "price": 11399,
      "compareAt": 17997,
-     "pricePerKg": 32780,
+     "pricePerKg": 37374,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-shikanji-305-g-isorich-blend-whey-protein-1-848kg-rich-double-chocolate?variant=48588399837401"
     }
@@ -4910,9 +4933,9 @@
     {
      "label": "0.115 kg",
      "kg": 0.115,
-     "price": 4398,
+     "price": 5399,
      "compareAt": 6898,
-     "pricePerKg": 38243,
+     "pricePerKg": 46948,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-shikanji-115g-pro-conc-whey-protein-924g-rich-chocolate?variant=48588395839705"
     }
@@ -4933,9 +4956,9 @@
     {
      "label": "0.305 kg",
      "kg": 0.305,
-     "price": 8298,
+     "price": 10399,
      "compareAt": 13997,
-     "pricePerKg": 27207,
+     "pricePerKg": 34095,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-shikanji-305-g-pro-concentrate-whey-protein-1-848kg-rich-chocolate?variant=48588393152729"
     }
@@ -4956,9 +4979,9 @@
     {
      "label": "0.115 kg",
      "kg": 0.115,
-     "price": 1348,
+     "price": 1098,
      "compareAt": 1698,
-     "pricePerKg": 11722,
+     "pricePerKg": 9548,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-tropical-tango-115g-preworkout-fruit-punch-105g?variant=48585495412953"
     }
@@ -4979,9 +5002,9 @@
     {
      "label": "0.1 kg",
      "kg": 0.1,
-     "price": 5398,
+     "price": 6399,
      "compareAt": 8898,
-     "pricePerKg": 53980,
+     "pricePerKg": 63990,
      "available": true,
      "url": "https://beastlife.in/products/creatine-nano-400-unflavoured-100g-isorich-blend-whey-protein-924g-rich-double-chocolate?variant=48585491153113"
     }
@@ -5002,9 +5025,9 @@
     {
      "label": "0.1 kg",
      "kg": 0.1,
-     "price": 4398,
+     "price": 5399,
      "compareAt": 6898,
-     "pricePerKg": 43980,
+     "pricePerKg": 53990,
      "available": true,
      "url": "https://beastlife.in/products/creatine-nano-400-unflavoured-100g-pro-concentrate-whey-protein-924g-rich-chocolate?variant=48585490432217"
     }
@@ -5025,9 +5048,9 @@
     {
      "label": "0.25 kg",
      "kg": 0.25,
-     "price": 8298,
+     "price": 10399,
      "compareAt": 13997,
-     "pricePerKg": 33192,
+     "pricePerKg": 41596,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-unflavoured-250g-pro-concentrate-whey-protein-1-848kg-rich-chocolate?variant=48585489907929"
     }
@@ -5048,7 +5071,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 699,
+     "price": 599,
      "compareAt": 799,
      "pricePerKg": null,
      "available": true,
@@ -5071,9 +5094,9 @@
     {
      "label": "0.305 kg",
      "kg": 0.305,
-     "price": 4597,
+     "price": 3597,
      "compareAt": 5997,
-     "pricePerKg": 15072,
+     "pricePerKg": 11793,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-shikanji-305g-creatine-nano-400-tropical-tango-305g-creatine-nano-400-blueberry-305g?variant=48575785861337"
     }
@@ -5117,9 +5140,9 @@
     {
      "label": "0.305 kg",
      "kg": 0.305,
-     "price": 599,
+     "price": 699,
      "compareAt": 1999,
-     "pricePerKg": 1964,
+     "pricePerKg": 2292,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-blueberry-305-gm?variant=48574718869721"
     }
@@ -5140,9 +5163,9 @@
     {
      "label": "0.305 kg",
      "kg": 0.305,
-     "price": 1199,
+     "price": 1699,
      "compareAt": 1999,
-     "pricePerKg": 3931,
+     "pricePerKg": 5570,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-shikanji-305-gm?variant=48574718804185"
     }
@@ -5163,9 +5186,9 @@
     {
      "label": "0.305 kg",
      "kg": 0.305,
-     "price": 1199,
+     "price": 699,
      "compareAt": 1999,
-     "pricePerKg": 3931,
+     "pricePerKg": 2292,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-tropical-tango-305-gm?variant=48574718673113"
     }
@@ -5186,9 +5209,9 @@
     {
      "label": "0.25 kg",
      "kg": 0.25,
-     "price": 1199,
+     "price": 999,
      "compareAt": 1999,
-     "pricePerKg": 4796,
+     "pricePerKg": 3996,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-250-gm?variant=48574600282329"
     }
@@ -5209,9 +5232,9 @@
     {
      "label": "0.115 kg",
      "kg": 0.115,
-     "price": 599,
+     "price": 699,
      "compareAt": 899,
-     "pricePerKg": 5209,
+     "pricePerKg": 6078,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-blueberry-115-gm?variant=48574608310489"
     }
@@ -5232,10 +5255,10 @@
     {
      "label": "0.115 kg",
      "kg": 0.115,
-     "price": 599,
+     "price": 699,
      "compareAt": 899,
-     "pricePerKg": 5209,
-     "available": false,
+     "pricePerKg": 6078,
+     "available": true,
      "url": "https://beastlife.in/products/creatine-nano-400-shikanji-115-gm?variant=48574608179417"
     }
    ]
@@ -5255,9 +5278,9 @@
     {
      "label": "0.115 kg",
      "kg": 0.115,
-     "price": 599,
+     "price": 699,
      "compareAt": 899,
-     "pricePerKg": 5209,
+     "pricePerKg": 6078,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-tropical-tango-115-gm?variant=48574604837081"
     }
@@ -5278,9 +5301,9 @@
     {
      "label": "0.1 kg",
      "kg": 0.1,
-     "price": 599,
+     "price": 699,
      "compareAt": 899,
-     "pricePerKg": 5990,
+     "pricePerKg": 6990,
      "available": true,
      "url": "https://beastlife.in/products/creatine-nano-400-100-gm?variant=48574494736601"
     }
@@ -5301,7 +5324,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1750,
+     "price": 1299,
      "compareAt": 1899,
      "pricePerKg": null,
      "available": true,
@@ -5324,7 +5347,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1750,
+     "price": 1299,
      "compareAt": 1899,
      "pricePerKg": null,
      "available": true,
@@ -5370,9 +5393,9 @@
     {
      "label": "0.105 kg",
      "kg": 0.105,
-     "price": 449,
+     "price": 549,
      "compareAt": 799,
-     "pricePerKg": 4276,
+     "pricePerKg": 5229,
      "available": true,
      "url": "https://beastlife.in/products/pre-workout-sex-on-the-beach-105g?variant=47752630501593"
     }
@@ -5393,9 +5416,9 @@
     {
      "label": "3.696 kg",
      "kg": 3.696,
-     "price": 14999,
+     "price": 16999,
      "compareAt": 31996,
-     "pricePerKg": 4058,
+     "pricePerKg": 4599,
      "available": true,
      "url": "https://beastlife.in/products/isorich-blend-whey-protein-with-ultrasorb-tech-3696g?variant=46654013538521"
     }
@@ -5416,9 +5439,9 @@
     {
      "label": "1.848 kg",
      "kg": 1.848,
-     "price": 6299,
+     "price": 7299,
      "compareAt": 11998,
-     "pricePerKg": 3409,
+     "pricePerKg": 3950,
      "available": true,
      "url": "https://beastlife.in/products/beast-life-pro-concentrate-whey-protein-with-ultrasorb-tech-1848gm-rich-chocolate?variant=45671655440601"
     }
@@ -5439,7 +5462,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 499,
+     "price": 699,
      "compareAt": 1499,
      "pricePerKg": null,
      "available": false,
@@ -5462,9 +5485,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 1799,
+     "price": 2199,
      "compareAt": 2999,
-     "pricePerKg": 1799,
+     "pricePerKg": 2199,
      "available": true,
      "url": "https://beastlife.in/products/performance-protein-rasmalai-flavour-1kg?variant=48453870485721"
     }
@@ -5485,9 +5508,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 1799,
+     "price": 2199,
      "compareAt": 2999,
-     "pricePerKg": 1799,
+     "pricePerKg": 2199,
      "available": true,
      "url": "https://beastlife.in/products/performance-protein-chocolate-mocha-flavour-1kg?variant=48453869600985"
     }
@@ -5508,9 +5531,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 1799,
+     "price": 2199,
      "compareAt": 2999,
-     "pricePerKg": 1799,
+     "pricePerKg": 2199,
      "available": false,
      "url": "https://beastlife.in/products/performance-protein-birthday-cake-flavour-1kg?variant=48453869207769"
     }
@@ -5531,9 +5554,9 @@
     {
      "label": "0.05 kg",
      "kg": 0.05,
-     "price": 1045,
+     "price": 799,
      "compareAt": 2543,
-     "pricePerKg": 20900,
+     "pricePerKg": 15980,
      "available": true,
      "url": "https://beastlife.in/products/creatine-combo-6-sachets-50g-each-500ml-shaker?variant=48394315497689"
     }
@@ -5554,9 +5577,9 @@
     {
      "label": "0.05 kg",
      "kg": 0.05,
-     "price": 995,
+     "price": 799,
      "compareAt": 2044,
-     "pricePerKg": 19900,
+     "pricePerKg": 15980,
      "available": true,
      "url": "https://beastlife.in/products/creatine-combo-6-sachets-50g-each?variant=48394307502297"
     }
@@ -5577,9 +5600,9 @@
     {
      "label": "2.5 kg",
      "kg": 2.5,
-     "price": 1899,
+     "price": 1999,
      "compareAt": 3914,
-     "pricePerKg": 760,
+     "pricePerKg": 800,
      "available": true,
      "url": "https://beastlife.in/products/anabolic-mass-gainer-2-5kg?variant=46124557074649"
     }
@@ -5600,7 +5623,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 7796,
+     "price": 7998,
      "compareAt": 13330,
      "pricePerKg": null,
      "available": true,
@@ -5623,9 +5646,9 @@
     {
      "label": "2 kg",
      "kg": 2,
-     "price": 3199,
+     "price": 3499,
      "compareAt": 5799,
-     "pricePerKg": 1600,
+     "pricePerKg": 1750,
      "available": true,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-2kg-cold-coffee?variant=47658022764761"
     }
@@ -5646,9 +5669,9 @@
     {
      "label": "4 kg",
      "kg": 4,
-     "price": 5999,
+     "price": 7199,
      "compareAt": 11399,
-     "pricePerKg": 1500,
+     "pricePerKg": 1800,
      "available": true,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-4kg-mango?variant=47598688174297"
     }
@@ -5669,9 +5692,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 3239,
+     "price": 2999,
      "compareAt": 3599,
-     "pricePerKg": 3239,
+     "pricePerKg": 2999,
      "available": true,
      "url": "https://beastlife.in/products/performance-whey-protein-blend-chocolate-1kg?variant=48324490920153"
     }
@@ -5692,10 +5715,10 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 599,
+     "price": 400,
      "compareAt": 649,
      "pricePerKg": null,
-     "available": false,
+     "available": true,
      "url": "https://beastlife.in/products/sleep-support-combo-melatonin-5-mg-with-valeriana-chamomile-30n-sleep-mask?variant=48253463101657"
     }
    ]
@@ -5715,7 +5738,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 884,
+     "price": 640,
      "compareAt": 960,
      "pricePerKg": null,
      "available": true,
@@ -5738,10 +5761,10 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1354,
+     "price": 1200,
      "compareAt": 1469,
      "pricePerKg": null,
-     "available": false,
+     "available": true,
      "url": "https://beastlife.in/products/sleep-support-combo-melatonin-5-mg-with-valeriana-chamomile-90n-sleep-mask?variant=48253433479385"
     }
    ]
@@ -5761,7 +5784,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 736,
+     "price": 498,
      "compareAt": 799,
      "pricePerKg": null,
      "available": true,
@@ -5784,7 +5807,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1473,
+     "price": 996,
      "compareAt": 1598,
      "pricePerKg": null,
      "available": true,
@@ -5807,7 +5830,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 2209,
+     "price": 1494,
      "compareAt": 2397,
      "pricePerKg": null,
      "available": true,
@@ -5830,9 +5853,9 @@
     {
      "label": "0.319 kg",
      "kg": 0.319,
-     "price": 599,
+     "price": 699,
      "compareAt": 1422,
-     "pricePerKg": 1878,
+     "pricePerKg": 2191,
      "available": true,
      "url": "https://beastlife.in/products/litchi-creatine-monohydrate-319g?variant=48216190124249"
     }
@@ -5853,9 +5876,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 1799,
+     "price": 2199,
      "compareAt": 2999,
-     "pricePerKg": 1799,
+     "pricePerKg": 2199,
      "available": true,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-1kg-thandai?variant=48018312757465"
     }
@@ -5876,7 +5899,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 2447,
+     "price": 2997,
      "compareAt": 3834,
      "pricePerKg": null,
      "available": true,
@@ -5899,7 +5922,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 2198,
+     "price": 2698,
      "compareAt": 3335,
      "pricePerKg": null,
      "available": true,
@@ -5922,7 +5945,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 2048,
+     "price": 2498,
      "compareAt": 3168,
      "pricePerKg": null,
      "available": true,
@@ -5945,9 +5968,9 @@
     {
      "label": "0.033 kg",
      "kg": 0.033,
-     "price": 150,
+     "price": 159,
      "compareAt": 159,
-     "pricePerKg": 4545,
+     "pricePerKg": 4818,
      "available": false,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-rich-chocolate-sachet-35g-copy?variant=48003408986329"
     }
@@ -5968,9 +5991,9 @@
     {
      "label": "0.035 kg",
      "kg": 0.035,
-     "price": 150,
+     "price": 159,
      "compareAt": 159,
-     "pricePerKg": 4286,
+     "pricePerKg": 4543,
      "available": false,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-rich-chocolate-sachet-35g?variant=47827509903577"
     }
@@ -5991,9 +6014,9 @@
     {
      "label": "0.031 kg",
      "kg": 0.031,
-     "price": 150,
+     "price": 159,
      "compareAt": 159,
-     "pricePerKg": 4777,
+     "pricePerKg": 5064,
      "available": false,
      "url": "https://beastlife.in/products/pro-whey-protein-mango-travel-pack-sachet?variant=47824999055577"
     }
@@ -6014,9 +6037,9 @@
     {
      "label": "0.105 kg",
      "kg": 0.105,
-     "price": 449,
+     "price": 549,
      "compareAt": 799,
-     "pricePerKg": 4276,
+     "pricePerKg": 5229,
      "available": true,
      "url": "https://beastlife.in/products/pre-workout-orange-105g?variant=47752630567129"
     }
@@ -6060,7 +6083,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 449,
+     "price": 747,
      "compareAt": 2397,
      "pricePerKg": null,
      "available": false,
@@ -6083,7 +6106,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 449,
+     "price": 498,
      "compareAt": 1598,
      "pricePerKg": null,
      "available": false,
@@ -6106,7 +6129,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 736,
+     "price": 249,
      "compareAt": 799,
      "pricePerKg": null,
      "available": false,
@@ -6129,9 +6152,9 @@
     {
      "label": "0.5 kg",
      "kg": 0.5,
-     "price": 1498,
+     "price": 1698,
      "compareAt": 1999,
-     "pricePerKg": 2996,
+     "pricePerKg": 3396,
      "available": true,
      "url": "https://beastlife.in/products/creatine-monohydrate-tropical-tango-500g-plastic-shaker-red?variant=47770969735385"
     }
@@ -6152,9 +6175,9 @@
     {
      "label": "0.5 kg",
      "kg": 0.5,
-     "price": 1498,
+     "price": 1698,
      "compareAt": 1999,
-     "pricePerKg": 2996,
+     "pricePerKg": 3396,
      "available": true,
      "url": "https://beastlife.in/products/creatine-monohydrate-watermelon-500g-plastic-shaker-red?variant=47770969702617"
     }
@@ -6175,9 +6198,9 @@
     {
      "label": "0.5 kg",
      "kg": 0.5,
-     "price": 1498,
+     "price": 1698,
      "compareAt": 1999,
-     "pricePerKg": 2996,
+     "pricePerKg": 3396,
      "available": true,
      "url": "https://beastlife.in/products/creatine-monohydrate-shikanji500g-plastic-shaker-red?variant=47770969669849"
     }
@@ -6198,9 +6221,9 @@
     {
      "label": "0.5 kg",
      "kg": 0.5,
-     "price": 1498,
+     "price": 1698,
      "compareAt": 1999,
-     "pricePerKg": 2996,
+     "pricePerKg": 3396,
      "available": true,
      "url": "https://beastlife.in/products/creatine-monohydrate-peach-500g-plastic-shaker-red?variant=47770969637081"
     }
@@ -6221,9 +6244,9 @@
     {
      "label": "0.5 kg",
      "kg": 0.5,
-     "price": 1498,
+     "price": 1698,
      "compareAt": 1999,
-     "pricePerKg": 2996,
+     "pricePerKg": 3396,
      "available": false,
      "url": "https://beastlife.in/products/creatine-monohydrate-litchi-500g-plastic-shaker-red?variant=47770969571545"
     }
@@ -6244,9 +6267,9 @@
     {
      "label": "0.5 kg",
      "kg": 0.5,
-     "price": 1498,
+     "price": 1548,
      "compareAt": 1799,
-     "pricePerKg": 2996,
+     "pricePerKg": 3096,
      "available": false,
      "url": "https://beastlife.in/products/creatine-monohydrate-unflavoured-500g-plastic-shaker-red?variant=47770969538777"
     }
@@ -6267,7 +6290,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 473,
+     "price": 499,
      "compareAt": 499,
      "pricePerKg": null,
      "available": true,
@@ -6290,9 +6313,9 @@
     {
      "label": "0.105 kg",
      "kg": 0.105,
-     "price": 449,
+     "price": 549,
      "compareAt": 799,
-     "pricePerKg": 4276,
+     "pricePerKg": 5229,
      "available": true,
      "url": "https://beastlife.in/products/pre-workout-shikanji-105g?variant=47752630993113"
     }
@@ -6313,7 +6336,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 2209,
+     "price": 1107,
      "compareAt": 2397,
      "pricePerKg": null,
      "available": true,
@@ -6336,7 +6359,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1473,
+     "price": 775,
      "compareAt": 1598,
      "pricePerKg": null,
      "available": true,
@@ -6474,7 +6497,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 736,
+     "price": 498,
      "compareAt": 799,
      "pricePerKg": null,
      "available": true,
@@ -6497,7 +6520,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1473,
+     "price": 959,
      "compareAt": 1599,
      "pricePerKg": null,
      "available": false,
@@ -6520,7 +6543,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 3196,
+     "price": 2081,
      "compareAt": 3468,
      "pricePerKg": null,
      "available": true,
@@ -6543,7 +6566,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1841,
+     "price": 1199,
      "compareAt": 1998,
      "pricePerKg": null,
      "available": false,
@@ -6566,7 +6589,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1720,
+     "price": 1120,
      "compareAt": 1866,
      "pricePerKg": null,
      "available": true,
@@ -6589,7 +6612,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 2458,
+     "price": 1600,
      "compareAt": 2667,
      "pricePerKg": null,
      "available": true,
@@ -6612,7 +6635,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1227,
+     "price": 799,
      "compareAt": 1332,
      "pricePerKg": null,
      "available": false,
@@ -6635,7 +6658,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1473,
+     "price": 959,
      "compareAt": 1599,
      "pricePerKg": null,
      "available": false,
@@ -6658,7 +6681,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1227,
+     "price": 799,
      "compareAt": 1332,
      "pricePerKg": null,
      "available": true,
@@ -6681,7 +6704,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1841,
+     "price": 1199,
      "compareAt": 1998,
      "pricePerKg": null,
      "available": true,
@@ -6704,7 +6727,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1106,
+     "price": 720,
      "compareAt": 1200,
      "pricePerKg": null,
      "available": true,
@@ -6727,7 +6750,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1841,
+     "price": 1199,
      "compareAt": 1998,
      "pricePerKg": null,
      "available": true,
@@ -6750,7 +6773,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 921,
+     "price": 699,
      "compareAt": 999,
      "pricePerKg": null,
      "available": true,
@@ -6773,7 +6796,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 921,
+     "price": 699,
      "compareAt": 999,
      "pricePerKg": null,
      "available": true,
@@ -6796,9 +6819,9 @@
     {
      "label": "4 kg",
      "kg": 4,
-     "price": 5999,
+     "price": 7199,
      "compareAt": 11399,
-     "pricePerKg": 1500,
+     "pricePerKg": 1800,
      "available": true,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-4kg-malai-kulfi?variant=47657982460121"
     }
@@ -6842,7 +6865,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 409,
+     "price": 444,
      "compareAt": 444,
      "pricePerKg": null,
      "available": true,
@@ -6865,7 +6888,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 737,
+     "price": 640,
      "compareAt": 800,
      "pricePerKg": null,
      "available": false,
@@ -6888,9 +6911,9 @@
     {
      "label": "4 kg",
      "kg": 4,
-     "price": 5999,
+     "price": 7199,
      "compareAt": 11399,
-     "pricePerKg": 1500,
+     "pricePerKg": 1800,
      "available": true,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-4kg-cookies-cream?variant=47598687650009"
     }
@@ -6911,9 +6934,9 @@
     {
      "label": "2 kg",
      "kg": 2,
-     "price": 3199,
+     "price": 3999,
      "compareAt": 5799,
-     "pricePerKg": 1600,
+     "pricePerKg": 2000,
      "available": true,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-2kg-cookies-cream?variant=47598687125721"
     }
@@ -6934,9 +6957,9 @@
     {
      "label": "2 kg",
      "kg": 2,
-     "price": 3199,
+     "price": 3999,
      "compareAt": 5799,
-     "pricePerKg": 1600,
+     "pricePerKg": 2000,
      "available": true,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-2kg-malai-kulfi?variant=47598690140377"
     }
@@ -6957,7 +6980,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1049,
+     "price": 885,
      "compareAt": 1249,
      "pricePerKg": null,
      "available": true,
@@ -6980,9 +7003,9 @@
     {
      "label": "4 kg",
      "kg": 4,
-     "price": 5999,
+     "price": 6499,
      "compareAt": 11399,
-     "pricePerKg": 1500,
+     "pricePerKg": 1625,
      "available": true,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-4kg-cold-coffee?variant=47596130304217"
     }
@@ -7003,9 +7026,9 @@
     {
      "label": "0.163 kg",
      "kg": 0.163,
-     "price": 525,
+     "price": 1199,
      "compareAt": 1199,
-     "pricePerKg": 3213,
+     "pricePerKg": 7338,
      "available": false,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-assorted-pack-of-5-163-4g?variant=47541981544665"
     }
@@ -7026,7 +7049,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 249,
+     "price": 599,
      "compareAt": 899,
      "pricePerKg": null,
      "available": true,
@@ -7049,7 +7072,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 249,
+     "price": 299,
      "compareAt": 299,
      "pricePerKg": null,
      "available": false,
@@ -7072,9 +7095,9 @@
     {
      "label": "0.165 kg",
      "kg": 0.165,
-     "price": 525,
+     "price": 1199,
      "compareAt": 1199,
-     "pricePerKg": 3182,
+     "pricePerKg": 7267,
      "available": false,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-malai-kulfi-pack-of-5-sachets-165g?variant=47541421408473"
     }
@@ -7095,9 +7118,9 @@
     {
      "label": "2 kg",
      "kg": 2,
-     "price": 3598,
+     "price": 4398,
      "compareAt": 5998,
-     "pricePerKg": 1799,
+     "pricePerKg": 2199,
      "available": true,
      "url": "https://beastlife.in/products/performance-protein-2kg-chocolate-value-pack?variant=47469461569753"
     }
@@ -7118,9 +7141,9 @@
     {
      "label": "4 kg",
      "kg": 4,
-     "price": 5999,
+     "price": 7199,
      "compareAt": 10199,
-     "pricePerKg": 1500,
+     "pricePerKg": 1800,
      "available": true,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-4kg-chocolate?variant=47530455892185"
     }
@@ -7141,10 +7164,10 @@
     {
      "label": "2 kg",
      "kg": 2,
-     "price": 3199,
+     "price": 3999,
      "compareAt": 5199,
-     "pricePerKg": 1600,
-     "available": false,
+     "pricePerKg": 2000,
+     "available": true,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-2kg-chocolate?variant=47530449273049"
     }
    ]
@@ -7164,9 +7187,9 @@
     {
      "label": "3 kg",
      "kg": 3,
-     "price": 5397,
+     "price": 6597,
      "compareAt": 8007,
-     "pricePerKg": 1799,
+     "pricePerKg": 2199,
      "available": true,
      "url": "https://beastlife.in/products/performance-protein-3kg-chocolate-value-pack?variant=47503841820889"
     }
@@ -7210,9 +7233,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 1799,
+     "price": 2199,
      "compareAt": 2999,
-     "pricePerKg": 1799,
+     "pricePerKg": 2199,
      "available": true,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-1kg-cookies-cream?variant=47493503320281"
     }
@@ -7233,9 +7256,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 1799,
+     "price": 2199,
      "compareAt": 2999,
-     "pricePerKg": 1799,
+     "pricePerKg": 2199,
      "available": true,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-1kg-mango?variant=47493502599385"
     }
@@ -7256,9 +7279,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 1799,
+     "price": 1999,
      "compareAt": 2999,
-     "pricePerKg": 1799,
+     "pricePerKg": 1999,
      "available": true,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-1kg-cold-coffee?variant=47493501845721"
     }
@@ -7279,9 +7302,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 1799,
+     "price": 2199,
      "compareAt": 2999,
-     "pricePerKg": 1799,
+     "pricePerKg": 2199,
      "available": true,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-1kg-malai-kulfi?variant=47493501419737"
     }
@@ -7348,7 +7371,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1023,
+     "price": 849,
      "compareAt": 1110,
      "pricePerKg": null,
      "available": false,
@@ -7371,9 +7394,9 @@
     {
      "label": "0.02 kg",
      "kg": 0.02,
-     "price": 1381,
+     "price": 999,
      "compareAt": 1499,
-     "pricePerKg": 69050,
+     "pricePerKg": 49950,
      "available": true,
      "url": "https://beastlife.in/products/shilajit-resin-20-g?variant=47382125641945"
     }
@@ -7417,7 +7440,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 999,
+     "price": 1046,
      "compareAt": 1407,
      "pricePerKg": null,
      "available": false,
@@ -7578,9 +7601,9 @@
     {
      "label": "3.696 kg",
      "kg": 3.696,
-     "price": 11299,
+     "price": 13299,
      "compareAt": 23996,
-     "pricePerKg": 3057,
+     "pricePerKg": 3598,
      "available": false,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-with-ultrasorb-tech-3696gm?variant=47347069190361"
     }
@@ -7601,9 +7624,9 @@
     {
      "label": "3.696 kg",
      "kg": 3.696,
-     "price": 11299,
+     "price": 13299,
      "compareAt": 23996,
-     "pricePerKg": 3057,
+     "pricePerKg": 3598,
      "available": false,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-cookies-cream-3696g?variant=47326366499033"
     }
@@ -7624,9 +7647,9 @@
     {
      "label": "1.848 kg",
      "kg": 1.848,
-     "price": 6299,
+     "price": 7299,
      "compareAt": 11998,
-     "pricePerKg": 3409,
+     "pricePerKg": 3950,
      "available": false,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-cookies-cream-1848g?variant=47326360600793"
     }
@@ -7647,9 +7670,9 @@
     {
      "label": "2.5 kg",
      "kg": 2.5,
-     "price": 2298,
+     "price": 2498,
      "compareAt": 4580,
-     "pricePerKg": 919,
+     "pricePerKg": 999,
      "available": true,
      "url": "https://beastlife.in/products/anabolic-mass-gainer-2-5kg-belgian-chocolate-creatine-monohydrate-unflavoured-100g?variant=47332513415385"
     }
@@ -7670,7 +7693,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1065,
+     "price": 925,
      "compareAt": 1156,
      "pricePerKg": null,
      "available": false,
@@ -7693,7 +7716,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 614,
+     "price": 666,
      "compareAt": 666,
      "pricePerKg": null,
      "available": false,
@@ -7716,7 +7739,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1803,
+     "price": 1566,
      "compareAt": 1957,
      "pricePerKg": null,
      "available": true,
@@ -7739,7 +7762,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1065,
+     "price": 1156,
      "compareAt": 1156,
      "pricePerKg": null,
      "available": true,
@@ -7762,7 +7785,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 902,
+     "price": 782,
      "compareAt": 978,
      "pricePerKg": null,
      "available": true,
@@ -7785,7 +7808,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 573,
+     "price": 622,
      "compareAt": 622,
      "pricePerKg": null,
      "available": true,
@@ -7808,7 +7831,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 737,
+     "price": 640,
      "compareAt": 800,
      "pricePerKg": null,
      "available": false,
@@ -7831,7 +7854,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1065,
+     "price": 925,
      "compareAt": 1156,
      "pricePerKg": null,
      "available": true,
@@ -7854,7 +7877,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 409,
+     "price": 444,
      "compareAt": 444,
      "pricePerKg": null,
      "available": false,
@@ -7877,7 +7900,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 573,
+     "price": 622,
      "compareAt": 622,
      "pricePerKg": null,
      "available": false,
@@ -7900,9 +7923,9 @@
     {
      "label": "0.105 kg",
      "kg": 0.105,
-     "price": 449,
+     "price": 549,
      "compareAt": 799,
-     "pricePerKg": 4276,
+     "pricePerKg": 5229,
      "available": true,
      "url": "https://beastlife.in/products/beastmode-preworkout-fruit-punch-new-formulation?variant=47246483554521"
     }
@@ -7923,7 +7946,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 656,
+     "price": 569,
      "compareAt": 711,
      "pricePerKg": null,
      "available": true,
@@ -7946,7 +7969,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 369,
+     "price": 400,
      "compareAt": 400,
      "pricePerKg": null,
      "available": true,
@@ -7969,10 +7992,10 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1148,
+     "price": 996,
      "compareAt": 1245,
      "pricePerKg": null,
-     "available": false,
+     "available": true,
      "url": "https://beastlife.in/products/triple-magnesium-capsules-60n?variant=46746670039257"
     }
    ]
@@ -7992,7 +8015,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 614,
+     "price": 666,
      "compareAt": 666,
      "pricePerKg": null,
      "available": true,
@@ -8015,9 +8038,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 1799,
+     "price": 2199,
      "compareAt": 2669,
-     "pricePerKg": 1799,
+     "pricePerKg": 2199,
      "available": true,
      "url": "https://beastlife.in/products/performance-protein-with-ultrasorb-tech-1-kg-chocolate?variant=46779878146265"
     }
@@ -8038,9 +8061,9 @@
     {
      "label": "0.5 kg",
      "kg": 0.5,
-     "price": 999,
+     "price": 1199,
      "compareAt": 1599,
-     "pricePerKg": 1998,
+     "pricePerKg": 2398,
      "available": true,
      "url": "https://beastlife.in/products/performance-protein-with-ultrasorb-tech-500g-chocolate?variant=46780132589785"
     }
@@ -8061,7 +8084,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 449,
+     "price": 479,
      "compareAt": 499,
      "pricePerKg": null,
      "available": true,
@@ -8084,7 +8107,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 249,
+     "price": 299,
      "compareAt": 299,
      "pricePerKg": null,
      "available": false,
@@ -8130,9 +8153,9 @@
     {
      "label": "0.454 kg",
      "kg": 0.454,
-     "price": 1399,
+     "price": 2299,
      "compareAt": 2999,
-     "pricePerKg": 3084,
+     "pricePerKg": 5068,
      "available": false,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-butterscotch-1lbs?variant=46655979159769"
     }
@@ -8153,7 +8176,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1557,
+     "price": 1352,
      "compareAt": 1690,
      "pricePerKg": null,
      "available": false,
@@ -8176,7 +8199,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 819,
+     "price": 889,
      "compareAt": 889,
      "pricePerKg": null,
      "available": true,
@@ -8199,9 +8222,9 @@
     {
      "label": "0.24 kg",
      "kg": 0.24,
-     "price": 599,
+     "price": 999,
      "compareAt": 1245,
-     "pricePerKg": 2496,
+     "pricePerKg": 4163,
      "available": false,
      "url": "https://beastlife.in/products/bcaa-with-electrolytes-shikanji-240g?variant=46745674940633"
     }
@@ -8222,9 +8245,9 @@
     {
      "label": "0.12 kg",
      "kg": 0.12,
-     "price": 349,
+     "price": 499,
      "compareAt": 755,
-     "pricePerKg": 2908,
+     "pricePerKg": 4158,
      "available": true,
      "url": "https://beastlife.in/products/bcaa-with-electrolytes-shikanji-120g?variant=46745670254809"
     }
@@ -8245,9 +8268,9 @@
     {
      "label": "0.12 kg",
      "kg": 0.12,
-     "price": 349,
+     "price": 499,
      "compareAt": 755,
-     "pricePerKg": 2908,
+     "pricePerKg": 4158,
      "available": false,
      "url": "https://beastlife.in/products/bcaa-with-electrolytes-pineapple-120g?variant=46745666650329"
     }
@@ -8268,7 +8291,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 819,
+     "price": 711,
      "compareAt": 889,
      "pricePerKg": null,
      "available": false,
@@ -8291,10 +8314,10 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 491,
+     "price": 533,
      "compareAt": 533,
      "pricePerKg": null,
-     "available": false,
+     "available": true,
      "url": "https://beastlife.in/products/testo-booster-capsules-30n?variant=46745567658201"
     }
    ]
@@ -8337,7 +8360,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 491,
+     "price": 533,
      "compareAt": 533,
      "pricePerKg": null,
      "available": false,
@@ -8360,7 +8383,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 860,
+     "price": 933,
      "compareAt": 933,
      "pricePerKg": null,
      "available": false,
@@ -8383,9 +8406,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 999,
+     "price": 1099,
      "compareAt": 1779,
-     "pricePerKg": 999,
+     "pricePerKg": 1099,
      "available": true,
      "url": "https://beastlife.in/products/anabolic-mass-gainer-with-ultrasorb-tech-no-maltodextrin-malai-kulfi-1kg?variant=46745550192857"
     }
@@ -8406,9 +8429,9 @@
     {
      "label": "0.24 kg",
      "kg": 0.24,
-     "price": 599,
+     "price": 999,
      "compareAt": 1245,
-     "pricePerKg": 2496,
+     "pricePerKg": 4163,
      "available": false,
      "url": "https://beastlife.in/products/bcaa-with-electrolytes-cola-240g?variant=46745567035609"
     }
@@ -8429,9 +8452,9 @@
     {
      "label": "0.12 kg",
      "kg": 0.12,
-     "price": 349,
+     "price": 499,
      "compareAt": 755,
-     "pricePerKg": 2908,
+     "pricePerKg": 4158,
      "available": false,
      "url": "https://beastlife.in/products/bcaa-with-electrolytes-cola-120g?variant=46745566806233"
     }
@@ -8452,9 +8475,9 @@
     {
      "label": "0.24 kg",
      "kg": 0.24,
-     "price": 599,
+     "price": 999,
      "compareAt": 1245,
-     "pricePerKg": 2496,
+     "pricePerKg": 4163,
      "available": false,
      "url": "https://beastlife.in/products/bcaa-with-electrolytes-kachha-aaam-240g?variant=46745566413017"
     }
@@ -8475,9 +8498,9 @@
     {
      "label": "0.12 kg",
      "kg": 0.12,
-     "price": 349,
+     "price": 499,
      "compareAt": 755,
-     "pricePerKg": 2908,
+     "pricePerKg": 4158,
      "available": false,
      "url": "https://beastlife.in/products/bcaa-with-electrolytes-kachha-aaam-120g?variant=46745566118105"
     }
@@ -8498,9 +8521,9 @@
     {
      "label": "0.24 kg",
      "kg": 0.24,
-     "price": 599,
+     "price": 999,
      "compareAt": 1245,
-     "pricePerKg": 2496,
+     "pricePerKg": 4163,
      "available": false,
      "url": "https://beastlife.in/products/bcaa-with-electrolytes-pineapple-240g?variant=46745565233369"
     }
@@ -8567,9 +8590,9 @@
     {
      "label": "5 kg",
      "kg": 5,
-     "price": 4548,
+     "price": 4698,
      "compareAt": 8897,
-     "pricePerKg": 910,
+     "pricePerKg": 940,
      "available": true,
      "url": "https://beastlife.in/products/anabolic-mass-gainer-with-ultrasorb-tech-no-maltodextrin-5kg-with-free-creatine-249g?variant=46672064839897"
     }
@@ -8590,9 +8613,9 @@
     {
      "label": "5 kg",
      "kg": 5,
-     "price": 4548,
+     "price": 4598,
      "compareAt": 8141,
-     "pricePerKg": 910,
+     "pricePerKg": 920,
      "available": true,
      "url": "https://beastlife.in/products/anabolic-mass-gainer-with-ultrasorb-tech-no-maltodextrin-5kg-with-free-chocolate-peanut-butter-800g?variant=46672064282841"
     }
@@ -8636,9 +8659,9 @@
     {
      "label": "0.924 kg",
      "kg": 0.924,
-     "price": 3499,
+     "price": 3999,
      "compareAt": 5999,
-     "pricePerKg": 3787,
+     "pricePerKg": 4328,
      "available": true,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-malai-kulfi-924g?variant=46655941116121"
     }
@@ -8659,9 +8682,9 @@
     {
      "label": "0.924 kg",
      "kg": 0.924,
-     "price": 3499,
+     "price": 3999,
      "compareAt": 5999,
-     "pricePerKg": 3787,
+     "pricePerKg": 4328,
      "available": true,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-strawberry-924g?variant=46655940788441"
     }
@@ -8682,9 +8705,9 @@
     {
      "label": "0.924 kg",
      "kg": 0.924,
-     "price": 3499,
+     "price": 3999,
      "compareAt": 5999,
-     "pricePerKg": 3787,
+     "pricePerKg": 4328,
      "available": true,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-butterscotch-924g?variant=46655940231385"
     }
@@ -8705,9 +8728,9 @@
     {
      "label": "0.924 kg",
      "kg": 0.924,
-     "price": 3499,
+     "price": 3999,
      "compareAt": 5999,
-     "pricePerKg": 3787,
+     "pricePerKg": 4328,
      "available": true,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-rose-924g?variant=46655918932185"
     }
@@ -8728,7 +8751,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1557,
+     "price": 1199,
      "compareAt": 1690,
      "pricePerKg": null,
      "available": false,
@@ -8751,7 +8774,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1557,
+     "price": 1199,
      "compareAt": 1690,
      "pricePerKg": null,
      "available": true,
@@ -8774,7 +8797,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1557,
+     "price": 1199,
      "compareAt": 1690,
      "pricePerKg": null,
      "available": true,
@@ -8797,7 +8820,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 819,
+     "price": 699,
      "compareAt": 889,
      "pricePerKg": null,
      "available": true,
@@ -8820,7 +8843,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 819,
+     "price": 699,
      "compareAt": 889,
      "pricePerKg": null,
      "available": true,
@@ -8843,9 +8866,9 @@
     {
      "label": "0.8 kg",
      "kg": 0.8,
-     "price": 449,
+     "price": 349,
      "compareAt": 578,
-     "pricePerKg": 561,
+     "pricePerKg": 436,
      "available": true,
      "url": "https://beastlife.in/products/natural-peanut-butter-chocolate-crunchy-100-peanuts-no-palm-oil-800gm?variant=46612149403865"
     }
@@ -8866,10 +8889,10 @@
     {
      "label": "0.35 kg",
      "kg": 0.35,
-     "price": 295,
+     "price": 149,
      "compareAt": 311,
-     "pricePerKg": 843,
-     "available": false,
+     "pricePerKg": 426,
+     "available": true,
      "url": "https://beastlife.in/products/natural-peanut-butter-chocolate-crunchy-100-peanuts-no-palm-oil-350gm?variant=46612062863577"
     }
    ]
@@ -8889,7 +8912,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 699,
+     "price": 899,
      "compareAt": 999,
      "pricePerKg": null,
      "available": true,
@@ -8912,7 +8935,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 249,
+     "price": 499,
      "compareAt": 599,
      "pricePerKg": null,
      "available": true,
@@ -8935,9 +8958,9 @@
     {
      "label": "0.319 kg",
      "kg": 0.319,
-     "price": 599,
+     "price": 699,
      "compareAt": 1423,
-     "pricePerKg": 1878,
+     "pricePerKg": 2191,
      "available": true,
      "url": "https://beastlife.in/products/creatine-monohydrate-watermelon-flavor-319g?variant=46575441051865"
     }
@@ -9004,9 +9027,9 @@
     {
      "label": "0.319 kg",
      "kg": 0.319,
-     "price": 599,
+     "price": 699,
      "compareAt": 1423,
-     "pricePerKg": 1878,
+     "pricePerKg": 2191,
      "available": true,
      "url": "https://beastlife.in/products/creatine-monohydrate-peach-flavor-319g?variant=46575405727961"
     }
@@ -9027,9 +9050,9 @@
     {
      "label": "0.319 kg",
      "kg": 0.319,
-     "price": 599,
+     "price": 699,
      "compareAt": 1423,
-     "pricePerKg": 1878,
+     "pricePerKg": 2191,
      "available": true,
      "url": "https://beastlife.in/products/creatine-monohydrate-shikanji-flavor-319g?variant=46575423357145"
     }
@@ -9073,9 +9096,9 @@
     {
      "label": "0.319 kg",
      "kg": 0.319,
-     "price": 599,
+     "price": 699,
      "compareAt": 1423,
-     "pricePerKg": 1878,
+     "pricePerKg": 2191,
      "available": true,
      "url": "https://beastlife.in/products/creatine-monohydrate-tropical-tango-flavor-319g?variant=46575449276633"
     }
@@ -9119,9 +9142,9 @@
     {
      "label": "3.696 kg",
      "kg": 3.696,
-     "price": 15597,
+     "price": 17697,
      "compareAt": 33294,
-     "pricePerKg": 4220,
+     "pricePerKg": 4788,
      "available": true,
      "url": "https://beastlife.in/products/isorich-blend-whey-protein-with-ultrasorb-tech-3696g-free-gym-bag-and-shaker?variant=46531513123033"
     }
@@ -9142,9 +9165,9 @@
     {
      "label": "3.696 kg",
      "kg": 3.696,
-     "price": 11299,
+     "price": 13299,
      "compareAt": 23996,
-     "pricePerKg": 3057,
+     "pricePerKg": 3598,
      "available": true,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-rich-chocolate-3696g?variant=46498240430297"
     }
@@ -9165,7 +9188,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 614,
+     "price": 549,
      "compareAt": 666,
      "pricePerKg": null,
      "available": true,
@@ -9188,7 +9211,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1148,
+     "price": 949,
      "compareAt": 1245,
      "pricePerKg": null,
      "available": true,
@@ -9211,7 +9234,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1815,
+     "price": 1049,
      "compareAt": 1912,
      "pricePerKg": null,
      "available": false,
@@ -9234,7 +9257,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 928,
+     "price": 549,
      "compareAt": 978,
      "pricePerKg": null,
      "available": false,
@@ -9257,7 +9280,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 864,
+     "price": 1798,
      "compareAt": 1798,
      "pricePerKg": null,
      "available": false,
@@ -9280,7 +9303,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 549,
+     "price": 1199,
      "compareAt": 1199,
      "pricePerKg": null,
      "available": false,
@@ -9303,7 +9326,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 737,
+     "price": 579,
      "compareAt": 800,
      "pricePerKg": null,
      "available": true,
@@ -9326,7 +9349,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 409,
+     "price": 349,
      "compareAt": 444,
      "pricePerKg": null,
      "available": true,
@@ -9372,7 +9395,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1999,
+     "price": 1499,
      "compareAt": 2299,
      "pricePerKg": null,
      "available": true,
@@ -9441,7 +9464,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1999,
+     "price": 1499,
      "compareAt": 2299,
      "pricePerKg": null,
      "available": true,
@@ -9464,7 +9487,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1999,
+     "price": 1499,
      "compareAt": 2299,
      "pricePerKg": null,
      "available": true,
@@ -9496,8 +9519,8 @@
     {
      "label": "M",
      "kg": null,
-     "price": 599,
-     "compareAt": 999,
+     "price": 1497,
+     "compareAt": 2265,
      "pricePerKg": null,
      "available": false,
      "url": "https://beastlife.in/products/beastlife-oversized-t-shirt-bulk-season?variant=46638392705241"
@@ -9505,8 +9528,8 @@
     {
      "label": "L",
      "kg": null,
-     "price": 599,
-     "compareAt": 999,
+     "price": 1497,
+     "compareAt": 2265,
      "pricePerKg": null,
      "available": false,
      "url": "https://beastlife.in/products/beastlife-oversized-t-shirt-bulk-season?variant=46638392738009"
@@ -9514,8 +9537,8 @@
     {
      "label": "XL",
      "kg": null,
-     "price": 899,
-     "compareAt": 999,
+     "price": 1497,
+     "compareAt": 2265,
      "pricePerKg": null,
      "available": false,
      "url": "https://beastlife.in/products/beastlife-oversized-t-shirt-bulk-season?variant=46638392770777"
@@ -9537,10 +9560,10 @@
     {
      "label": "3.696 kg",
      "kg": 3.696,
-     "price": 11897,
+     "price": 13997,
      "compareAt": 25294,
-     "pricePerKg": 3219,
-     "available": true,
+     "pricePerKg": 3787,
+     "available": false,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-rich-chocolate-3696g-free-gym-bag-and-shaker?variant=46360356421849"
     }
    ]
@@ -9560,7 +9583,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 249,
+     "price": 599,
      "compareAt": 899,
      "pricePerKg": null,
      "available": true,
@@ -9583,7 +9606,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 349,
+     "price": 599,
      "compareAt": 799,
      "pricePerKg": null,
      "available": true,
@@ -9606,7 +9629,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 549,
+     "price": 1199,
      "compareAt": 1199,
      "pricePerKg": null,
      "available": false,
@@ -9629,7 +9652,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 549,
+     "price": 1199,
      "compareAt": 1199,
      "pricePerKg": null,
      "available": false,
@@ -9652,7 +9675,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 549,
+     "price": 1199,
      "compareAt": 1199,
      "pricePerKg": null,
      "available": false,
@@ -9698,7 +9721,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 599,
+     "price": 1199,
      "compareAt": 1199,
      "pricePerKg": null,
      "available": false,
@@ -9721,7 +9744,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 549,
+     "price": 699,
      "compareAt": 999,
      "pricePerKg": null,
      "available": true,
@@ -9753,8 +9776,8 @@
     {
      "label": "S",
      "kg": null,
-     "price": 599,
-     "compareAt": 999,
+     "price": 1497,
+     "compareAt": 2265,
      "pricePerKg": null,
      "available": false,
      "url": "https://beastlife.in/products/beastlife-dryfit-flexifit-tee-white?variant=46673815765209"
@@ -9762,8 +9785,8 @@
     {
      "label": "M",
      "kg": null,
-     "price": 599,
-     "compareAt": 999,
+     "price": 1497,
+     "compareAt": 2265,
      "pricePerKg": null,
      "available": false,
      "url": "https://beastlife.in/products/beastlife-dryfit-flexifit-tee-white?variant=46673815797977"
@@ -9771,8 +9794,8 @@
     {
      "label": "L",
      "kg": null,
-     "price": 599,
-     "compareAt": 999,
+     "price": 1497,
+     "compareAt": 2265,
      "pricePerKg": null,
      "available": false,
      "url": "https://beastlife.in/products/beastlife-dryfit-flexifit-tee-white?variant=46673815830745"
@@ -9780,8 +9803,8 @@
     {
      "label": "XXL",
      "kg": null,
-     "price": 599,
-     "compareAt": 999,
+     "price": 1497,
+     "compareAt": 2265,
      "pricePerKg": null,
      "available": false,
      "url": "https://beastlife.in/products/beastlife-dryfit-flexifit-tee-white?variant=46673815863513"
@@ -9803,9 +9826,9 @@
     {
      "label": "0.5 kg",
      "kg": 0.5,
-     "price": 699,
+     "price": 799,
      "compareAt": 1601,
-     "pricePerKg": 1398,
+     "pricePerKg": 1598,
      "available": true,
      "url": "https://beastlife.in/products/beastlife-roti-protein-500g-roti-2-0?variant=46302348673241"
     }
@@ -9826,9 +9849,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 1099,
+     "price": 1199,
      "compareAt": 2669,
-     "pricePerKg": 1099,
+     "pricePerKg": 1199,
      "available": true,
      "url": "https://beastlife.in/products/beastlife-roti-protein-1-kg-roti-2-0?variant=46302349066457"
     }
@@ -9849,9 +9872,9 @@
     {
      "label": "0.5 kg",
      "kg": 0.5,
-     "price": 599,
+     "price": 799,
      "compareAt": 978,
-     "pricePerKg": 1198,
+     "pricePerKg": 1598,
      "available": true,
      "url": "https://beastlife.in/products/anabolic-mass-gainer-with-ultrasorb-tech-no-maltodextrin-strawberry-banana-500g?variant=46248903737561"
     }
@@ -9872,9 +9895,9 @@
     {
      "label": "2.5 kg",
      "kg": 2.5,
-     "price": 1899,
+     "price": 1999,
      "compareAt": 3914,
-     "pricePerKg": 760,
+     "pricePerKg": 800,
      "available": true,
      "url": "https://beastlife.in/products/anabolic-mass-gainer-with-ultrasorb-tech-no-maltodextrin-strawberry-banana-2-5kg?variant=46249966371033"
     }
@@ -9895,9 +9918,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 999,
+     "price": 1099,
      "compareAt": 1779,
-     "pricePerKg": 999,
+     "pricePerKg": 1099,
      "available": true,
      "url": "https://beastlife.in/products/anabolic-mass-gainer-with-ultrasorb-tech-no-maltodextrin-strawberry-banana-1kg?variant=46249965060313"
     }
@@ -9918,7 +9941,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 249,
+     "price": 289,
      "compareAt": 299,
      "pricePerKg": null,
      "available": true,
@@ -9941,9 +9964,9 @@
     {
      "label": "0.924 kg",
      "kg": 0.924,
-     "price": 3499,
+     "price": 3999,
      "compareAt": 5999,
-     "pricePerKg": 3787,
+     "pricePerKg": 4328,
      "available": true,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-with-ultrasorb-tech-924gm-cookies-cream?variant=46250173497561"
     }
@@ -9964,10 +9987,10 @@
     {
      "label": "0.924 kg",
      "kg": 0.924,
-     "price": 4499,
+     "price": 4999,
      "compareAt": 7999,
-     "pricePerKg": 4869,
-     "available": false,
+     "pricePerKg": 5410,
+     "available": true,
      "url": "https://beastlife.in/products/vanilla-isorich-blend-whey-protein-with-ultrasorb-tech-924g?variant=46250173137113"
     }
    ]
@@ -9987,9 +10010,9 @@
     {
      "label": "0.924 kg",
      "kg": 0.924,
-     "price": 4499,
+     "price": 4999,
      "compareAt": 7999,
-     "pricePerKg": 4869,
+     "pricePerKg": 5410,
      "available": false,
      "url": "https://beastlife.in/products/coffee-isorich-blend-whey-protein-with-ultrasorb-tech-924g?variant=46250172874969"
     }
@@ -10010,9 +10033,9 @@
     {
      "label": "0.35 kg",
      "kg": 0.35,
-     "price": 199,
+     "price": 149,
      "compareAt": 222,
-     "pricePerKg": 569,
+     "pricePerKg": 426,
      "available": true,
      "url": "https://beastlife.in/products/natural-peanut-butter-crunchy-350gm?variant=46250147872985"
     }
@@ -10033,9 +10056,9 @@
     {
      "label": "0.8 kg",
      "kg": 0.8,
-     "price": 379,
+     "price": 339,
      "compareAt": 489,
-     "pricePerKg": 474,
+     "pricePerKg": 424,
      "available": true,
      "url": "https://beastlife.in/products/natural-peanut-butter-crunchy-800gm?variant=46250165076185"
     }
@@ -10065,8 +10088,8 @@
     {
      "label": "M",
      "kg": null,
-     "price": 599,
-     "compareAt": 999,
+     "price": 1497,
+     "compareAt": 2265,
      "pricePerKg": null,
      "available": true,
      "url": "https://beastlife.in/products/beastlife-cotton-oversized-t-shirt-jacked-outside?variant=46638400209113"
@@ -10074,8 +10097,8 @@
     {
      "label": "L",
      "kg": null,
-     "price": 599,
-     "compareAt": 999,
+     "price": 1497,
+     "compareAt": 2265,
      "pricePerKg": null,
      "available": false,
      "url": "https://beastlife.in/products/beastlife-cotton-oversized-t-shirt-jacked-outside?variant=46638400241881"
@@ -10083,8 +10106,8 @@
     {
      "label": "XL",
      "kg": null,
-     "price": 599,
-     "compareAt": 999,
+     "price": 1497,
+     "compareAt": 2265,
      "pricePerKg": null,
      "available": false,
      "url": "https://beastlife.in/products/beastlife-cotton-oversized-t-shirt-jacked-outside?variant=46638400274649"
@@ -10093,7 +10116,7 @@
      "label": "XXL",
      "kg": null,
      "price": 599,
-     "compareAt": 999,
+     "compareAt": 1299,
      "pricePerKg": null,
      "available": false,
      "url": "https://beastlife.in/products/beastlife-cotton-oversized-t-shirt-jacked-outside?variant=46638400307417"
@@ -10124,8 +10147,8 @@
     {
      "label": "M",
      "kg": null,
-     "price": 599,
-     "compareAt": 999,
+     "price": 1497,
+     "compareAt": 2265,
      "pricePerKg": null,
      "available": false,
      "url": "https://beastlife.in/products/beastlife-cotton-oversized-t-shirt-always-fear-the-quiet-lifter?variant=46638419804377"
@@ -10133,8 +10156,8 @@
     {
      "label": "L",
      "kg": null,
-     "price": 599,
-     "compareAt": 999,
+     "price": 1497,
+     "compareAt": 2265,
      "pricePerKg": null,
      "available": false,
      "url": "https://beastlife.in/products/beastlife-cotton-oversized-t-shirt-always-fear-the-quiet-lifter?variant=46638419837145"
@@ -10142,8 +10165,8 @@
     {
      "label": "XL",
      "kg": null,
-     "price": 599,
-     "compareAt": 999,
+     "price": 1497,
+     "compareAt": 2265,
      "pricePerKg": null,
      "available": false,
      "url": "https://beastlife.in/products/beastlife-cotton-oversized-t-shirt-always-fear-the-quiet-lifter?variant=46638419869913"
@@ -10151,8 +10174,8 @@
     {
      "label": "XXL",
      "kg": null,
-     "price": 599,
-     "compareAt": 999,
+     "price": 1497,
+     "compareAt": 2265,
      "pricePerKg": null,
      "available": false,
      "url": "https://beastlife.in/products/beastlife-cotton-oversized-t-shirt-always-fear-the-quiet-lifter?variant=46638419902681"
@@ -10174,7 +10197,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 549,
+     "price": 998,
      "compareAt": 1598,
      "pricePerKg": null,
      "available": false,
@@ -10197,9 +10220,9 @@
     {
      "label": "0.924 kg",
      "kg": 0.924,
-     "price": 3499,
+     "price": 3999,
      "compareAt": 5999,
-     "pricePerKg": 3787,
+     "pricePerKg": 4328,
      "available": false,
      "url": "https://beastlife.in/products/beastlife-pro-whey-protein-unflavoured?variant=46188162908377"
     }
@@ -10220,7 +10243,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 249,
+     "price": 649,
      "compareAt": 699,
      "pricePerKg": null,
      "available": true,
@@ -10266,7 +10289,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 249,
+     "price": 649,
      "compareAt": 699,
      "pricePerKg": null,
      "available": true,
@@ -10289,7 +10312,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 349,
+     "price": 649,
      "compareAt": 699,
      "pricePerKg": null,
      "available": true,
@@ -10335,9 +10358,9 @@
     {
      "label": "2.5 kg",
      "kg": 2.5,
-     "price": 2448,
+     "price": 2698,
      "compareAt": 5898,
-     "pricePerKg": 979,
+     "pricePerKg": 1079,
      "available": true,
      "url": "https://beastlife.in/products/the-dominance-duo-gainer-2-5kg-creatine-240g?variant=46181497110745"
     }
@@ -10358,9 +10381,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 1398,
+     "price": 1598,
      "compareAt": 2748,
-     "pricePerKg": 1398,
+     "pricePerKg": 1598,
      "available": true,
      "url": "https://beastlife.in/products/the-beast-builder-kit-gainer-1kg-creatine-100g?variant=46181493637337"
     }
@@ -10381,9 +10404,9 @@
     {
      "label": "0.5 kg",
      "kg": 0.5,
-     "price": 998,
+     "price": 1298,
      "compareAt": 1848,
-     "pricePerKg": 1996,
+     "pricePerKg": 2596,
      "available": true,
      "url": "https://beastlife.in/products/the-gain-train-express-gainer-500g-creatine-100g?variant=46181491900633"
     }
@@ -10404,9 +10427,9 @@
     {
      "label": "0.5 kg",
      "kg": 0.5,
-     "price": 599,
+     "price": 799,
      "compareAt": 978,
-     "pricePerKg": 1198,
+     "pricePerKg": 1598,
      "available": true,
      "url": "https://beastlife.in/products/anabolic-mass-gainer-500g?variant=46124521062617"
     }
@@ -10427,9 +10450,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 999,
+     "price": 1099,
      "compareAt": 1779,
-     "pricePerKg": 999,
+     "pricePerKg": 1099,
      "available": true,
      "url": "https://beastlife.in/products/anabolic-mass-gainer-1kg?variant=46124553502937"
     }
@@ -10450,7 +10473,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 648,
+     "price": 798,
      "compareAt": 1248,
      "pricePerKg": null,
      "available": true,
@@ -10473,7 +10496,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 3748,
+     "price": 4298,
      "compareAt": 6498,
      "pricePerKg": null,
      "available": true,
@@ -10496,7 +10519,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 6848,
+     "price": 7998,
      "compareAt": 13332,
      "pricePerKg": null,
      "available": true,
@@ -10542,9 +10565,9 @@
     {
      "label": "1.848 kg",
      "kg": 1.848,
-     "price": 6299,
+     "price": 7299,
      "compareAt": 7798,
-     "pricePerKg": 3409,
+     "pricePerKg": 3950,
      "available": false,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-with-ultrasorb-tech-1848gm-real-kesar-pista?variant=45787132428505"
     }
@@ -10565,7 +10588,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 249,
+     "price": 449,
      "compareAt": 499,
      "pricePerKg": null,
      "available": true,
@@ -10588,9 +10611,9 @@
     {
      "label": "0.924 kg",
      "kg": 0.924,
-     "price": 3499,
+     "price": 3999,
      "compareAt": 5999,
-     "pricePerKg": 3787,
+     "pricePerKg": 4328,
      "available": false,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-with-ultrasorb-tech-924gm-real-kesar-pista?variant=45786950926553"
     }
@@ -10611,7 +10634,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 8548,
+     "price": 9698,
      "compareAt": 17332,
      "pricePerKg": null,
      "available": false,
@@ -10657,9 +10680,9 @@
     {
      "label": "1.848 kg",
      "kg": 1.848,
-     "price": 6299,
+     "price": 7299,
      "compareAt": 11998,
-     "pricePerKg": 3409,
+     "pricePerKg": 3950,
      "available": true,
      "url": "https://beastlife.in/products/beast-life-pro-concentrate-whey-protein-with-ultrasorb-tech-1848gm-mango?variant=45671677329625"
     }
@@ -10680,9 +10703,9 @@
     {
      "label": "0.924 kg",
      "kg": 0.924,
-     "price": 3499,
+     "price": 3999,
      "compareAt": 5999,
-     "pricePerKg": 3787,
+     "pricePerKg": 4328,
      "available": true,
      "url": "https://beastlife.in/products/beast-life-pro-concentrate-whey-protein-with-ultrasorb-tech-924gm-mango?variant=45671661535449"
     }
@@ -10703,9 +10726,9 @@
     {
      "label": "0.924 kg",
      "kg": 0.924,
-     "price": 3499,
+     "price": 3999,
      "compareAt": 5999,
-     "pricePerKg": 3787,
+     "pricePerKg": 4328,
      "available": true,
      "url": "https://beastlife.in/products/beast-life-pro-concentrate-whey-protein-with-ultrasorb-tech-924gm-rich-chocolate?variant=45671620772057"
     }
@@ -10726,9 +10749,9 @@
     {
      "label": "0.249 kg",
      "kg": 0.249,
-     "price": 549,
+     "price": 699,
      "compareAt": 1334,
-     "pricePerKg": 2205,
+     "pricePerKg": 2807,
      "available": true,
      "url": "https://beastlife.in/products/super-micronized-creatine-monohydrate-249g?variant=45321219113177"
     }
@@ -10749,9 +10772,9 @@
     {
      "label": "0.1 kg",
      "kg": 0.1,
-     "price": 399,
+     "price": 499,
      "compareAt": 666,
-     "pricePerKg": 3990,
+     "pricePerKg": 4990,
      "available": true,
      "url": "https://beastlife.in/products/super-micronized-creatine-monohydrate-100g?variant=45321218818265"
     }
@@ -10772,9 +10795,9 @@
     {
      "label": "0.924 kg",
      "kg": 0.924,
-     "price": 4499,
+     "price": 4999,
      "compareAt": 7999,
-     "pricePerKg": 4869,
+     "pricePerKg": 5410,
      "available": true,
      "url": "https://beastlife.in/products/isorich-blend-whey-protein-with-ultrasorb-tech-924g?variant=45042167054553"
     }
@@ -10795,10 +10818,10 @@
     {
      "label": "1.848 kg",
      "kg": 1.848,
-     "price": 7999,
+     "price": 8999,
      "compareAt": 15998,
-     "pricePerKg": 4328,
-     "available": false,
+     "pricePerKg": 4870,
+     "available": true,
      "url": "https://beastlife.in/products/isorich-blend-whey-protein-with-ultrasorb-tech-1848g?variant=45323586633945"
     }
    ]
@@ -10818,7 +10841,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1423,
+     "price": 1499,
      "compareAt": 1499,
      "pricePerKg": null,
      "available": false,
@@ -10841,7 +10864,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 249,
+     "price": 315,
      "compareAt": 499,
      "pricePerKg": null,
      "available": true,
@@ -10864,7 +10887,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 473,
+     "price": 499,
      "compareAt": 499,
      "pricePerKg": null,
      "available": false,
@@ -10887,7 +10910,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1233,
+     "price": 1299,
      "compareAt": 1299,
      "pricePerKg": null,
      "available": false,
@@ -10919,8 +10942,8 @@
     {
      "label": "M",
      "kg": null,
-     "price": 599,
-     "compareAt": 999,
+     "price": 1497,
+     "compareAt": 2265,
      "pricePerKg": null,
      "available": false,
      "url": "https://beastlife.in/products/beastlife-essential-tee-classic-comfort-unleashed-performance?variant=46638374846681"
@@ -10928,8 +10951,8 @@
     {
      "label": "L",
      "kg": null,
-     "price": 599,
-     "compareAt": 999,
+     "price": 1497,
+     "compareAt": 2265,
      "pricePerKg": null,
      "available": false,
      "url": "https://beastlife.in/products/beastlife-essential-tee-classic-comfort-unleashed-performance?variant=46638374879449"
@@ -10937,8 +10960,8 @@
     {
      "label": "XL",
      "kg": null,
-     "price": 599,
-     "compareAt": 999,
+     "price": 1497,
+     "compareAt": 2265,
      "pricePerKg": null,
      "available": false,
      "url": "https://beastlife.in/products/beastlife-essential-tee-classic-comfort-unleashed-performance?variant=46638374912217"
@@ -10946,8 +10969,8 @@
     {
      "label": "XXL",
      "kg": null,
-     "price": 599,
-     "compareAt": 999,
+     "price": 1497,
+     "compareAt": 2265,
      "pricePerKg": null,
      "available": false,
      "url": "https://beastlife.in/products/beastlife-essential-tee-classic-comfort-unleashed-performance?variant=46638374944985"
@@ -10978,8 +11001,8 @@
     {
      "label": "M",
      "kg": null,
-     "price": 999,
-     "compareAt": 1499,
+     "price": 1497,
+     "compareAt": 2265,
      "pricePerKg": null,
      "available": false,
      "url": "https://beastlife.in/products/beastlife-dryfit-flexifit-tee-sweat-less-hustle-more?variant=46638352629977"
@@ -10987,8 +11010,8 @@
     {
      "label": "L",
      "kg": null,
-     "price": 999,
-     "compareAt": 1499,
+     "price": 1497,
+     "compareAt": 2265,
      "pricePerKg": null,
      "available": false,
      "url": "https://beastlife.in/products/beastlife-dryfit-flexifit-tee-sweat-less-hustle-more?variant=46638352662745"
@@ -10996,8 +11019,8 @@
     {
      "label": "XL",
      "kg": null,
-     "price": 999,
-     "compareAt": 1499,
+     "price": 1497,
+     "compareAt": 2265,
      "pricePerKg": null,
      "available": false,
      "url": "https://beastlife.in/products/beastlife-dryfit-flexifit-tee-sweat-less-hustle-more?variant=46638352695513"
@@ -11005,8 +11028,8 @@
     {
      "label": "XXL",
      "kg": null,
-     "price": 999,
-     "compareAt": 1499,
+     "price": 1497,
+     "compareAt": 2265,
      "pricePerKg": null,
      "available": false,
      "url": "https://beastlife.in/products/beastlife-dryfit-flexifit-tee-sweat-less-hustle-more?variant=46638352728281"
@@ -11051,9 +11074,9 @@
     {
      "label": "0.24 kg",
      "kg": 0.24,
-     "price": 599,
+     "price": 999,
      "compareAt": 1245,
-     "pricePerKg": 2496,
+     "pricePerKg": 4163,
      "available": false,
      "url": "https://beastlife.in/products/beast-recovery-bcaa-mango-240g?variant=45321217605849"
     }
@@ -11074,9 +11097,9 @@
     {
      "label": "0.12 kg",
      "kg": 0.12,
-     "price": 349,
+     "price": 499,
      "compareAt": 755,
-     "pricePerKg": 2908,
+     "pricePerKg": 4158,
      "available": false,
      "url": "https://beastlife.in/products/beast-recovery-bcaa-mango-120g?variant=45321217147097"
     }
@@ -11097,9 +11120,9 @@
     {
      "label": "0.24 kg",
      "kg": 0.24,
-     "price": 599,
+     "price": 999,
      "compareAt": 1245,
-     "pricePerKg": 2496,
+     "pricePerKg": 4163,
      "available": true,
      "url": "https://beastlife.in/products/beast-recovery-bcaa-fruit-punch-240g?variant=45321218719961"
     }
@@ -11120,9 +11143,9 @@
     {
      "label": "0.12 kg",
      "kg": 0.12,
-     "price": 349,
+     "price": 499,
      "compareAt": 755,
-     "pricePerKg": 2908,
+     "pricePerKg": 4158,
      "available": true,
      "url": "https://beastlife.in/products/beast-recovery-bcaa-fruit-punch-120g?variant=45321217540313"
     }
@@ -11137,42 +11160,42 @@
    "brandSlug": "neverold",
    "title": "NVROLD CONQUER TEE",
    "category": "other",
-   "image": "https://cdn.shopify.com/s/files/1/2857/5536/files/DSC03657_2.jpg?v=1796203761",
+   "image": "https://cdn.shopify.com/s/files/1/2857/5536/files/DSC03657_2_9fa37088-0f91-404e-9f7b-4845ef5e97b3.jpg?v=1796285790",
    "url": "https://rippedupnutrition.com/products/nvrold-conquer-tee",
    "variants": [
     {
      "label": "S / Black Washed",
      "kg": 0.1,
-     "price": 1649,
+     "price": 1749,
      "compareAt": 2499,
-     "pricePerKg": 16490,
+     "pricePerKg": 17490,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-conquer-tee?variant=50299206369420"
     },
     {
      "label": "M / Black Washed",
      "kg": 0.1,
-     "price": 1649,
+     "price": 1749,
      "compareAt": 2499,
-     "pricePerKg": 16490,
+     "pricePerKg": 17490,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-conquer-tee?variant=50299206402188"
     },
     {
      "label": "L / Black Washed",
      "kg": 0.1,
-     "price": 1649,
+     "price": 1749,
      "compareAt": 2499,
-     "pricePerKg": 16490,
+     "pricePerKg": 17490,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-conquer-tee?variant=50299206434956"
     },
     {
      "label": "XL / Black Washed",
      "kg": 0.1,
-     "price": 1649,
+     "price": 1749,
      "compareAt": 2499,
-     "pricePerKg": 16490,
+     "pricePerKg": 17490,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-conquer-tee?variant=50299206467724"
     }
@@ -11193,36 +11216,36 @@
     {
      "label": "S / Midnight Black",
      "kg": 0.1,
-     "price": 949,
+     "price": 999,
      "compareAt": 1449,
-     "pricePerKg": 9490,
+     "pricePerKg": 9990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-leg-day-muscle-tank?variant=50299197194380"
     },
     {
      "label": "M / Midnight Black",
      "kg": 0.1,
-     "price": 949,
+     "price": 999,
      "compareAt": 1449,
-     "pricePerKg": 9490,
+     "pricePerKg": 9990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-leg-day-muscle-tank?variant=50299197227148"
     },
     {
      "label": "L / Midnight Black",
      "kg": 0.1,
-     "price": 949,
+     "price": 999,
      "compareAt": 1449,
-     "pricePerKg": 9490,
+     "pricePerKg": 9990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-leg-day-muscle-tank?variant=50299197259916"
     },
     {
      "label": "XL / Midnight Black",
      "kg": 0.1,
-     "price": 949,
+     "price": 999,
      "compareAt": 1449,
-     "pricePerKg": 9490,
+     "pricePerKg": 9990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-leg-day-muscle-tank?variant=50299197292684"
     }
@@ -11237,42 +11260,42 @@
    "brandSlug": "neverold",
    "title": "NVROLD Discipline Muscle Tank",
    "category": "other",
-   "image": "https://cdn.shopify.com/s/files/1/2857/5536/files/nvrold-discipline-muscle-tank-01.jpg?v=1796202177",
+   "image": "https://cdn.shopify.com/s/files/1/2857/5536/files/53884931-a6ec-4cd0-a90d-975d0d092f29.jpg?v=1796285497",
    "url": "https://rippedupnutrition.com/products/nvrold-discipline-muscle-tank",
    "variants": [
     {
      "label": "S / Smoked Graphite",
      "kg": 0.1,
-     "price": 949,
+     "price": 999,
      "compareAt": 1449,
-     "pricePerKg": 9490,
+     "pricePerKg": 9990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-discipline-muscle-tank?variant=50299264204940"
     },
     {
      "label": "M / Smoked Graphite",
      "kg": 0.1,
-     "price": 949,
+     "price": 999,
      "compareAt": 1449,
-     "pricePerKg": 9490,
+     "pricePerKg": 9990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-discipline-muscle-tank?variant=50299264237708"
     },
     {
      "label": "L / Smoked Graphite",
      "kg": 0.1,
-     "price": 949,
+     "price": 999,
      "compareAt": 1449,
-     "pricePerKg": 9490,
+     "pricePerKg": 9990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-discipline-muscle-tank?variant=50299264270476"
     },
     {
      "label": "XL / Smoked Graphite",
      "kg": 0.1,
-     "price": 949,
+     "price": 999,
      "compareAt": 1449,
-     "pricePerKg": 9490,
+     "pricePerKg": 9990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-discipline-muscle-tank?variant=50299264303244"
     }
@@ -11287,42 +11310,42 @@
    "brandSlug": "neverold",
    "title": "NVROLD PAIN Oversized Tee",
    "category": "other",
-   "image": "https://cdn.shopify.com/s/files/1/2857/5536/files/nvrold-pain-oversized-tee-01.jpg?v=1796201917",
+   "image": "https://cdn.shopify.com/s/files/1/2857/5536/files/d9d83f18-5256-48c9-bcef-c75365b9feb3.jpg?v=1796283859",
    "url": "https://rippedupnutrition.com/products/nvrold-pain-oversized-tee",
    "variants": [
     {
      "label": "S / Smoked Graphite",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-pain-oversized-tee?variant=50299284947084"
     },
     {
      "label": "M / Smoked Graphite",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-pain-oversized-tee?variant=50299285012620"
     },
     {
      "label": "L / Smoked Graphite",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-pain-oversized-tee?variant=50299285078156"
     },
     {
      "label": "XL / Smoked Graphite",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-pain-oversized-tee?variant=50299285143692"
     }
@@ -11337,114 +11360,114 @@
    "brandSlug": "neverold",
    "title": "NVROLD LIFTING CLUB RAG TOP",
    "category": "other",
-   "image": "https://cdn.shopify.com/s/files/1/2857/5536/files/DSC03622_2.jpg?v=1796203191",
+   "image": "https://cdn.shopify.com/s/files/1/2857/5536/files/DSC03622_2_fa1332da-3119-4aa9-8bc6-9477852898ca.jpg?v=1796285169",
    "url": "https://rippedupnutrition.com/products/nvrold-lifting-club-rag-top",
    "variants": [
     {
      "label": "S / Navy Grey",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-lifting-club-rag-top?variant=50299277705356"
     },
     {
      "label": "S / Black",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-lifting-club-rag-top?variant=50299277738124"
     },
     {
      "label": "S / Field Olive",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-lifting-club-rag-top?variant=62681639977100"
     },
     {
      "label": "M / Navy Grey",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-lifting-club-rag-top?variant=50299277770892"
     },
     {
      "label": "M / Black",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-lifting-club-rag-top?variant=50299277803660"
     },
     {
      "label": "M / Field Olive",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-lifting-club-rag-top?variant=62681640009868"
     },
     {
      "label": "L / Navy Grey",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-lifting-club-rag-top?variant=50299277836428"
     },
     {
      "label": "L / Black",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-lifting-club-rag-top?variant=50299277869196"
     },
     {
      "label": "L / Field Olive",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-lifting-club-rag-top?variant=62681640042636"
     },
     {
      "label": "XL / Navy Grey",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-lifting-club-rag-top?variant=50299277901964"
     },
     {
      "label": "XL / Black",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-lifting-club-rag-top?variant=50299277934732"
     },
     {
      "label": "XL / Field Olive",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-lifting-club-rag-top?variant=62681640075404"
     }
@@ -11465,36 +11488,36 @@
     {
      "label": "S / Chalk White",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-signature-oversized-tee?variant=50299243495564"
     },
     {
      "label": "M / Chalk White",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-signature-oversized-tee?variant=50299243528332"
     },
     {
      "label": "L / Chalk White",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-signature-oversized-tee?variant=50299243561100"
     },
     {
      "label": "XL / Chalk White",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-signature-oversized-tee?variant=50299243593868"
     }
@@ -11509,42 +11532,42 @@
    "brandSlug": "neverold",
    "title": "NVROLD Discipline Oversized Tee",
    "category": "other",
-   "image": "https://cdn.shopify.com/s/files/1/2857/5536/files/dsvvsvb.jpg?v=1796210721",
+   "image": "https://cdn.shopify.com/s/files/1/2857/5536/files/dsvvsvb_71699443-e1e9-4f3d-9200-06f8be836c0c.jpg?v=1796285706",
    "url": "https://rippedupnutrition.com/products/nvrold-discipline-oversized-tee",
    "variants": [
     {
      "label": "S / Midnight Black",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-discipline-oversized-tee?variant=50299218854028"
     },
     {
      "label": "M / Midnight Black",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": false,
      "url": "https://rippedupnutrition.com/products/nvrold-discipline-oversized-tee?variant=50299218886796"
     },
     {
      "label": "L / Midnight Black",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-discipline-oversized-tee?variant=50299218919564"
     },
     {
      "label": "XL / Midnight Black",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-discipline-oversized-tee?variant=50299218952332"
     }
@@ -11559,42 +11582,42 @@
    "brandSlug": "neverold",
    "title": "NVROLD SIGNATURE TANK",
    "category": "other",
-   "image": "https://cdn.shopify.com/s/files/1/2857/5536/files/nvrold-signature-tank-01.jpg?v=1796202101",
+   "image": "https://cdn.shopify.com/s/files/1/2857/5536/files/a1346e1b-1178-49e3-9d59-4e8a24816038.jpg?v=1796286046",
    "url": "https://rippedupnutrition.com/products/nvrold-signature-tank",
    "variants": [
     {
      "label": "S / Sand Beige",
      "kg": 0.1,
-     "price": 949,
+     "price": 999,
      "compareAt": 1449,
-     "pricePerKg": 9490,
+     "pricePerKg": 9990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-signature-tank?variant=50299200700556"
     },
     {
      "label": "M / Sand Beige",
      "kg": 0.1,
-     "price": 949,
+     "price": 999,
      "compareAt": 1449,
-     "pricePerKg": 9490,
+     "pricePerKg": 9990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-signature-tank?variant=50299200733324"
     },
     {
      "label": "L / Sand Beige",
      "kg": 0.1,
-     "price": 949,
+     "price": 999,
      "compareAt": 1449,
-     "pricePerKg": 9490,
+     "pricePerKg": 9990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-signature-tank?variant=50299200766092"
     },
     {
      "label": "XL / Sand Beige",
      "kg": 0.1,
-     "price": 949,
+     "price": 999,
      "compareAt": 1449,
-     "pricePerKg": 9490,
+     "pricePerKg": 9990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-signature-tank?variant=50299200798860"
     }
@@ -11609,42 +11632,42 @@
    "brandSlug": "neverold",
    "title": "NVROLD PAIN Relaxed Tee",
    "category": "other",
-   "image": "https://cdn.shopify.com/s/files/1/2857/5536/files/nvrold-pain-relaxed-tee-01.jpg?v=1796202043",
+   "image": "https://cdn.shopify.com/s/files/1/2857/5536/files/3534a559-aedb-4b3d-a278-1dd9b348faf1.jpg?v=1796287761",
    "url": "https://rippedupnutrition.com/products/nvrold-pain-relaxed-tee",
    "variants": [
     {
      "label": "S / Sand Beige",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-pain-relaxed-tee?variant=50299143520396"
     },
     {
      "label": "M / Sand Beige",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-pain-relaxed-tee?variant=50299143553164"
     },
     {
      "label": "L / Sand Beige",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-pain-relaxed-tee?variant=50299143585932"
     },
     {
      "label": "XL / Sand Beige",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-pain-relaxed-tee?variant=50299143618700"
     }
@@ -11659,114 +11682,114 @@
    "brandSlug": "neverold",
    "title": "NVROLD Ultra Soft Tank",
    "category": "other",
-   "image": "https://cdn.shopify.com/s/files/1/2857/5536/files/fbdf.jpg?v=1796208647",
+   "image": "https://cdn.shopify.com/s/files/1/2857/5536/files/ab697076-cfe6-4254-87bd-9a6088354ec8.jpg?v=1796289175",
    "url": "https://rippedupnutrition.com/products/nvrold-ultra-soft-tank",
    "variants": [
     {
      "label": "Ice Blue / S",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-ultra-soft-tank?variant=50299142209676"
     },
     {
      "label": "Ice Blue / M",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-ultra-soft-tank?variant=50299142275212"
     },
     {
      "label": "Ice Blue / L",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-ultra-soft-tank?variant=50299142340748"
     },
     {
      "label": "Ice Blue / XL",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-ultra-soft-tank?variant=50299142406284"
     },
     {
      "label": "Navy Blue / S",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-ultra-soft-tank?variant=62681654624396"
     },
     {
      "label": "Navy Blue / M",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-ultra-soft-tank?variant=62681654689932"
     },
     {
      "label": "Navy Blue / L",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-ultra-soft-tank?variant=62681654755468"
     },
     {
      "label": "Navy Blue / XL",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-ultra-soft-tank?variant=62681654821004"
     },
     {
      "label": "Black / S",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-ultra-soft-tank?variant=62681654657164"
     },
     {
      "label": "Black / M",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-ultra-soft-tank?variant=62681654722700"
     },
     {
      "label": "Black / L",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-ultra-soft-tank?variant=62681654788236"
     },
     {
      "label": "Black / XL",
      "kg": 0.1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 1859,
-     "pricePerKg": 12490,
+     "pricePerKg": 12990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-ultra-soft-tank?variant=62681654853772"
     }
@@ -11781,114 +11804,114 @@
    "brandSlug": "neverold",
    "title": "NVROLD CORE LOWER",
    "category": "other",
-   "image": "https://cdn.shopify.com/s/files/1/2857/5536/files/DSC03850_3.jpg?v=1796205382",
+   "image": "https://cdn.shopify.com/s/files/1/2857/5536/files/nvrold-core-lower-01_82e329f9-b9ff-4f9b-b081-da89e04bf222.jpg?v=1796291323",
    "url": "https://rippedupnutrition.com/products/nvrold-core-lower",
    "variants": [
     {
      "label": "S / Navy Blue",
      "kg": 0.1,
-     "price": 1499,
+     "price": 1599,
      "compareAt": 2299,
-     "pricePerKg": 14990,
+     "pricePerKg": 15990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-core-lower?variant=50299141226636"
     },
     {
      "label": "S / Melange grey",
      "kg": 0.1,
-     "price": 1499,
+     "price": 1599,
      "compareAt": 2299,
-     "pricePerKg": 14990,
+     "pricePerKg": 15990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-core-lower?variant=50299141259404"
     },
     {
      "label": "S / Rusty Brown",
      "kg": 0.1,
-     "price": 1499,
+     "price": 1599,
      "compareAt": 2299,
-     "pricePerKg": 14990,
+     "pricePerKg": 15990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-core-lower?variant=62681635389580"
     },
     {
      "label": "M / Navy Blue",
      "kg": 0.1,
-     "price": 1499,
+     "price": 1599,
      "compareAt": 2299,
-     "pricePerKg": 14990,
+     "pricePerKg": 15990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-core-lower?variant=50299141292172"
     },
     {
      "label": "M / Melange grey",
      "kg": 0.1,
-     "price": 1499,
+     "price": 1599,
      "compareAt": 2299,
-     "pricePerKg": 14990,
+     "pricePerKg": 15990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-core-lower?variant=50299141324940"
     },
     {
      "label": "M / Rusty Brown",
      "kg": 0.1,
-     "price": 1499,
+     "price": 1599,
      "compareAt": 2299,
-     "pricePerKg": 14990,
+     "pricePerKg": 15990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-core-lower?variant=62681635422348"
     },
     {
      "label": "L / Navy Blue",
      "kg": 0.1,
-     "price": 1499,
+     "price": 1599,
      "compareAt": 2299,
-     "pricePerKg": 14990,
+     "pricePerKg": 15990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-core-lower?variant=50299141357708"
     },
     {
      "label": "L / Melange grey",
      "kg": 0.1,
-     "price": 1499,
+     "price": 1599,
      "compareAt": 2299,
-     "pricePerKg": 14990,
+     "pricePerKg": 15990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-core-lower?variant=50299141390476"
     },
     {
      "label": "L / Rusty Brown",
      "kg": 0.1,
-     "price": 1499,
+     "price": 1599,
      "compareAt": 2299,
-     "pricePerKg": 14990,
+     "pricePerKg": 15990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-core-lower?variant=62681635455116"
     },
     {
      "label": "XL / Navy Blue",
      "kg": 0.1,
-     "price": 1499,
+     "price": 1599,
      "compareAt": 2299,
-     "pricePerKg": 14990,
+     "pricePerKg": 15990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-core-lower?variant=50299141423244"
     },
     {
      "label": "XL / Melange grey",
      "kg": 0.1,
-     "price": 1499,
+     "price": 1599,
      "compareAt": 2299,
-     "pricePerKg": 14990,
+     "pricePerKg": 15990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-core-lower?variant=50299141456012"
     },
     {
      "label": "XL / Rusty Brown",
      "kg": 0.1,
-     "price": 1499,
+     "price": 1599,
      "compareAt": 2299,
-     "pricePerKg": 14990,
+     "pricePerKg": 15990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-core-lower?variant=62681635487884"
     }
@@ -11909,36 +11932,36 @@
     {
      "label": "S / White",
      "kg": 0.1,
-     "price": 849,
+     "price": 899,
      "compareAt": 1289,
-     "pricePerKg": 8490,
+     "pricePerKg": 8990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-lifting-club-drop-arm-tank?variant=50299139719308"
     },
     {
      "label": "M / White",
      "kg": 0.1,
-     "price": 849,
+     "price": 899,
      "compareAt": 1289,
-     "pricePerKg": 8490,
+     "pricePerKg": 8990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-lifting-club-drop-arm-tank?variant=50299139784844"
     },
     {
      "label": "L / White",
      "kg": 0.1,
-     "price": 849,
+     "price": 899,
      "compareAt": 1289,
-     "pricePerKg": 8490,
+     "pricePerKg": 8990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-lifting-club-drop-arm-tank?variant=50299139850380"
     },
     {
      "label": "XL / White",
      "kg": 0.1,
-     "price": 849,
+     "price": 899,
      "compareAt": 1289,
-     "pricePerKg": 8490,
+     "pricePerKg": 8990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-lifting-club-drop-arm-tank?variant=50299139915916"
     }
@@ -11959,72 +11982,72 @@
     {
      "label": "S / Black",
      "kg": 0.1,
-     "price": 949,
+     "price": 999,
      "compareAt": 1449,
-     "pricePerKg": 9490,
+     "pricePerKg": 9990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-lifting-club-stringer?variant=50257705599116"
     },
     {
      "label": "S / White",
      "kg": 0.1,
-     "price": 949,
+     "price": 999,
      "compareAt": 1449,
-     "pricePerKg": 9490,
+     "pricePerKg": 9990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-lifting-club-stringer?variant=50257705631884"
     },
     {
      "label": "M / Black",
      "kg": 0.1,
-     "price": 949,
+     "price": 999,
      "compareAt": 1449,
-     "pricePerKg": 9490,
+     "pricePerKg": 9990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-lifting-club-stringer?variant=50257705664652"
     },
     {
      "label": "M / White",
      "kg": 0.1,
-     "price": 949,
+     "price": 999,
      "compareAt": 1449,
-     "pricePerKg": 9490,
+     "pricePerKg": 9990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-lifting-club-stringer?variant=50257705697420"
     },
     {
      "label": "L / Black",
      "kg": 0.1,
-     "price": 949,
+     "price": 999,
      "compareAt": 1449,
-     "pricePerKg": 9490,
+     "pricePerKg": 9990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-lifting-club-stringer?variant=50257705730188"
     },
     {
      "label": "L / White",
      "kg": 0.1,
-     "price": 949,
+     "price": 999,
      "compareAt": 1449,
-     "pricePerKg": 9490,
+     "pricePerKg": 9990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-lifting-club-stringer?variant=50257705762956"
     },
     {
      "label": "XL / Black",
      "kg": 0.1,
-     "price": 949,
+     "price": 999,
      "compareAt": 1449,
-     "pricePerKg": 9490,
+     "pricePerKg": 9990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-lifting-club-stringer?variant=50257705795724"
     },
     {
      "label": "XL / White",
      "kg": 0.1,
-     "price": 949,
+     "price": 999,
      "compareAt": 1449,
-     "pricePerKg": 9490,
+     "pricePerKg": 9990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-lifting-club-stringer?variant=50257705828492"
     }
@@ -12045,180 +12068,180 @@
     {
      "label": "S / Slate Blue",
      "kg": 0.1,
-     "price": 749,
+     "price": 799,
      "compareAt": 1149,
-     "pricePerKg": 7490,
+     "pricePerKg": 7990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-classic-rib-tank?variant=50299275182220"
     },
     {
      "label": "S / Midnight Black",
      "kg": 0.1,
-     "price": 749,
+     "price": 799,
      "compareAt": 1149,
-     "pricePerKg": 7490,
+     "pricePerKg": 7990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-classic-rib-tank?variant=50299276361868"
     },
     {
      "label": "S / Street Olive",
      "kg": 0.1,
-     "price": 749,
+     "price": 799,
      "compareAt": 1149,
-     "pricePerKg": 7490,
+     "pricePerKg": 7990,
      "available": false,
      "url": "https://rippedupnutrition.com/products/nvrold-classic-rib-tank?variant=62682402619532"
     },
     {
      "label": "S / Chalk White",
      "kg": 0.1,
-     "price": 749,
+     "price": 799,
      "compareAt": 1149,
-     "pricePerKg": 7490,
+     "pricePerKg": 7990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-classic-rib-tank?variant=62682402652300"
     },
     {
      "label": "S / Carbon Ash",
      "kg": 0.1,
-     "price": 749,
+     "price": 799,
      "compareAt": 1149,
-     "pricePerKg": 7490,
+     "pricePerKg": 7990,
      "available": false,
      "url": "https://rippedupnutrition.com/products/nvrold-classic-rib-tank?variant=62682402685068"
     },
     {
      "label": "M / Slate Blue",
      "kg": 0.1,
-     "price": 749,
+     "price": 799,
      "compareAt": 1149,
-     "pricePerKg": 7490,
+     "pricePerKg": 7990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-classic-rib-tank?variant=50299275214988"
     },
     {
      "label": "M / Midnight Black",
      "kg": 0.1,
-     "price": 749,
+     "price": 799,
      "compareAt": 1149,
-     "pricePerKg": 7490,
-     "available": true,
+     "pricePerKg": 7990,
+     "available": false,
      "url": "https://rippedupnutrition.com/products/nvrold-classic-rib-tank?variant=50299276394636"
     },
     {
      "label": "M / Street Olive",
      "kg": 0.1,
-     "price": 749,
+     "price": 799,
      "compareAt": 1149,
-     "pricePerKg": 7490,
+     "pricePerKg": 7990,
      "available": false,
      "url": "https://rippedupnutrition.com/products/nvrold-classic-rib-tank?variant=62682402750604"
     },
     {
      "label": "M / Chalk White",
      "kg": 0.1,
-     "price": 749,
+     "price": 799,
      "compareAt": 1149,
-     "pricePerKg": 7490,
+     "pricePerKg": 7990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-classic-rib-tank?variant=62682402783372"
     },
     {
      "label": "M / Carbon Ash",
      "kg": 0.1,
-     "price": 749,
+     "price": 799,
      "compareAt": 1149,
-     "pricePerKg": 7490,
+     "pricePerKg": 7990,
      "available": false,
      "url": "https://rippedupnutrition.com/products/nvrold-classic-rib-tank?variant=62682402816140"
     },
     {
      "label": "L / Slate Blue",
      "kg": 0.1,
-     "price": 749,
+     "price": 799,
      "compareAt": 1149,
-     "pricePerKg": 7490,
+     "pricePerKg": 7990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-classic-rib-tank?variant=50299275247756"
     },
     {
      "label": "L / Midnight Black",
      "kg": 0.1,
-     "price": 749,
+     "price": 799,
      "compareAt": 1149,
-     "pricePerKg": 7490,
+     "pricePerKg": 7990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-classic-rib-tank?variant=50299276427404"
     },
     {
      "label": "L / Street Olive",
      "kg": 0.1,
-     "price": 749,
+     "price": 799,
      "compareAt": 1149,
-     "pricePerKg": 7490,
+     "pricePerKg": 7990,
      "available": false,
      "url": "https://rippedupnutrition.com/products/nvrold-classic-rib-tank?variant=62682402881676"
     },
     {
      "label": "L / Chalk White",
      "kg": 0.1,
-     "price": 749,
+     "price": 799,
      "compareAt": 1149,
-     "pricePerKg": 7490,
+     "pricePerKg": 7990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-classic-rib-tank?variant=62682402914444"
     },
     {
      "label": "L / Carbon Ash",
      "kg": 0.1,
-     "price": 749,
+     "price": 799,
      "compareAt": 1149,
-     "pricePerKg": 7490,
+     "pricePerKg": 7990,
      "available": false,
      "url": "https://rippedupnutrition.com/products/nvrold-classic-rib-tank?variant=62682402947212"
     },
     {
      "label": "XL / Slate Blue",
      "kg": 0.1,
-     "price": 749,
+     "price": 799,
      "compareAt": 1149,
-     "pricePerKg": 7490,
+     "pricePerKg": 7990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-classic-rib-tank?variant=50299275280524"
     },
     {
      "label": "XL / Midnight Black",
      "kg": 0.1,
-     "price": 749,
+     "price": 799,
      "compareAt": 1149,
-     "pricePerKg": 7490,
+     "pricePerKg": 7990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-classic-rib-tank?variant=50299276460172"
     },
     {
      "label": "XL / Street Olive",
      "kg": 0.1,
-     "price": 749,
+     "price": 799,
      "compareAt": 1149,
-     "pricePerKg": 7490,
+     "pricePerKg": 7990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-classic-rib-tank?variant=62682403012748"
     },
     {
      "label": "XL / Chalk White",
      "kg": 0.1,
-     "price": 749,
+     "price": 799,
      "compareAt": 1149,
-     "pricePerKg": 7490,
+     "pricePerKg": 7990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-classic-rib-tank?variant=62682403045516"
     },
     {
      "label": "XL / Carbon Ash",
      "kg": 0.1,
-     "price": 749,
+     "price": 799,
      "compareAt": 1149,
-     "pricePerKg": 7490,
+     "pricePerKg": 7990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-classic-rib-tank?variant=62682403078284"
     }
@@ -12239,54 +12262,54 @@
     {
      "label": "Mawa Malai Kulfi / 2 Kg (4.4lbs)",
      "kg": 2,
-     "price": 4249,
+     "price": 3799,
      "compareAt": 7099,
-     "pricePerKg": 2125,
+     "pricePerKg": 1900,
      "available": true,
      "url": "https://rippedupnutrition.com/products/impactprotein?variant=61228735627404"
     },
     {
      "label": "Mawa Malai Kulfi / 1 Kg (2.2lbs)",
      "kg": 1,
-     "price": 2249,
+     "price": 1999,
      "compareAt": 3599,
-     "pricePerKg": 2249,
+     "pricePerKg": 1999,
      "available": true,
      "url": "https://rippedupnutrition.com/products/impactprotein?variant=61228735660172"
     },
     {
      "label": "Mawa Malai Kulfi / 4 Kg (8.8lbs)",
      "kg": 4,
-     "price": 8099,
+     "price": 7499,
      "compareAt": 14198,
-     "pricePerKg": 2025,
+     "pricePerKg": 1875,
      "available": true,
      "url": "https://rippedupnutrition.com/products/impactprotein?variant=61667857629324"
     },
     {
      "label": "Double Chocolate / 2 Kg (4.4lbs)",
      "kg": 2,
-     "price": 4249,
+     "price": 3799,
      "compareAt": 7099,
-     "pricePerKg": 2125,
+     "pricePerKg": 1900,
      "available": true,
      "url": "https://rippedupnutrition.com/products/impactprotein?variant=61228735692940"
     },
     {
      "label": "Double Chocolate / 1 Kg (2.2lbs)",
      "kg": 1,
-     "price": 2249,
+     "price": 1999,
      "compareAt": 3599,
-     "pricePerKg": 2249,
+     "pricePerKg": 1999,
      "available": true,
      "url": "https://rippedupnutrition.com/products/impactprotein?variant=61228735725708"
     },
     {
      "label": "Double Chocolate / 4 Kg (8.8lbs)",
      "kg": 4,
-     "price": 8099,
+     "price": 7499,
      "compareAt": 14198,
-     "pricePerKg": 2025,
+     "pricePerKg": 1875,
      "available": true,
      "url": "https://rippedupnutrition.com/products/impactprotein?variant=61667857662092"
     }
@@ -12307,36 +12330,36 @@
     {
      "label": "S / Grey",
      "kg": 0.1,
-     "price": 849,
+     "price": 899,
      "compareAt": 1499,
-     "pricePerKg": 8490,
+     "pricePerKg": 8990,
      "available": false,
      "url": "https://rippedupnutrition.com/products/run-rag-tshirt?variant=52647139213452"
     },
     {
      "label": "M / Grey",
      "kg": 0.1,
-     "price": 849,
+     "price": 899,
      "compareAt": 1499,
-     "pricePerKg": 8490,
+     "pricePerKg": 8990,
      "available": false,
      "url": "https://rippedupnutrition.com/products/run-rag-tshirt?variant=52647139278988"
     },
     {
      "label": "L / Grey",
      "kg": 0.1,
-     "price": 849,
+     "price": 899,
      "compareAt": 1499,
-     "pricePerKg": 8490,
+     "pricePerKg": 8990,
      "available": false,
      "url": "https://rippedupnutrition.com/products/run-rag-tshirt?variant=52647139344524"
     },
     {
      "label": "XL / Grey",
      "kg": 0.1,
-     "price": 849,
+     "price": 899,
      "compareAt": 1499,
-     "pricePerKg": 8490,
+     "pricePerKg": 8990,
      "available": false,
      "url": "https://rippedupnutrition.com/products/run-rag-tshirt?variant=52647139410060"
     }
@@ -12357,36 +12380,36 @@
     {
      "label": "S / White",
      "kg": 0.1,
-     "price": 749,
+     "price": 799,
      "compareAt": 1299,
-     "pricePerKg": 7490,
+     "pricePerKg": 7990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/run-deep-armhole-tank?variant=52647108673676"
     },
     {
      "label": "M / White",
      "kg": 0.1,
-     "price": 749,
+     "price": 799,
      "compareAt": 1299,
-     "pricePerKg": 7490,
+     "pricePerKg": 7990,
      "available": false,
      "url": "https://rippedupnutrition.com/products/run-deep-armhole-tank?variant=52647108706444"
     },
     {
      "label": "L / White",
      "kg": 0.1,
-     "price": 749,
+     "price": 799,
      "compareAt": 1299,
-     "pricePerKg": 7490,
+     "pricePerKg": 7990,
      "available": false,
      "url": "https://rippedupnutrition.com/products/run-deep-armhole-tank?variant=52647108739212"
     },
     {
      "label": "XL / White",
      "kg": 0.1,
-     "price": 749,
+     "price": 799,
      "compareAt": 1299,
-     "pricePerKg": 7490,
+     "pricePerKg": 7990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/run-deep-armhole-tank?variant=52647108771980"
     }
@@ -12407,36 +12430,36 @@
     {
      "label": "S / Dark Grey",
      "kg": 0.1,
-     "price": 749,
+     "price": 799,
      "compareAt": 1299,
-     "pricePerKg": 7490,
+     "pricePerKg": 7990,
      "available": false,
      "url": "https://rippedupnutrition.com/products/run-muscle-tank?variant=52647081836684"
     },
     {
      "label": "M / Dark Grey",
      "kg": 0.1,
-     "price": 749,
+     "price": 799,
      "compareAt": 1299,
-     "pricePerKg": 7490,
+     "pricePerKg": 7990,
      "available": false,
      "url": "https://rippedupnutrition.com/products/run-muscle-tank?variant=52647081869452"
     },
     {
      "label": "L / Dark Grey",
      "kg": 0.1,
-     "price": 749,
+     "price": 799,
      "compareAt": 1299,
-     "pricePerKg": 7490,
+     "pricePerKg": 7990,
      "available": false,
      "url": "https://rippedupnutrition.com/products/run-muscle-tank?variant=52647081902220"
     },
     {
      "label": "XL / Dark Grey",
      "kg": 0.1,
-     "price": 749,
+     "price": 799,
      "compareAt": 1299,
-     "pricePerKg": 7490,
+     "pricePerKg": 7990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/run-muscle-tank?variant=52647081934988"
     }
@@ -12457,36 +12480,36 @@
     {
      "label": "S / White",
      "kg": 0.1,
-     "price": 749,
+     "price": 799,
      "compareAt": 1299,
-     "pricePerKg": 7490,
+     "pricePerKg": 7990,
      "available": false,
      "url": "https://rippedupnutrition.com/products/1043-heritage-ringer-tee-copy?variant=52646620201100"
     },
     {
      "label": "M / White",
      "kg": 0.1,
-     "price": 749,
+     "price": 799,
      "compareAt": 1299,
-     "pricePerKg": 7490,
+     "pricePerKg": 7990,
      "available": false,
      "url": "https://rippedupnutrition.com/products/1043-heritage-ringer-tee-copy?variant=52646620233868"
     },
     {
      "label": "L / White",
      "kg": 0.1,
-     "price": 749,
+     "price": 799,
      "compareAt": 1299,
-     "pricePerKg": 7490,
+     "pricePerKg": 7990,
      "available": false,
      "url": "https://rippedupnutrition.com/products/1043-heritage-ringer-tee-copy?variant=52646620266636"
     },
     {
      "label": "XL / White",
      "kg": 0.1,
-     "price": 749,
+     "price": 799,
      "compareAt": 1299,
-     "pricePerKg": 7490,
+     "pricePerKg": 7990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/1043-heritage-ringer-tee-copy?variant=52646620299404"
     }
@@ -13131,9 +13154,9 @@
     {
      "label": "60 Veg Capsules",
      "kg": 0.1,
-     "price": 1049,
+     "price": 1099,
      "compareAt": 1799,
-     "pricePerKg": 10490,
+     "pricePerKg": 10990,
      "available": false,
      "url": "https://rippedupnutrition.com/products/zma-advanced-night-recovery-formula-60-veg-capsules?variant=45654880419980"
     }
@@ -13154,9 +13177,9 @@
     {
      "label": "550ml",
      "kg": 0.1,
-     "price": 249,
+     "price": 299,
      "compareAt": 499,
-     "pricePerKg": 2490,
+     "pricePerKg": 2990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/plastic-shaker?variant=45614383693964"
     }
@@ -13177,54 +13200,54 @@
     {
      "label": "Strawberry Lemonade / 150gm (15 servings)",
      "kg": 0.15,
-     "price": 1049,
+     "price": 1099,
      "compareAt": 1799,
-     "pricePerKg": 6993,
+     "pricePerKg": 7327,
      "available": true,
      "url": "https://rippedupnutrition.com/products/conquer-ultra-maxx-preworkout-150gm?variant=43781509218444"
     },
     {
      "label": "Passion Fruit / 150gm (15 servings)",
      "kg": 0.15,
-     "price": 1049,
+     "price": 1099,
      "compareAt": 1799,
-     "pricePerKg": 6993,
+     "pricePerKg": 7327,
      "available": true,
      "url": "https://rippedupnutrition.com/products/conquer-ultra-maxx-preworkout-150gm?variant=43781509251212"
     },
     {
      "label": "Peach Mango / 150gm (15 servings)",
      "kg": 0.15,
-     "price": 1049,
+     "price": 1099,
      "compareAt": 1799,
-     "pricePerKg": 6993,
+     "pricePerKg": 7327,
      "available": true,
      "url": "https://rippedupnutrition.com/products/conquer-ultra-maxx-preworkout-150gm?variant=43781509283980"
     },
     {
      "label": "Watermelon Mint / 150gm (15 servings)",
      "kg": 0.15,
-     "price": 1049,
+     "price": 1099,
      "compareAt": 1799,
-     "pricePerKg": 6993,
+     "pricePerKg": 7327,
      "available": true,
      "url": "https://rippedupnutrition.com/products/conquer-ultra-maxx-preworkout-150gm?variant=43781509316748"
     },
     {
      "label": "Iced Cola / 150gm (15 servings)",
      "kg": 0.15,
-     "price": 1049,
+     "price": 1099,
      "compareAt": 1799,
-     "pricePerKg": 6993,
+     "pricePerKg": 7327,
      "available": true,
      "url": "https://rippedupnutrition.com/products/conquer-ultra-maxx-preworkout-150gm?variant=43781509349516"
     },
     {
      "label": "Guava Burst / 150gm (15 servings)",
      "kg": 0.15,
-     "price": 1049,
+     "price": 1099,
      "compareAt": 1799,
-     "pricePerKg": 6993,
+     "pricePerKg": 7327,
      "available": true,
      "url": "https://rippedupnutrition.com/products/conquer-ultra-maxx-preworkout-150gm?variant=43781509382284"
     }
@@ -13245,54 +13268,54 @@
     {
      "label": "Black Currant / 200gm (20 servings)",
      "kg": 0.2,
-     "price": 1449,
+     "price": 1499,
      "compareAt": 2499,
-     "pricePerKg": 7245,
+     "pricePerKg": 7495,
      "available": true,
      "url": "https://rippedupnutrition.com/products/veg-collagen-plant-based?variant=44114906251404"
     },
     {
      "label": "Black Currant / 400gm (40 servings)",
      "kg": 0.4,
-     "price": 2849,
+     "price": 2999,
      "compareAt": 4998,
-     "pricePerKg": 7123,
+     "pricePerKg": 7498,
      "available": true,
      "url": "https://rippedupnutrition.com/products/veg-collagen-plant-based?variant=45620233273484"
     },
     {
      "label": "Guava / 200gm (20 servings)",
      "kg": 0.2,
-     "price": 1449,
+     "price": 1499,
      "compareAt": 2499,
-     "pricePerKg": 7245,
+     "pricePerKg": 7495,
      "available": true,
      "url": "https://rippedupnutrition.com/products/veg-collagen-plant-based?variant=44114906284172"
     },
     {
      "label": "Guava / 400gm (40 servings)",
      "kg": 0.4,
-     "price": 2849,
+     "price": 2999,
      "compareAt": 4998,
-     "pricePerKg": 7123,
+     "pricePerKg": 7498,
      "available": true,
      "url": "https://rippedupnutrition.com/products/veg-collagen-plant-based?variant=45620233306252"
     },
     {
      "label": "Orange / 200gm (20 servings)",
      "kg": 0.2,
-     "price": 1449,
+     "price": 1499,
      "compareAt": 2499,
-     "pricePerKg": 7245,
+     "pricePerKg": 7495,
      "available": true,
      "url": "https://rippedupnutrition.com/products/veg-collagen-plant-based?variant=44114906316940"
     },
     {
      "label": "Orange / 400gm (40 servings)",
      "kg": 0.4,
-     "price": 2849,
+     "price": 2999,
      "compareAt": 4998,
-     "pricePerKg": 7123,
+     "pricePerKg": 7498,
      "available": true,
      "url": "https://rippedupnutrition.com/products/veg-collagen-plant-based?variant=45620233339020"
     }
@@ -13313,9 +13336,9 @@
     {
      "label": "90 Tablets",
      "kg": 0.1,
-     "price": 1149,
+     "price": 1199,
      "compareAt": 1999,
-     "pricePerKg": 11490,
+     "pricePerKg": 11990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/liver-detox?variant=43957833924748"
     }
@@ -13336,9 +13359,9 @@
     {
      "label": "60 Tablets",
      "kg": 0.1,
-     "price": 849,
+     "price": 899,
      "compareAt": 1499,
-     "pricePerKg": 8490,
+     "pricePerKg": 8990,
      "available": false,
      "url": "https://rippedupnutrition.com/products/multivitamin-probiotics?variant=43950757281932"
     }
@@ -13359,9 +13382,9 @@
     {
      "label": "60 Capsules",
      "kg": 0.1,
-     "price": 1049,
+     "price": 1099,
      "compareAt": 1799,
-     "pricePerKg": 10490,
+     "pricePerKg": 10990,
      "available": false,
      "url": "https://rippedupnutrition.com/products/k2-d3-k2-55-mcg-d3-1500-iu?variant=39508030193804"
     }
@@ -13382,9 +13405,9 @@
     {
      "label": "60 Tablets",
      "kg": 0.1,
-     "price": 1149,
+     "price": 1199,
      "compareAt": 1999,
-     "pricePerKg": 11490,
+     "pricePerKg": 11990,
      "available": false,
      "url": "https://rippedupnutrition.com/products/vein-rage-nitric-oxide-stimulator?variant=43663670280332"
     }
@@ -13405,108 +13428,108 @@
     {
      "label": "Black Currant / 200 GM (20 Servings)",
      "kg": 0.2,
-     "price": 1049,
+     "price": 1099,
      "compareAt": 1799,
-     "pricePerKg": 5245,
+     "pricePerKg": 5495,
      "available": true,
      "url": "https://rippedupnutrition.com/products/marine-collagen?variant=44352925139084"
     },
     {
      "label": "Black Currant / 400GM (40 Servings)",
      "kg": 0.4,
-     "price": 2049,
+     "price": 2149,
      "compareAt": 3598,
-     "pricePerKg": 5123,
+     "pricePerKg": 5373,
      "available": true,
      "url": "https://rippedupnutrition.com/products/marine-collagen?variant=44352926711948"
     },
     {
      "label": "Guava / 200 GM (20 Servings)",
      "kg": 0.2,
-     "price": 1049,
+     "price": 1099,
      "compareAt": 1799,
-     "pricePerKg": 5245,
+     "pricePerKg": 5495,
      "available": true,
      "url": "https://rippedupnutrition.com/products/marine-collagen?variant=43436067356812"
     },
     {
      "label": "Guava / 400GM (40 Servings)",
      "kg": 0.4,
-     "price": 2049,
+     "price": 2149,
      "compareAt": 3598,
-     "pricePerKg": 5123,
+     "pricePerKg": 5373,
      "available": true,
      "url": "https://rippedupnutrition.com/products/marine-collagen?variant=44127218434188"
     },
     {
      "label": "Orange / 200 GM (20 Servings)",
      "kg": 0.2,
-     "price": 1049,
+     "price": 1099,
      "compareAt": 1799,
-     "pricePerKg": 5245,
+     "pricePerKg": 5495,
      "available": true,
      "url": "https://rippedupnutrition.com/products/marine-collagen?variant=43436067422348"
     },
     {
      "label": "Orange / 400GM (40 Servings)",
      "kg": 0.4,
-     "price": 2049,
+     "price": 2149,
      "compareAt": 3598,
-     "pricePerKg": 5123,
+     "pricePerKg": 5373,
      "available": true,
      "url": "https://rippedupnutrition.com/products/marine-collagen?variant=44127218532492"
     },
     {
      "label": "Kiwi Strawberry / 200 GM (20 Servings)",
      "kg": 0.2,
-     "price": 1049,
+     "price": 1099,
      "compareAt": 1799,
-     "pricePerKg": 5245,
+     "pricePerKg": 5495,
      "available": true,
      "url": "https://rippedupnutrition.com/products/marine-collagen?variant=44213606842508"
     },
     {
      "label": "Kiwi Strawberry / 400GM (40 Servings)",
      "kg": 0.4,
-     "price": 2049,
+     "price": 2149,
      "compareAt": 3598,
-     "pricePerKg": 5123,
+     "pricePerKg": 5373,
      "available": true,
      "url": "https://rippedupnutrition.com/products/marine-collagen?variant=44352927269004"
     },
     {
      "label": "Lychee / 200 GM (20 Servings)",
      "kg": 0.2,
-     "price": 1049,
+     "price": 1099,
      "compareAt": 1799,
-     "pricePerKg": 5245,
+     "pricePerKg": 5495,
      "available": true,
      "url": "https://rippedupnutrition.com/products/marine-collagen?variant=43436067324044"
     },
     {
      "label": "Lychee / 400GM (40 Servings)",
      "kg": 0.4,
-     "price": 2049,
+     "price": 2149,
      "compareAt": 3598,
-     "pricePerKg": 5123,
+     "pricePerKg": 5373,
      "available": true,
      "url": "https://rippedupnutrition.com/products/marine-collagen?variant=44127218466956"
     },
     {
      "label": "Lightning Lemon / 200 GM (20 Servings)",
      "kg": 0.2,
-     "price": 1049,
+     "price": 1099,
      "compareAt": 1799,
-     "pricePerKg": 5245,
+     "pricePerKg": 5495,
      "available": true,
      "url": "https://rippedupnutrition.com/products/marine-collagen?variant=43436067389580"
     },
     {
      "label": "Lightning Lemon / 400GM (40 Servings)",
      "kg": 0.4,
-     "price": 2049,
+     "price": 2149,
      "compareAt": 3598,
-     "pricePerKg": 5123,
+     "pricePerKg": 5373,
      "available": true,
      "url": "https://rippedupnutrition.com/products/marine-collagen?variant=44127218499724"
     }
@@ -13527,9 +13550,9 @@
     {
      "label": "Steel Shaker",
      "kg": 0.1,
-     "price": 549,
+     "price": 599,
      "compareAt": 999,
-     "pricePerKg": 5490,
+     "pricePerKg": 5990,
      "available": false,
      "url": "https://rippedupnutrition.com/products/iso-rich-steel-shaker?variant=42152848326796"
     }
@@ -13618,108 +13641,108 @@
     {
      "label": "Strawberry Lemonade / 150gm (15 servings)",
      "kg": 0.15,
-     "price": 1049,
+     "price": 1099,
      "compareAt": 1799,
-     "pricePerKg": 6993,
+     "pricePerKg": 7327,
      "available": true,
      "url": "https://rippedupnutrition.com/products/conquer-ultra-maxx-preworkout?variant=43731513901196"
     },
     {
      "label": "Strawberry Lemonade / 300gm (30 servings)",
      "kg": 0.3,
-     "price": 1699,
+     "price": 1799,
      "compareAt": 2999,
-     "pricePerKg": 5663,
+     "pricePerKg": 5997,
      "available": true,
      "url": "https://rippedupnutrition.com/products/conquer-ultra-maxx-preworkout?variant=42007550492812"
     },
     {
      "label": "Passion Fruit / 150gm (15 servings)",
      "kg": 0.15,
-     "price": 1049,
+     "price": 1099,
      "compareAt": 1799,
-     "pricePerKg": 6993,
+     "pricePerKg": 7327,
      "available": true,
      "url": "https://rippedupnutrition.com/products/conquer-ultra-maxx-preworkout?variant=43731513933964"
     },
     {
      "label": "Passion Fruit / 300gm (30 servings)",
      "kg": 0.3,
-     "price": 1699,
+     "price": 1799,
      "compareAt": 2999,
-     "pricePerKg": 5663,
+     "pricePerKg": 5997,
      "available": true,
      "url": "https://rippedupnutrition.com/products/conquer-ultra-maxx-preworkout?variant=42779475247244"
     },
     {
      "label": "Peach Mango / 150gm (15 servings)",
      "kg": 0.15,
-     "price": 1049,
+     "price": 1099,
      "compareAt": 1799,
-     "pricePerKg": 6993,
+     "pricePerKg": 7327,
      "available": true,
      "url": "https://rippedupnutrition.com/products/conquer-ultra-maxx-preworkout?variant=43731513966732"
     },
     {
      "label": "Peach Mango / 300gm (30 servings)",
      "kg": 0.3,
-     "price": 1699,
+     "price": 1799,
      "compareAt": 2999,
-     "pricePerKg": 5663,
+     "pricePerKg": 5997,
      "available": true,
      "url": "https://rippedupnutrition.com/products/conquer-ultra-maxx-preworkout?variant=42007550525580"
     },
     {
      "label": "Watermelon Mint / 150gm (15 servings)",
      "kg": 0.15,
-     "price": 1049,
+     "price": 1099,
      "compareAt": 1799,
-     "pricePerKg": 6993,
+     "pricePerKg": 7327,
      "available": true,
      "url": "https://rippedupnutrition.com/products/conquer-ultra-maxx-preworkout?variant=43731513999500"
     },
     {
      "label": "Watermelon Mint / 300gm (30 servings)",
      "kg": 0.3,
-     "price": 1699,
+     "price": 1799,
      "compareAt": 2999,
-     "pricePerKg": 5663,
+     "pricePerKg": 5997,
      "available": true,
      "url": "https://rippedupnutrition.com/products/conquer-ultra-maxx-preworkout?variant=42372406182028"
     },
     {
      "label": "Iced Cola / 150gm (15 servings)",
      "kg": 0.15,
-     "price": 1049,
+     "price": 1099,
      "compareAt": 1799,
-     "pricePerKg": 6993,
+     "pricePerKg": 7327,
      "available": true,
      "url": "https://rippedupnutrition.com/products/conquer-ultra-maxx-preworkout?variant=43731514032268"
     },
     {
      "label": "Iced Cola / 300gm (30 servings)",
      "kg": 0.3,
-     "price": 1699,
+     "price": 1799,
      "compareAt": 2999,
-     "pricePerKg": 5663,
+     "pricePerKg": 5997,
      "available": true,
      "url": "https://rippedupnutrition.com/products/conquer-ultra-maxx-preworkout?variant=43388215197836"
     },
     {
      "label": "Guava Burst / 150gm (15 servings)",
      "kg": 0.15,
-     "price": 1049,
+     "price": 1099,
      "compareAt": 1799,
-     "pricePerKg": 6993,
+     "pricePerKg": 7327,
      "available": true,
      "url": "https://rippedupnutrition.com/products/conquer-ultra-maxx-preworkout?variant=43731514065036"
     },
     {
      "label": "Guava Burst / 300gm (30 servings)",
      "kg": 0.3,
-     "price": 1699,
+     "price": 1799,
      "compareAt": 2999,
-     "pricePerKg": 5663,
+     "pricePerKg": 5997,
      "available": true,
      "url": "https://rippedupnutrition.com/products/conquer-ultra-maxx-preworkout?variant=43388215230604"
     }
@@ -13763,126 +13786,126 @@
     {
      "label": "Spicy Guava / 150GM (30 Servings)",
      "kg": 0.15,
-     "price": 1049,
+     "price": 1099,
      "compareAt": 1799,
-     "pricePerKg": 6993,
+     "pricePerKg": 7327,
      "available": true,
      "url": "https://rippedupnutrition.com/products/alpha-shred-pro-series?variant=43440582918284"
     },
     {
      "label": "Spicy Guava / 300GM (60 Servings)",
      "kg": 0.3,
-     "price": 2049,
+     "price": 2149,
      "compareAt": 3599,
-     "pricePerKg": 6830,
+     "pricePerKg": 7163,
      "available": true,
      "url": "https://rippedupnutrition.com/products/alpha-shred-pro-series?variant=43899060158604"
     },
     {
      "label": "Cola Fizz / 150GM (30 Servings)",
      "kg": 0.15,
-     "price": 1049,
+     "price": 1099,
      "compareAt": 1799,
-     "pricePerKg": 6993,
+     "pricePerKg": 7327,
      "available": true,
      "url": "https://rippedupnutrition.com/products/alpha-shred-pro-series?variant=43436244795532"
     },
     {
      "label": "Cola Fizz / 300GM (60 Servings)",
      "kg": 0.3,
-     "price": 2049,
+     "price": 2149,
      "compareAt": 3599,
-     "pricePerKg": 6830,
+     "pricePerKg": 7163,
      "available": true,
      "url": "https://rippedupnutrition.com/products/alpha-shred-pro-series?variant=43899060125836"
     },
     {
      "label": "Kiwi Strawberry / 150GM (30 Servings)",
      "kg": 0.15,
-     "price": 1049,
+     "price": 1099,
      "compareAt": 1799,
-     "pricePerKg": 6993,
+     "pricePerKg": 7327,
      "available": true,
      "url": "https://rippedupnutrition.com/products/alpha-shred-pro-series?variant=42097405624460"
     },
     {
      "label": "Kiwi Strawberry / 300GM (60 Servings)",
      "kg": 0.3,
-     "price": 2049,
+     "price": 2149,
      "compareAt": 3599,
-     "pricePerKg": 6830,
+     "pricePerKg": 7163,
      "available": true,
      "url": "https://rippedupnutrition.com/products/alpha-shred-pro-series?variant=43899060191372"
     },
     {
      "label": "Lightning Lemonade / 150GM (30 Servings)",
      "kg": 0.15,
-     "price": 1049,
+     "price": 1099,
      "compareAt": 1799,
-     "pricePerKg": 6993,
+     "pricePerKg": 7327,
      "available": true,
      "url": "https://rippedupnutrition.com/products/alpha-shred-pro-series?variant=42097405689996"
     },
     {
      "label": "Lightning Lemonade / 300GM (60 Servings)",
      "kg": 0.3,
-     "price": 2049,
+     "price": 2149,
      "compareAt": 3599,
-     "pricePerKg": 6830,
+     "pricePerKg": 7163,
      "available": true,
      "url": "https://rippedupnutrition.com/products/alpha-shred-pro-series?variant=43899060256908"
     },
     {
      "label": "Mango Pineapple / 150GM (30 Servings)",
      "kg": 0.15,
-     "price": 1049,
+     "price": 1099,
      "compareAt": 1799,
-     "pricePerKg": 6993,
+     "pricePerKg": 7327,
      "available": true,
      "url": "https://rippedupnutrition.com/products/alpha-shred-pro-series?variant=42097405591692"
     },
     {
      "label": "Mango Pineapple / 300GM (60 Servings)",
      "kg": 0.3,
-     "price": 2049,
+     "price": 2149,
      "compareAt": 3599,
-     "pricePerKg": 6830,
+     "pricePerKg": 7163,
      "available": true,
      "url": "https://rippedupnutrition.com/products/alpha-shred-pro-series?variant=43899060224140"
     },
     {
      "label": "Cold Brew Coffee / 150GM (30 Servings)",
      "kg": 0.15,
-     "price": 1049,
+     "price": 1099,
      "compareAt": 1799,
-     "pricePerKg": 6993,
+     "pricePerKg": 7327,
      "available": true,
      "url": "https://rippedupnutrition.com/products/alpha-shred-pro-series?variant=42097405657228"
     },
     {
      "label": "Cold Brew Coffee / 300GM (60 Servings)",
      "kg": 0.3,
-     "price": 2049,
+     "price": 2149,
      "compareAt": 3599,
-     "pricePerKg": 6830,
+     "pricePerKg": 7163,
      "available": true,
      "url": "https://rippedupnutrition.com/products/alpha-shred-pro-series?variant=43899060289676"
     },
     {
      "label": "Orange Mango / 150GM (30 Servings)",
      "kg": 0.15,
-     "price": 1049,
+     "price": 1099,
      "compareAt": 1799,
-     "pricePerKg": 6993,
+     "pricePerKg": 7327,
      "available": true,
      "url": "https://rippedupnutrition.com/products/alpha-shred-pro-series?variant=43450120896652"
     },
     {
      "label": "Orange Mango / 300GM (60 Servings)",
      "kg": 0.3,
-     "price": 2049,
+     "price": 2149,
      "compareAt": 3599,
-     "pricePerKg": 6830,
+     "pricePerKg": 7163,
      "available": true,
      "url": "https://rippedupnutrition.com/products/alpha-shred-pro-series?variant=43899060322444"
     }
@@ -13944,54 +13967,54 @@
     {
      "label": "Choco Muffin / 1.81 Kg (4lbs)",
      "kg": 1.81,
-     "price": 10149,
+     "price": 10699,
      "compareAt": 16999,
-     "pricePerKg": 5607,
+     "pricePerKg": 5911,
      "available": true,
      "url": "https://rippedupnutrition.com/products/iso-rich-premium?variant=40950749724812"
     },
     {
      "label": "Choco Muffin / 907g (2lbs)",
      "kg": 0.907,
-     "price": 5349,
+     "price": 5649,
      "compareAt": 8699,
-     "pricePerKg": 5897,
+     "pricePerKg": 6228,
      "available": true,
      "url": "https://rippedupnutrition.com/products/iso-rich-premium?variant=41373707108492"
     },
     {
      "label": "Choco Muffin / 3.62 KG (8lbs)",
      "kg": 3.62,
-     "price": 19399,
+     "price": 20399,
      "compareAt": 33998,
-     "pricePerKg": 5359,
+     "pricePerKg": 5635,
      "available": true,
      "url": "https://rippedupnutrition.com/products/iso-rich-premium?variant=61667805528204"
     },
     {
      "label": "Pistachio Ice Cream / 1.81 Kg (4lbs)",
      "kg": 1.81,
-     "price": 10149,
+     "price": 10699,
      "compareAt": 16999,
-     "pricePerKg": 5607,
+     "pricePerKg": 5911,
      "available": true,
      "url": "https://rippedupnutrition.com/products/iso-rich-premium?variant=40868783292556"
     },
     {
      "label": "Pistachio Ice Cream / 907g (2lbs)",
      "kg": 0.907,
-     "price": 5349,
+     "price": 5649,
      "compareAt": 8699,
-     "pricePerKg": 5897,
+     "pricePerKg": 6228,
      "available": true,
      "url": "https://rippedupnutrition.com/products/iso-rich-premium?variant=41373706977420"
     },
     {
      "label": "Pistachio Ice Cream / 3.62 KG (8lbs)",
      "kg": 3.62,
-     "price": 19399,
+     "price": 20399,
      "compareAt": 33998,
-     "pricePerKg": 5359,
+     "pricePerKg": 5635,
      "available": true,
      "url": "https://rippedupnutrition.com/products/iso-rich-premium?variant=61667805560972"
     }
@@ -14012,9 +14035,9 @@
     {
      "label": "60 Softgels",
      "kg": 0.1,
-     "price": 1049,
+     "price": 1099,
      "compareAt": 1799,
-     "pricePerKg": 10490,
+     "pricePerKg": 10990,
      "available": false,
      "url": "https://rippedupnutrition.com/products/superior-multi-vitamin-test?variant=40734504124556"
     }
@@ -14157,9 +14180,9 @@
     {
      "label": "60 Softgels",
      "kg": 0.1,
-     "price": 849,
+     "price": 899,
      "compareAt": 1499,
-     "pricePerKg": 8490,
+     "pricePerKg": 8990,
      "available": false,
      "url": "https://rippedupnutrition.com/products/omega-3-fish-oil-triple-strength-60-softgels?variant=40458964238476"
     }
@@ -14180,90 +14203,90 @@
     {
      "label": "Orange Mango / 150 gm",
      "kg": 0.15,
-     "price": 1149,
+     "price": 1199,
      "compareAt": 1999,
-     "pricePerKg": 7660,
+     "pricePerKg": 7993,
      "available": true,
      "url": "https://rippedupnutrition.com/products/conquer-xtreme?variant=43809719091340"
     },
     {
      "label": "Orange Mango / 300 gm",
      "kg": 0.3,
-     "price": 1999,
+     "price": 2099,
      "compareAt": 3499,
-     "pricePerKg": 6663,
+     "pricePerKg": 6997,
      "available": true,
      "url": "https://rippedupnutrition.com/products/conquer-xtreme?variant=40156033712268"
     },
     {
      "label": "Watermelon / 150 gm",
      "kg": 0.15,
-     "price": 1149,
+     "price": 1199,
      "compareAt": 1999,
-     "pricePerKg": 7660,
+     "pricePerKg": 7993,
      "available": true,
      "url": "https://rippedupnutrition.com/products/conquer-xtreme?variant=43809719124108"
     },
     {
      "label": "Watermelon / 300 gm",
      "kg": 0.3,
-     "price": 1999,
+     "price": 2099,
      "compareAt": 3499,
-     "pricePerKg": 6663,
+     "pricePerKg": 6997,
      "available": true,
      "url": "https://rippedupnutrition.com/products/conquer-xtreme?variant=39997276225676"
     },
     {
      "label": "Peach Ice Tea / 150 gm",
      "kg": 0.15,
-     "price": 1149,
+     "price": 1199,
      "compareAt": 1999,
-     "pricePerKg": 7660,
+     "pricePerKg": 7993,
      "available": true,
      "url": "https://rippedupnutrition.com/products/conquer-xtreme?variant=43809719156876"
     },
     {
      "label": "Peach Ice Tea / 300 gm",
      "kg": 0.3,
-     "price": 1999,
+     "price": 2099,
      "compareAt": 3499,
-     "pricePerKg": 6663,
+     "pricePerKg": 6997,
      "available": true,
      "url": "https://rippedupnutrition.com/products/conquer-xtreme?variant=40041104113804"
     },
     {
      "label": "Berry Slush / 150 gm",
      "kg": 0.15,
-     "price": 1149,
+     "price": 1199,
      "compareAt": 1999,
-     "pricePerKg": 7660,
+     "pricePerKg": 7993,
      "available": true,
      "url": "https://rippedupnutrition.com/products/conquer-xtreme?variant=43809719189644"
     },
     {
      "label": "Berry Slush / 300 gm",
      "kg": 0.3,
-     "price": 1999,
+     "price": 2099,
      "compareAt": 3499,
-     "pricePerKg": 6663,
+     "pricePerKg": 6997,
      "available": true,
      "url": "https://rippedupnutrition.com/products/conquer-xtreme?variant=40896806387852"
     },
     {
      "label": "Cola / 150 gm",
      "kg": 0.15,
-     "price": 1149,
+     "price": 1199,
      "compareAt": 1999,
-     "pricePerKg": 7660,
+     "pricePerKg": 7993,
      "available": true,
      "url": "https://rippedupnutrition.com/products/conquer-xtreme?variant=43809719222412"
     },
     {
      "label": "Cola / 300 gm",
      "kg": 0.3,
-     "price": 1999,
+     "price": 2099,
      "compareAt": 3499,
-     "pricePerKg": 6663,
+     "pricePerKg": 6997,
      "available": true,
      "url": "https://rippedupnutrition.com/products/conquer-xtreme?variant=43388227453068"
     }
@@ -14284,18 +14307,18 @@
     {
      "label": "Pineapple Kiwi / 450ml (30 servings)",
      "kg": 0.1,
-     "price": 849,
+     "price": 899,
      "compareAt": 1499,
-     "pricePerKg": 8490,
+     "pricePerKg": 8990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/liquid-l-citrulline-l-arginine?variant=39978213965964"
     },
     {
      "label": "Orange Mango / 450ml (30 servings)",
      "kg": 0.1,
-     "price": 849,
+     "price": 899,
      "compareAt": 1499,
-     "pricePerKg": 8490,
+     "pricePerKg": 8990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/liquid-l-citrulline-l-arginine?variant=41658391789708"
     }
@@ -14339,54 +14362,54 @@
     {
      "label": "Pistachio Ice Cream / 3 KG (6.6 lbs)",
      "kg": 3,
-     "price": 2349,
+     "price": 2449,
      "compareAt": 4099,
-     "pricePerKg": 783,
+     "pricePerKg": 816,
      "available": true,
      "url": "https://rippedupnutrition.com/products/massive-mass-gainer?variant=41669777948812"
     },
     {
      "label": "Pistachio Ice Cream / 6 KG (13.2 lbs)",
      "kg": 6,
-     "price": 4649,
+     "price": 4899,
      "compareAt": 8198,
-     "pricePerKg": 775,
+     "pricePerKg": 817,
      "available": true,
      "url": "https://rippedupnutrition.com/products/massive-mass-gainer?variant=41612876611724"
     },
     {
      "label": "Dark Chocolate / 3 KG (6.6 lbs)",
      "kg": 3,
-     "price": 2349,
+     "price": 2449,
      "compareAt": 4099,
-     "pricePerKg": 783,
+     "pricePerKg": 816,
      "available": true,
      "url": "https://rippedupnutrition.com/products/massive-mass-gainer?variant=43293050929292"
     },
     {
      "label": "Dark Chocolate / 6 KG (13.2 lbs)",
      "kg": 6,
-     "price": 4649,
+     "price": 4899,
      "compareAt": 8198,
-     "pricePerKg": 775,
+     "pricePerKg": 817,
      "available": true,
      "url": "https://rippedupnutrition.com/products/massive-mass-gainer?variant=43293050962060"
     },
     {
      "label": "Dark Chocolate / 5 KG (11.02 lbs)",
      "kg": 5,
-     "price": 3799,
+     "price": 3999,
      "compareAt": 6899,
-     "pricePerKg": 760,
+     "pricePerKg": 800,
      "available": true,
      "url": "https://rippedupnutrition.com/products/massive-mass-gainer?variant=63958948839564"
     },
     {
      "label": "Pistachio Ice Cream / 5 KG (11.02 lbs)",
      "kg": 5,
-     "price": 3799,
+     "price": 3999,
      "compareAt": 6899,
-     "pricePerKg": 760,
+     "pricePerKg": 800,
      "available": true,
      "url": "https://rippedupnutrition.com/products/massive-mass-gainer?variant=63959192535180"
     }
@@ -14407,36 +14430,36 @@
     {
      "label": "Virgin Mojito / 300 g | 30 Serving",
      "kg": 0.3,
-     "price": 1399,
+     "price": 1449,
      "compareAt": 2399,
-     "pricePerKg": 4663,
+     "pricePerKg": 4830,
      "available": true,
      "url": "https://rippedupnutrition.com/products/eaas-essential-amino-acids?variant=39609145000076"
     },
     {
      "label": "Peach Iced Tea / 300 g | 30 Serving",
      "kg": 0.3,
-     "price": 1399,
+     "price": 1449,
      "compareAt": 2399,
-     "pricePerKg": 4663,
+     "pricePerKg": 4830,
      "available": true,
      "url": "https://rippedupnutrition.com/products/eaas-essential-amino-acids?variant=39609145065612"
     },
     {
      "label": "Orange Mango / 300 g | 30 Serving",
      "kg": 0.3,
-     "price": 1399,
+     "price": 1449,
      "compareAt": 2399,
-     "pricePerKg": 4663,
+     "pricePerKg": 4830,
      "available": true,
      "url": "https://rippedupnutrition.com/products/eaas-essential-amino-acids?variant=39508050411660"
     },
     {
      "label": "Cola Bliss / 300 g | 30 Serving",
      "kg": 0.3,
-     "price": 1399,
+     "price": 1449,
      "compareAt": 2399,
-     "pricePerKg": 4663,
+     "pricePerKg": 4830,
      "available": true,
      "url": "https://rippedupnutrition.com/products/eaas-essential-amino-acids?variant=39538523177100"
     }
@@ -14457,27 +14480,27 @@
     {
      "label": "Kiwi Strawberry / 450 ml | 30 serv.",
      "kg": 0.1,
-     "price": 1449,
+     "price": 1499,
      "compareAt": 2499,
-     "pricePerKg": 14490,
-     "available": true,
+     "pricePerKg": 14990,
+     "available": false,
      "url": "https://rippedupnutrition.com/products/l-carnitine?variant=39267347660940"
     },
     {
      "label": "Green Apple / 450 ml | 30 serv.",
      "kg": 0.1,
-     "price": 1449,
+     "price": 1499,
      "compareAt": 2499,
-     "pricePerKg": 14490,
+     "pricePerKg": 14990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/l-carnitine?variant=39452785639564"
     },
     {
      "label": "Orange Mango / 450 ml | 30 serv.",
      "kg": 0.1,
-     "price": 1449,
+     "price": 1499,
      "compareAt": 2499,
-     "pricePerKg": 14490,
+     "pricePerKg": 14990,
      "available": true,
      "url": "https://rippedupnutrition.com/products/l-carnitine?variant=41658386907276"
     }
@@ -14539,36 +14562,36 @@
     {
      "label": "Apple Martini / 300 g | 30 serv.",
      "kg": 0.3,
-     "price": 1149,
+     "price": 1299,
      "compareAt": 2199,
-     "pricePerKg": 3830,
+     "pricePerKg": 4330,
      "available": true,
      "url": "https://rippedupnutrition.com/products/bcaa-glutamine-citrulline-malate?variant=34392203591820"
     },
     {
      "label": "Blueberry Boost / 300 g | 30 serv.",
      "kg": 0.3,
-     "price": 1149,
+     "price": 1299,
      "compareAt": 2199,
-     "pricePerKg": 3830,
+     "pricePerKg": 4330,
      "available": true,
      "url": "https://rippedupnutrition.com/products/bcaa-glutamine-citrulline-malate?variant=39329117831308"
     },
     {
      "label": "Lychee Delight / 300 g | 30 serv.",
      "kg": 0.3,
-     "price": 1149,
+     "price": 1299,
      "compareAt": 2199,
-     "pricePerKg": 3830,
+     "pricePerKg": 4330,
      "available": true,
      "url": "https://rippedupnutrition.com/products/bcaa-glutamine-citrulline-malate?variant=34345669755020"
     },
     {
      "label": "Sweet Watermelon / 300 g | 30 serv.",
      "kg": 0.3,
-     "price": 1149,
+     "price": 1299,
      "compareAt": 2199,
-     "pricePerKg": 3830,
+     "pricePerKg": 4330,
      "available": true,
      "url": "https://rippedupnutrition.com/products/bcaa-glutamine-citrulline-malate?variant=34392206344332"
     }
@@ -14589,36 +14612,36 @@
     {
      "label": "Orange Mango / 150 g  | 15 serv.",
      "kg": 0.15,
-     "price": 849,
+     "price": 899,
      "compareAt": 1499,
-     "pricePerKg": 5660,
+     "pricePerKg": 5993,
      "available": true,
      "url": "https://rippedupnutrition.com/products/conquer-pre-workout?variant=44490456629388"
     },
     {
      "label": "Orange Mango / 300 g  | 30 serv.",
      "kg": 0.3,
-     "price": 1499,
+     "price": 1599,
      "compareAt": 2699,
-     "pricePerKg": 4997,
+     "pricePerKg": 5330,
      "available": true,
      "url": "https://rippedupnutrition.com/products/conquer-pre-workout?variant=39708382232716"
     },
     {
      "label": "Lychee Martini / 150 g  | 15 serv.",
      "kg": 0.15,
-     "price": 849,
+     "price": 899,
      "compareAt": 1499,
-     "pricePerKg": 5660,
+     "pricePerKg": 5993,
      "available": true,
      "url": "https://rippedupnutrition.com/products/conquer-pre-workout?variant=44725247541388"
     },
     {
      "label": "Lychee Martini / 300 g  | 30 serv.",
      "kg": 0.3,
-     "price": 1499,
+     "price": 1599,
      "compareAt": 2699,
-     "pricePerKg": 4997,
+     "pricePerKg": 5330,
      "available": true,
      "url": "https://rippedupnutrition.com/products/conquer-pre-workout?variant=44725247574156"
     }
@@ -14639,9 +14662,9 @@
     {
      "label": "Unflavored / 250 g | 50 serv.",
      "kg": 0.25,
-     "price": 849,
+     "price": 899,
      "compareAt": 1499,
-     "pricePerKg": 3396,
+     "pricePerKg": 3596,
      "available": true,
      "url": "https://rippedupnutrition.com/products/l-glutamine?variant=31255280222348"
     }
@@ -14897,162 +14920,162 @@
     {
      "label": "Coconut Ice Cream / 1.81 Kg (4lbs)",
      "kg": 1.81,
-     "price": 8549,
+     "price": 8999,
      "compareAt": 14999,
-     "pricePerKg": 4723,
+     "pricePerKg": 4972,
      "available": true,
      "url": "https://rippedupnutrition.com/products/whey-protein-isolate-core-series?variant=44159848611980"
     },
     {
      "label": "Coconut Ice Cream / 3.62 kg (8lbs)",
      "kg": 3.62,
-     "price": 16249,
+     "price": 17099,
      "compareAt": 29998,
-     "pricePerKg": 4489,
+     "pricePerKg": 4723,
      "available": true,
      "url": "https://rippedupnutrition.com/products/whey-protein-isolate-core-series?variant=39709256745100"
     },
     {
      "label": "Coconut Ice Cream / 907g (2lbs)",
      "kg": 0.907,
-     "price": 4499,
+     "price": 4749,
      "compareAt": 7699,
-     "pricePerKg": 4960,
+     "pricePerKg": 5236,
      "available": true,
      "url": "https://rippedupnutrition.com/products/whey-protein-isolate-core-series?variant=57641958047884"
     },
     {
      "label": "Biscoff Crème / 1.81 Kg (4lbs)",
      "kg": 1.81,
-     "price": 8549,
+     "price": 8999,
      "compareAt": 14999,
-     "pricePerKg": 4723,
+     "pricePerKg": 4972,
      "available": false,
      "url": "https://rippedupnutrition.com/products/whey-protein-isolate-core-series?variant=63545007636620"
     },
     {
      "label": "Biscoff Crème / 3.62 kg (8lbs)",
      "kg": 3.62,
-     "price": 16249,
+     "price": 17099,
      "compareAt": 29998,
-     "pricePerKg": 4489,
+     "pricePerKg": 4723,
      "available": false,
      "url": "https://rippedupnutrition.com/products/whey-protein-isolate-core-series?variant=63545274433676"
     },
     {
      "label": "Colombian Coffee / 1.81 Kg (4lbs)",
      "kg": 1.81,
-     "price": 8549,
+     "price": 8999,
      "compareAt": 14999,
-     "pricePerKg": 4723,
+     "pricePerKg": 4972,
      "available": true,
      "url": "https://rippedupnutrition.com/products/whey-protein-isolate-core-series?variant=44159848513676"
     },
     {
      "label": "Colombian Coffee / 3.62 kg (8lbs)",
      "kg": 3.62,
-     "price": 16249,
+     "price": 17099,
      "compareAt": 29998,
-     "pricePerKg": 4489,
+     "pricePerKg": 4723,
      "available": true,
      "url": "https://rippedupnutrition.com/products/whey-protein-isolate-core-series?variant=39709287219340"
     },
     {
      "label": "Colombian Coffee / 907g (2lbs)",
      "kg": 0.907,
-     "price": 4499,
+     "price": 4749,
      "compareAt": 7699,
-     "pricePerKg": 4960,
+     "pricePerKg": 5236,
      "available": true,
      "url": "https://rippedupnutrition.com/products/whey-protein-isolate-core-series?variant=57641958146188"
     },
     {
      "label": "Pistachio Ice Cream / 1.81 Kg (4lbs)",
      "kg": 1.81,
-     "price": 8549,
+     "price": 8999,
      "compareAt": 14999,
-     "pricePerKg": 4723,
+     "pricePerKg": 4972,
      "available": true,
      "url": "https://rippedupnutrition.com/products/whey-protein-isolate-core-series?variant=44159848579212"
     },
     {
      "label": "Pistachio Ice Cream / 3.62 kg (8lbs)",
      "kg": 3.62,
-     "price": 16249,
+     "price": 17099,
      "compareAt": 29998,
-     "pricePerKg": 4489,
+     "pricePerKg": 4723,
      "available": true,
      "url": "https://rippedupnutrition.com/products/whey-protein-isolate-core-series?variant=41574807994508"
     },
     {
      "label": "Pistachio Ice Cream / 907g (2lbs)",
      "kg": 0.907,
-     "price": 4499,
+     "price": 4749,
      "compareAt": 7699,
-     "pricePerKg": 4960,
+     "pricePerKg": 5236,
      "available": true,
      "url": "https://rippedupnutrition.com/products/whey-protein-isolate-core-series?variant=57641958080652"
     },
     {
      "label": "Creamy Chocolate / 1.81 Kg (4lbs)",
      "kg": 1.81,
-     "price": 8549,
+     "price": 8999,
      "compareAt": 14999,
-     "pricePerKg": 4723,
+     "pricePerKg": 4972,
      "available": true,
      "url": "https://rippedupnutrition.com/products/whey-protein-isolate-core-series?variant=44159848480908"
     },
     {
      "label": "Creamy Chocolate / 3.62 kg (8lbs)",
      "kg": 3.62,
-     "price": 16249,
+     "price": 17099,
      "compareAt": 29998,
-     "pricePerKg": 4489,
+     "pricePerKg": 4723,
      "available": true,
      "url": "https://rippedupnutrition.com/products/whey-protein-isolate-core-series?variant=39709299736716"
     },
     {
      "label": "Creamy Chocolate / 907g (2lbs)",
      "kg": 0.907,
-     "price": 4499,
+     "price": 4749,
      "compareAt": 7699,
-     "pricePerKg": 4960,
+     "pricePerKg": 5236,
      "available": true,
      "url": "https://rippedupnutrition.com/products/whey-protein-isolate-core-series?variant=57641958113420"
     },
     {
      "label": "Cookies and Cream / 1.81 Kg (4lbs)",
      "kg": 1.81,
-     "price": 8549,
+     "price": 8999,
      "compareAt": 14999,
-     "pricePerKg": 4723,
+     "pricePerKg": 4972,
      "available": true,
      "url": "https://rippedupnutrition.com/products/whey-protein-isolate-core-series?variant=44159848546444"
     },
     {
      "label": "Cookies and Cream / 3.62 kg (8lbs)",
      "kg": 3.62,
-     "price": 16249,
+     "price": 17099,
      "compareAt": 29998,
-     "pricePerKg": 4489,
+     "pricePerKg": 4723,
      "available": true,
      "url": "https://rippedupnutrition.com/products/whey-protein-isolate-core-series?variant=61667728588940"
     },
     {
      "label": "Cookies and Cream / 907g (2lbs)",
      "kg": 0.907,
-     "price": 4499,
+     "price": 4749,
      "compareAt": 7699,
-     "pricePerKg": 4960,
+     "pricePerKg": 5236,
      "available": true,
      "url": "https://rippedupnutrition.com/products/whey-protein-isolate-core-series?variant=57641958178956"
     },
     {
      "label": "Biscoff Crème / 907g (2lbs)",
      "kg": 0.907,
-     "price": 4499,
+     "price": 4749,
      "compareAt": 7699,
-     "pricePerKg": 4960,
+     "pricePerKg": 5236,
      "available": false,
      "url": "https://rippedupnutrition.com/products/whey-protein-isolate-core-series?variant=63546208583820"
     }
@@ -15073,90 +15096,90 @@
     {
      "label": "Tiramisu / 500gm",
      "kg": 0.5,
-     "price": 1349,
+     "price": 1399,
      "compareAt": 2349,
-     "pricePerKg": 2698,
+     "pricePerKg": 2798,
      "available": true,
      "url": "https://rippedupnutrition.com/products/protein-coffee?variant=43683717906572"
     },
     {
      "label": "Tiramisu / 1 Kg (500g*2)",
      "kg": 1,
-     "price": 2649,
+     "price": 2799,
      "compareAt": 4698,
-     "pricePerKg": 2649,
+     "pricePerKg": 2799,
      "available": true,
      "url": "https://rippedupnutrition.com/products/protein-coffee?variant=43683717939340"
     },
     {
      "label": "Mocha / 500gm",
      "kg": 0.5,
-     "price": 1349,
+     "price": 1399,
      "compareAt": 2349,
-     "pricePerKg": 2698,
+     "pricePerKg": 2798,
      "available": true,
      "url": "https://rippedupnutrition.com/products/protein-coffee?variant=28898658713648"
     },
     {
      "label": "Mocha / 1 Kg (500g*2)",
      "kg": 1,
-     "price": 2649,
+     "price": 2799,
      "compareAt": 4698,
-     "pricePerKg": 2649,
+     "pricePerKg": 2799,
      "available": true,
      "url": "https://rippedupnutrition.com/products/protein-coffee?variant=39519835717772"
     },
     {
      "label": "Caramel / 500gm",
      "kg": 0.5,
-     "price": 1349,
+     "price": 1399,
      "compareAt": 2349,
-     "pricePerKg": 2698,
+     "pricePerKg": 2798,
      "available": true,
      "url": "https://rippedupnutrition.com/products/protein-coffee?variant=28898658648112"
     },
     {
      "label": "Caramel / 1 Kg (500g*2)",
      "kg": 1,
-     "price": 2649,
+     "price": 2799,
      "compareAt": 4698,
-     "pricePerKg": 2649,
+     "pricePerKg": 2799,
      "available": true,
      "url": "https://rippedupnutrition.com/products/protein-coffee?variant=39519835619468"
     },
     {
      "label": "Hazelnut / 500gm",
      "kg": 0.5,
-     "price": 1349,
+     "price": 1399,
      "compareAt": 2349,
-     "pricePerKg": 2698,
+     "pricePerKg": 2798,
      "available": true,
      "url": "https://rippedupnutrition.com/products/protein-coffee?variant=28898658680880"
     },
     {
      "label": "Hazelnut / 1 Kg (500g*2)",
      "kg": 1,
-     "price": 2649,
+     "price": 2799,
      "compareAt": 4698,
-     "pricePerKg": 2649,
+     "pricePerKg": 2799,
      "available": true,
      "url": "https://rippedupnutrition.com/products/protein-coffee?variant=39519835652236"
     },
     {
      "label": "Regular / 500gm",
      "kg": 0.5,
-     "price": 1349,
+     "price": 1399,
      "compareAt": 2349,
-     "pricePerKg": 2698,
+     "pricePerKg": 2798,
      "available": true,
      "url": "https://rippedupnutrition.com/products/protein-coffee?variant=28898658615344"
     },
     {
      "label": "Regular / 1 Kg (500g*2)",
      "kg": 1,
-     "price": 2649,
+     "price": 2799,
      "compareAt": 4698,
-     "pricePerKg": 2649,
+     "pricePerKg": 2799,
      "available": true,
      "url": "https://rippedupnutrition.com/products/protein-coffee?variant=39519835488396"
     }
@@ -15177,36 +15200,36 @@
     {
      "label": "Original / 500gm",
      "kg": 0.5,
-     "price": 499,
+     "price": 549,
      "compareAt": 899,
-     "pricePerKg": 998,
+     "pricePerKg": 1098,
      "available": true,
      "url": "https://rippedupnutrition.com/products/protein-pancake-mix-1kg?variant=34427108884620"
     },
     {
      "label": "Original / 1Kg",
      "kg": 1,
-     "price": 1049,
+     "price": 1099,
      "compareAt": 1798,
-     "pricePerKg": 1049,
+     "pricePerKg": 1099,
      "available": true,
      "url": "https://rippedupnutrition.com/products/protein-pancake-mix-1kg?variant=34427108950156"
     },
     {
      "label": "Double Chocolate / 500gm",
      "kg": 0.5,
-     "price": 499,
+     "price": 549,
      "compareAt": 899,
-     "pricePerKg": 998,
+     "pricePerKg": 1098,
      "available": true,
      "url": "https://rippedupnutrition.com/products/protein-pancake-mix-1kg?variant=34427108917388"
     },
     {
      "label": "Double Chocolate / 1Kg",
      "kg": 1,
-     "price": 1049,
+     "price": 1099,
      "compareAt": 1798,
-     "pricePerKg": 1049,
+     "pricePerKg": 1099,
      "available": true,
      "url": "https://rippedupnutrition.com/products/protein-pancake-mix-1kg?variant=34427108982924"
     }
@@ -15227,36 +15250,36 @@
     {
      "label": "Double Chocolate / 500gm",
      "kg": 0.5,
-     "price": 749,
+     "price": 799,
      "compareAt": 1299,
-     "pricePerKg": 1498,
+     "pricePerKg": 1598,
      "available": true,
      "url": "https://rippedupnutrition.com/products/protein-oats-1kg?variant=28898869477424"
     },
     {
      "label": "Double Chocolate / 1 KG",
      "kg": 1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 2199,
-     "pricePerKg": 1249,
+     "pricePerKg": 1299,
      "available": true,
      "url": "https://rippedupnutrition.com/products/protein-oats-1kg?variant=22918982860848"
     },
     {
      "label": "Banana Bonanza / 500gm",
      "kg": 0.5,
-     "price": 749,
+     "price": 799,
      "compareAt": 1299,
-     "pricePerKg": 1498,
+     "pricePerKg": 1598,
      "available": false,
      "url": "https://rippedupnutrition.com/products/protein-oats-1kg?variant=30284439093388"
     },
     {
      "label": "Banana Bonanza / 1 KG",
      "kg": 1,
-     "price": 1249,
+     "price": 1299,
      "compareAt": 2199,
-     "pricePerKg": 1249,
+     "pricePerKg": 1299,
      "available": false,
      "url": "https://rippedupnutrition.com/products/protein-oats-1kg?variant=30284456427660"
     }

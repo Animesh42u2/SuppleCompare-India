@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "products": [
   {
    "id": "optimum-nutrition__gold-standard-100-whey-protein-powder-double-rich-chocolate-5-lbs-bfcm",
@@ -301,29 +301,6 @@
    ]
   },
   {
-   "id": "optimum-nutrition__serious-mass-weight-gainer-vanilla-flavour-3kg-wgs-2",
-   "slug": "optimum-nutrition-serious-mass-weight-gainer-vanilla-flavour-3kg-wgs-2",
-   "store": "optimum-nutrition",
-   "storeName": "Optimum Nutrition India",
-   "brand": "Optimum Nutrition",
-   "brandSlug": "optimum-nutrition",
-   "title": "Serious Mass Weight Gainer - Vanilla flavour - 3KG",
-   "category": "mass-gainer",
-   "image": "https://cdn.shopify.com/s/files/1/0738/8649/9042/files/1110151_1_ac0525c5-9758-439c-9593-a2f38ce11694.webp?v=1752258616",
-   "url": "https://www.optimumnutrition.co.in/products/serious-mass-weight-gainer-vanilla-flavour-3kg-wgs-2",
-   "variants": [
-    {
-     "label": "3 kg",
-     "kg": 3,
-     "price": 3379,
-     "compareAt": 3379,
-     "pricePerKg": 1126,
-     "available": true,
-     "url": "https://www.optimumnutrition.co.in/products/serious-mass-weight-gainer-vanilla-flavour-3kg-wgs-2?variant=48315030896866"
-    }
-   ]
-  },
-  {
    "id": "optimum-nutrition__optimum-nutrition-gold-standard-100-whey-vanilla-ice-cream-pack-of-5-single-serve-sachets-wgs",
    "slug": "optimum-nutrition-optimum-nutrition-gold-standard-100-whey-vanilla-ice-cream-pack-of-5-single-serve-sachets-wgs",
    "store": "optimum-nutrition",
@@ -479,7 +456,7 @@
      "price": 2000,
      "compareAt": null,
      "pricePerKg": null,
-     "available": true,
+     "available": false,
      "url": "https://www.optimumnutrition.co.in/products/optimum-nutrition-gym-bag?variant=47538489655522"
     }
    ]
@@ -1074,7 +1051,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1679,
+     "price": 1631,
      "compareAt": 1919,
      "pricePerKg": null,
      "available": true,
@@ -1189,7 +1166,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1529,
+     "price": 1481,
      "compareAt": 1719,
      "pricePerKg": null,
      "available": true,
@@ -3121,7 +3098,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 236,
+     "price": 249,
      "compareAt": 249,
      "pricePerKg": null,
      "available": true,
@@ -3161,7 +3138,7 @@
    "brandSlug": "beastlife",
    "title": "Isorich Blend Whey Protein with Ultrasorb Tech | Vanilla | 500g",
    "category": "whey-protein",
-   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/Vanilla_-_Splash.png?v=1795771023",
+   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/Isorich_-_Vanilla_19f72e4f-1904-45f6-b9f4-8812cac11b42.png?v=1796382289",
    "url": "https://beastlife.in/products/isorich-blend-whey-protein-with-ultrasorb-tech-vanilla-500-g",
    "variants": [
     {
@@ -3274,7 +3251,7 @@
    "storeName": "Beastlife",
    "brand": "Beastlife",
    "brandSlug": "beastlife",
-   "title": "Sipper 900ml",
+   "title": "Hydration Sipper | 900ml",
    "category": "other",
    "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/Thumb_e2df87ba-a7f1-453e-bff2-50b1c53af40e.png?v=1795687363",
    "url": "https://beastlife.in/products/beastlife-sipper-900ml",
@@ -3354,7 +3331,7 @@
      "price": 799,
      "compareAt": 1601,
      "pricePerKg": 1598,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/roti-protein-mix-roti-2-0-500-g-copy?variant=51917968244953"
     }
    ]
@@ -3837,7 +3814,7 @@
      "price": 3999,
      "compareAt": 5799,
      "pricePerKg": 2000,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-mango-2-kg?variant=50525649961177"
     }
    ]
@@ -3995,9 +3972,9 @@
     {
      "label": "0.1 kg",
      "kg": 0.1,
-     "price": 1098,
+     "price": 1049,
      "compareAt": 1698,
-     "pricePerKg": 10980,
+     "pricePerKg": 10490,
      "available": true,
      "url": "https://beastlife.in/products/combo-pack-creatine-nano-400-unflavoured-100-g-preworkout-fruit-punch-105-g?variant=49256506327257"
     }
@@ -4018,34 +3995,11 @@
     {
      "label": "0.105 kg",
      "kg": 0.105,
-     "price": 1313,
+     "price": 1149,
      "compareAt": 2053,
-     "pricePerKg": 12505,
+     "pricePerKg": 10943,
      "available": true,
      "url": "https://beastlife.in/products/pre-workout-fruit-punch-105g-creatine-monohydrate-shikanji-125g-shaker-neon-500ml?variant=49084684402905"
-    }
-   ]
-  },
-  {
-   "id": "beastlife__digital-product",
-   "slug": "beastlife-digital-product",
-   "store": "beastlife",
-   "storeName": "Beastlife",
-   "brand": "Beastlife",
-   "brandSlug": "beastlife",
-   "title": "Digital Product",
-   "category": "other",
-   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/WELLNESSVITAMINSETC.png?v=1786200674",
-   "url": "https://beastlife.in/products/digital-product",
-   "variants": [
-    {
-     "label": "Standard",
-     "kg": null,
-     "price": 20,
-     "compareAt": null,
-     "pricePerKg": null,
-     "available": true,
-     "url": "https://beastlife.in/products/digital-product?variant=49073894260953"
     }
    ]
   },
@@ -4087,9 +4041,9 @@
     {
      "label": "0.105 kg",
      "kg": 0.105,
-     "price": 998,
+     "price": 849,
      "compareAt": 1548,
-     "pricePerKg": 9505,
+     "pricePerKg": 8086,
      "available": true,
      "url": "https://beastlife.in/products/pre-workout-fruit-punch-105g-creatine-monohydrate-unflavoured-100g?variant=49028120871129"
     }
@@ -4110,9 +4064,9 @@
     {
      "label": "0.105 kg",
      "kg": 0.105,
-     "price": 814,
+     "price": 749,
      "compareAt": 1298,
-     "pricePerKg": 7752,
+     "pricePerKg": 7133,
      "available": true,
      "url": "https://beastlife.in/products/pre-workout-fruit-punch-105g-neon-shaker-450ml?variant=49028120707289"
     }
@@ -4133,9 +4087,9 @@
     {
      "label": "0.105 kg",
      "kg": 0.105,
-     "price": 998,
+     "price": 899,
      "compareAt": 1648,
-     "pricePerKg": 9505,
+     "pricePerKg": 8562,
      "available": true,
      "url": "https://beastlife.in/products/pre-workout-fruit-punch-105g-creatine-monohydrate-shikanji-125g?variant=49028118020313"
     }
@@ -4225,7 +4179,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 631,
+     "price": 599,
      "compareAt": 799,
      "pricePerKg": null,
      "available": true,
@@ -4499,7 +4453,7 @@
      "price": 8999,
      "compareAt": 15999,
      "pricePerKg": 1500,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-cold-coffee-6-kg?variant=48484456464601"
     }
    ]
@@ -5393,9 +5347,9 @@
     {
      "label": "0.105 kg",
      "kg": 0.105,
-     "price": 549,
+     "price": 525,
      "compareAt": 799,
-     "pricePerKg": 5229,
+     "pricePerKg": 5000,
      "available": true,
      "url": "https://beastlife.in/products/pre-workout-sex-on-the-beach-105g?variant=47752630501593"
     }
@@ -6037,9 +5991,9 @@
     {
      "label": "0.105 kg",
      "kg": 0.105,
-     "price": 549,
+     "price": 525,
      "compareAt": 799,
-     "pricePerKg": 5229,
+     "pricePerKg": 5000,
      "available": true,
      "url": "https://beastlife.in/products/pre-workout-orange-105g?variant=47752630567129"
     }
@@ -6313,9 +6267,9 @@
     {
      "label": "0.105 kg",
      "kg": 0.105,
-     "price": 549,
+     "price": 525,
      "compareAt": 799,
-     "pricePerKg": 5229,
+     "pricePerKg": 5000,
      "available": true,
      "url": "https://beastlife.in/products/pre-workout-shikanji-105g?variant=47752630993113"
     }
@@ -7041,7 +6995,7 @@
    "storeName": "Beastlife",
    "brand": "Beastlife",
    "brandSlug": "beastlife",
-   "title": "🎁 BeastLife Lifting Strap",
+   "title": "Lifting Strap",
    "category": "other",
    "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/1_1_76f50f6b-addc-48f1-8c2f-ddd8cdcf480a.jpg?v=1765436517",
    "url": "https://beastlife.in/products/🎁-beastlife-lifting-strap",
@@ -7923,9 +7877,9 @@
     {
      "label": "0.105 kg",
      "kg": 0.105,
-     "price": 549,
+     "price": 499,
      "compareAt": 799,
-     "pricePerKg": 5229,
+     "pricePerKg": 4752,
      "available": true,
      "url": "https://beastlife.in/products/beastmode-preworkout-fruit-punch-new-formulation?variant=47246483554521"
     }
@@ -9257,7 +9211,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 549,
+     "price": 649,
      "compareAt": 978,
      "pricePerKg": null,
      "available": false,
@@ -9575,7 +9529,7 @@
    "storeName": "Beastlife",
    "brand": "Beastlife",
    "brandSlug": "beastlife",
-   "title": "BeastLife Lifting Strap",
+   "title": "Lifting Strap",
    "category": "other",
    "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/1_1.jpg?v=1738309623",
    "url": "https://beastlife.in/products/beastlife-lifting-strap",
@@ -9829,7 +9783,7 @@
      "price": 799,
      "compareAt": 1601,
      "pricePerKg": 1598,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/beastlife-roti-protein-500g-roti-2-0?variant=46302348673241"
     }
    ]
@@ -9990,7 +9944,7 @@
      "price": 4999,
      "compareAt": 7999,
      "pricePerKg": 5410,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/vanilla-isorich-blend-whey-protein-with-ultrasorb-tech-924g?variant=46250173137113"
     }
    ]
@@ -10821,7 +10775,7 @@
      "price": 8999,
      "compareAt": 15998,
      "pricePerKg": 4870,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/isorich-blend-whey-protein-with-ultrasorb-tech-1848g?variant=45323586633945"
     }
    ]

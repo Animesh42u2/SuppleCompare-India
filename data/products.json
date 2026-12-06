@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "products": [
   {
    "id": "optimum-nutrition__gold-standard-100-whey-protein-powder-double-rich-chocolate-5-lbs-bfcm",
@@ -3561,7 +3561,7 @@
      "price": 299,
      "compareAt": 299,
      "pricePerKg": null,
-     "available": false,
+     "available": true,
      "url": "https://beastlife.in/products/beastlife-skipping-rope-copy?variant=51893248327897"
     }
    ]
@@ -3607,7 +3607,7 @@
      "price": 299,
      "compareAt": 299,
      "pricePerKg": null,
-     "available": false,
+     "available": true,
      "url": "https://beastlife.in/products/beastlife-skipping-rope?variant=51796897235161"
     }
    ]
@@ -3975,7 +3975,7 @@
      "price": 1049,
      "compareAt": 1698,
      "pricePerKg": 10490,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/combo-pack-creatine-nano-400-unflavoured-100-g-preworkout-fruit-punch-105-g?variant=49256506327257"
     }
    ]
@@ -4637,7 +4637,7 @@
      "price": 1598,
      "compareAt": 2678,
      "pricePerKg": 15980,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-unflavoured-100g-anabolic-mass-gainer-1kg-belgian-chocolate?variant=48588454199513"
     }
    ]
@@ -4729,7 +4729,7 @@
      "price": 2799,
      "compareAt": 3898,
      "pricePerKg": 27990,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-unflavoured-100g-performance-protein-1kg-cold-coffee?variant=48588425429209"
     }
    ]
@@ -4821,7 +4821,7 @@
      "price": 2799,
      "compareAt": 3568,
      "pricePerKg": 27990,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-unflavoured-100g-performance-protein-1kg-chocolate?variant=48588407308505"
     }
    ]
@@ -4959,7 +4959,7 @@
      "price": 6399,
      "compareAt": 8898,
      "pricePerKg": 63990,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-unflavoured-100g-isorich-blend-whey-protein-924g-rich-double-chocolate?variant=48585491153113"
     }
    ]
@@ -4982,7 +4982,7 @@
      "price": 5399,
      "compareAt": 6898,
      "pricePerKg": 53990,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-unflavoured-100g-pro-concentrate-whey-protein-924g-rich-chocolate?variant=48585490432217"
     }
    ]
@@ -5258,7 +5258,7 @@
      "price": 699,
      "compareAt": 899,
      "pricePerKg": 6990,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-100-gm?variant=48574494736601"
     }
    ]
@@ -7029,7 +7029,7 @@
      "price": 299,
      "compareAt": 299,
      "pricePerKg": null,
-     "available": false,
+     "available": true,
      "url": "https://beastlife.in/products/🎁-beast-life-gym-towel?variant=47592473821401"
     }
    ]
@@ -7777,7 +7777,7 @@
    "storeName": "Beastlife",
    "brand": "Beastlife",
    "brandSlug": "beastlife",
-   "title": "GARCISLIM CAPSULES | 60 N",
+   "title": "Garcislim Capsules | 60 N",
    "category": "other",
    "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/Artboard_2_ba23031d-cda3-4914-bb01-6a5e902ddd11.jpg?v=1756296602",
    "url": "https://beastlife.in/products/garcislim-capsules-60n",
@@ -7823,7 +7823,7 @@
    "storeName": "Beastlife",
    "brand": "Beastlife",
    "brandSlug": "beastlife",
-   "title": "GARCISLIM CAPSULES | 30N",
+   "title": "Garcislim Capsules | 30N",
    "category": "other",
    "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/Artboard_1_cbfaf3ff-2b4b-4984-843a-8ef9d14d9bf5.jpg?v=1756296654",
    "url": "https://beastlife.in/products/garcislim-capsules-30n",
@@ -8064,7 +8064,7 @@
      "price": 299,
      "compareAt": 299,
      "pricePerKg": null,
-     "available": false,
+     "available": true,
      "url": "https://beastlife.in/products/beast-life-gym-towel?variant=46878934925529"
     }
    ]
@@ -8260,7 +8260,7 @@
    "storeName": "Beastlife",
    "brand": "Beastlife",
    "brandSlug": "beastlife",
-   "title": "TESTO BOOSTER+ CAPSULES | 30 N",
+   "title": "Testo Booster+ Capsules | 30 N",
    "category": "other",
    "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/front_30_5091f76b-7081-47e5-a3a0-08f7e4105eeb.png?v=1760617364",
    "url": "https://beastlife.in/products/testo-booster-capsules-30n",
@@ -8329,7 +8329,7 @@
    "storeName": "Beastlife",
    "brand": "Beastlife",
    "brandSlug": "beastlife",
-   "title": "TESTO BOOSTER+ CAPSULES | 60 N",
+   "title": "Testo Booster+ Capsules | 60 N",
    "category": "other",
    "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/front_60_6e610f13-f766-47aa-88c0-0e4509120d4c.png?v=1760616749",
    "url": "https://beastlife.in/products/testo-booster-capsules-60n",
@@ -12079,7 +12079,7 @@
      "price": 799,
      "compareAt": 1149,
      "pricePerKg": 7990,
-     "available": false,
+     "available": true,
      "url": "https://rippedupnutrition.com/products/nvrold-classic-rib-tank?variant=50299276394636"
     },
     {

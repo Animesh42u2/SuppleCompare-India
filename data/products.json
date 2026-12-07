@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "products": [
   {
    "id": "optimum-nutrition__gold-standard-100-whey-protein-powder-double-rich-chocolate-5-lbs-bfcm",
@@ -3759,7 +3759,7 @@
    "brandSlug": "beastlife",
    "title": "Pre-Digested Hydrolyzed Pea Protein | Lemon & Lime | 500g",
    "category": "plant-protein",
-   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/lemon-1.png?v=1790147887",
+   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/glass-lime.png?v=1796623314",
    "url": "https://beastlife.in/products/pre-digested-hydrolyzed-pea-protein-lemon-lime-flavour-500g",
    "variants": [
     {
@@ -3782,7 +3782,7 @@
    "brandSlug": "beastlife",
    "title": "Pre-Digested Hydrolyzed Pea Protein | Mango | 500g",
    "category": "plant-protein",
-   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/mango_7a0ed2d5-c6a0-4b73-af30-0a04ca466cd3.png?v=1790338640",
+   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/glass-mango.png?v=1796623249",
    "url": "https://beastlife.in/products/pre-digested-hydrolyzed-pea-protein-mango-flavour-500g",
    "variants": [
     {
@@ -7924,7 +7924,7 @@
      "label": "Standard",
      "kg": null,
      "price": 400,
-     "compareAt": 400,
+     "compareAt": null,
      "pricePerKg": null,
      "available": true,
      "url": "https://beastlife.in/products/melatonin-capsules-30n?variant=46746632224985"
@@ -10104,7 +10104,7 @@
      "price": 1497,
      "compareAt": 2265,
      "pricePerKg": null,
-     "available": false,
+     "available": true,
      "url": "https://beastlife.in/products/beastlife-cotton-oversized-t-shirt-always-fear-the-quiet-lifter?variant=46638419804377"
     },
     {
@@ -10695,7 +10695,7 @@
    "storeName": "Beastlife",
    "brand": "Beastlife",
    "brandSlug": "beastlife",
-   "title": "Super Micronized Creatine Monohydrate | 249G",
+   "title": "Super Micronized Creatine Monohydrate | 249 g",
    "category": "creatine",
    "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/249_c400c943-c3b6-4e74-95bf-581a25493bc9.png?v=1787257514",
    "url": "https://beastlife.in/products/super-micronized-creatine-monohydrate-249g",
@@ -10718,7 +10718,7 @@
    "storeName": "Beastlife",
    "brand": "Beastlife",
    "brandSlug": "beastlife",
-   "title": "Super Micronized Creatine Monohydrate | 100G",
+   "title": "Super Micronized Creatine Monohydrate | 100 g",
    "category": "creatine",
    "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/FRONT_4558f58d-6e1d-4792-883c-df59cab8307c.png?v=1787043732",
    "url": "https://beastlife.in/products/super-micronized-creatine-monohydrate-100g",
@@ -12932,162 +12932,162 @@
     {
      "label": "Mango Ice Cream / 2 Kg",
      "kg": 2,
-     "price": 3899,
+     "price": 4099,
      "compareAt": 7699,
-     "pricePerKg": 1950,
+     "pricePerKg": 2050,
      "available": true,
      "url": "https://rippedupnutrition.com/products/next-gen-whey-protein?variant=45902604599436"
     },
     {
      "label": "Mango Ice Cream / 4 Kg (2Kg X2)",
      "kg": 4,
-     "price": 7599,
+     "price": 7999,
      "compareAt": 15398,
-     "pricePerKg": 1900,
+     "pricePerKg": 2000,
      "available": true,
      "url": "https://rippedupnutrition.com/products/next-gen-whey-protein?variant=61810382143628"
     },
     {
      "label": "Mango Ice Cream / 1 Kg",
      "kg": 1,
-     "price": 2099,
+     "price": 2199,
      "compareAt": 3999,
-     "pricePerKg": 2099,
+     "pricePerKg": 2199,
      "available": true,
      "url": "https://rippedupnutrition.com/products/next-gen-whey-protein?variant=45902604566668"
     },
     {
      "label": "Mango Ice Cream / 500gm",
      "kg": 0.5,
-     "price": 1099,
+     "price": 1149,
      "compareAt": 1999,
-     "pricePerKg": 2198,
+     "pricePerKg": 2298,
      "available": true,
      "url": "https://rippedupnutrition.com/products/next-gen-whey-protein?variant=46775212933260"
     },
     {
      "label": "Malai Kulfi / 2 Kg",
      "kg": 2,
-     "price": 3899,
+     "price": 4099,
      "compareAt": 7699,
-     "pricePerKg": 1950,
+     "pricePerKg": 2050,
      "available": true,
      "url": "https://rippedupnutrition.com/products/next-gen-whey-protein?variant=45902604796044"
     },
     {
      "label": "Malai Kulfi / 4 Kg (2Kg X2)",
      "kg": 4,
-     "price": 7599,
+     "price": 7999,
      "compareAt": 15398,
-     "pricePerKg": 1900,
+     "pricePerKg": 2000,
      "available": true,
      "url": "https://rippedupnutrition.com/products/next-gen-whey-protein?variant=61810382176396"
     },
     {
      "label": "Malai Kulfi / 1 Kg",
      "kg": 1,
-     "price": 2099,
+     "price": 2199,
      "compareAt": 3999,
-     "pricePerKg": 2099,
+     "pricePerKg": 2199,
      "available": true,
      "url": "https://rippedupnutrition.com/products/next-gen-whey-protein?variant=45902604763276"
     },
     {
      "label": "Malai Kulfi / 500gm",
      "kg": 0.5,
-     "price": 1099,
+     "price": 1149,
      "compareAt": 1999,
-     "pricePerKg": 2198,
+     "pricePerKg": 2298,
      "available": true,
      "url": "https://rippedupnutrition.com/products/next-gen-whey-protein?variant=46775213031564"
     },
     {
      "label": "Chocolate Ice Cream / 2 Kg",
      "kg": 2,
-     "price": 3899,
+     "price": 4099,
      "compareAt": 7799,
-     "pricePerKg": 1950,
+     "pricePerKg": 2050,
      "available": true,
      "url": "https://rippedupnutrition.com/products/next-gen-whey-protein?variant=45902604861580"
     },
     {
      "label": "Chocolate Ice Cream / 4 Kg (2Kg X2)",
      "kg": 4,
-     "price": 7599,
+     "price": 7999,
      "compareAt": 15398,
-     "pricePerKg": 1900,
+     "pricePerKg": 2000,
      "available": true,
      "url": "https://rippedupnutrition.com/products/next-gen-whey-protein?variant=61810382209164"
     },
     {
      "label": "Chocolate Ice Cream / 1 Kg",
      "kg": 1,
-     "price": 2099,
+     "price": 2199,
      "compareAt": 3999,
-     "pricePerKg": 2099,
+     "pricePerKg": 2199,
      "available": true,
      "url": "https://rippedupnutrition.com/products/next-gen-whey-protein?variant=45902604828812"
     },
     {
      "label": "Chocolate Ice Cream / 500gm",
      "kg": 0.5,
-     "price": 1149,
+     "price": 1199,
      "compareAt": 2099,
-     "pricePerKg": 2298,
+     "pricePerKg": 2398,
      "available": true,
      "url": "https://rippedupnutrition.com/products/next-gen-whey-protein?variant=46775213064332"
     },
     {
      "label": "Coconut Ice Cream / 2 Kg",
      "kg": 2,
-     "price": 3899,
+     "price": 4099,
      "compareAt": 7699,
-     "pricePerKg": 1950,
+     "pricePerKg": 2050,
      "available": true,
      "url": "https://rippedupnutrition.com/products/next-gen-whey-protein?variant=45902604730508"
     },
     {
      "label": "Coconut Ice Cream / 4 Kg (2Kg X2)",
      "kg": 4,
-     "price": 7599,
+     "price": 7999,
      "compareAt": 15398,
-     "pricePerKg": 1900,
+     "pricePerKg": 2000,
      "available": true,
      "url": "https://rippedupnutrition.com/products/next-gen-whey-protein?variant=61810382241932"
     },
     {
      "label": "Coconut Ice Cream / 1 Kg",
      "kg": 1,
-     "price": 2099,
+     "price": 2199,
      "compareAt": 3999,
-     "pricePerKg": 2099,
+     "pricePerKg": 2199,
      "available": true,
      "url": "https://rippedupnutrition.com/products/next-gen-whey-protein?variant=45902604697740"
     },
     {
      "label": "Coconut Ice Cream / 500gm",
      "kg": 0.5,
-     "price": 1099,
+     "price": 1149,
      "compareAt": 1999,
-     "pricePerKg": 2198,
+     "pricePerKg": 2298,
      "available": true,
      "url": "https://rippedupnutrition.com/products/next-gen-whey-protein?variant=46775212998796"
     },
     {
      "label": "Toffee Fudge / 1 Kg",
      "kg": 1,
-     "price": 2099,
+     "price": 2199,
      "compareAt": 3999,
-     "pricePerKg": 2099,
+     "pricePerKg": 2199,
      "available": true,
      "url": "https://rippedupnutrition.com/products/next-gen-whey-protein?variant=45902604632204"
     },
     {
      "label": "Toffee Fudge / 500gm",
      "kg": 0.5,
-     "price": 1099,
+     "price": 1149,
      "compareAt": 1999,
-     "pricePerKg": 2198,
+     "pricePerKg": 2298,
      "available": false,
      "url": "https://rippedupnutrition.com/products/next-gen-whey-protein?variant=46775212966028"
     }

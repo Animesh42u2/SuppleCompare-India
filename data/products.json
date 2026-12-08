@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "products": [
   {
    "id": "optimum-nutrition__gold-standard-100-whey-protein-powder-double-rich-chocolate-5-lbs-bfcm",
@@ -435,29 +435,6 @@
      "pricePerKg": 3700,
      "available": true,
      "url": "https://www.optimumnutrition.co.in/products/micronised-creatine-powder-unflavoured-250-g-wgs?variant=48314553303266"
-    }
-   ]
-  },
-  {
-   "id": "optimum-nutrition__optimum-nutrition-gym-bag",
-   "slug": "optimum-nutrition-optimum-nutrition-gym-bag",
-   "store": "optimum-nutrition",
-   "storeName": "Optimum Nutrition India",
-   "brand": "Optimum Nutrition",
-   "brandSlug": "optimum-nutrition",
-   "title": "Optimum Nutrition Gym Bag",
-   "category": "other",
-   "image": "https://cdn.shopify.com/s/files/1/0738/8649/9042/files/bagshootcopy_4_jpg.jpg?v=1773312383",
-   "url": "https://www.optimumnutrition.co.in/products/optimum-nutrition-gym-bag",
-   "variants": [
-    {
-     "label": "Standard",
-     "kg": null,
-     "price": 2000,
-     "compareAt": null,
-     "pricePerKg": null,
-     "available": false,
-     "url": "https://www.optimumnutrition.co.in/products/optimum-nutrition-gym-bag?variant=47538489655522"
     }
    ]
   },
@@ -1976,29 +1953,6 @@
      "pricePerKg": 1499,
      "available": true,
      "url": "https://www.optimumnutrition.co.in/products/serious-mass-chocolate-1115238?variant=46438069797090"
-    }
-   ]
-  },
-  {
-   "id": "optimum-nutrition__serious-mass-vanilla-1110153",
-   "slug": "optimum-nutrition-serious-mass-vanilla-1110153",
-   "store": "optimum-nutrition",
-   "storeName": "Optimum Nutrition India",
-   "brand": "Optimum Nutrition",
-   "brandSlug": "optimum-nutrition",
-   "title": "Serious Mass Weight Gainer - Vanilla flavour - 5KG",
-   "category": "whey-protein",
-   "image": "https://cdn.shopify.com/s/files/1/0738/8649/9042/files/1110153_1_6125f374-7594-4dd1-bdb3-6ddd6263be58.webp?v=1752258614",
-   "url": "https://www.optimumnutrition.co.in/products/serious-mass-vanilla-1110153",
-   "variants": [
-    {
-     "label": "5 kg",
-     "kg": 5,
-     "price": 5669,
-     "compareAt": 5679,
-     "pricePerKg": 1134,
-     "available": false,
-     "url": "https://www.optimumnutrition.co.in/products/serious-mass-vanilla-1110153?variant=46438069829858"
     }
    ]
   },
@@ -3814,7 +3768,7 @@
      "price": 3999,
      "compareAt": 5799,
      "pricePerKg": 2000,
-     "available": false,
+     "available": true,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-mango-2-kg?variant=50525649961177"
     }
    ]
@@ -4010,7 +3964,7 @@
    "storeName": "Beastlife",
    "brand": "Beastlife",
    "brandSlug": "beastlife",
-   "title": "Performance Protein Cold Coffee 2kg + Creatine Monohydrate Unflavoured 249g",
+   "title": "Combo pack | Performance Protein | Cold Coffee | 2 kg + Creatine Monohydrate | Unflavoured | 249 g",
    "category": "creatine",
    "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/2kg_cold_coffee_249_unflav.png?v=1785824498",
    "url": "https://beastlife.in/products/performance-protein-cold-coffee-2kg-creatine-monohydrate-unflavoured-249g",
@@ -4453,7 +4407,7 @@
      "price": 8999,
      "compareAt": 15999,
      "pricePerKg": 1500,
-     "available": false,
+     "available": true,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-cold-coffee-6-kg?variant=48484456464601"
     }
    ]
@@ -5569,17 +5523,17 @@
    "storeName": "Beastlife",
    "brand": "Beastlife",
    "brandSlug": "beastlife",
-   "title": "The Gymbro Stack",
-   "category": "other",
+   "title": "Combo pack | The Gymbro Stack | Pro Concentrate Whey Protein | Rich Chocolate | 924 g × 2 + Creatine Monohydrate | Unflavoured | 100 g × 2",
+   "category": "whey-protein",
    "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/Gym_Bro_Stack_V3_03.jpg?v=1737448171",
    "url": "https://beastlife.in/products/2-whey-concentrate-rich-chocolate-2-creatine-100g",
    "variants": [
     {
-     "label": "Standard",
-     "kg": null,
+     "label": "0.924 kg",
+     "kg": 0.924,
      "price": 7998,
      "compareAt": 13330,
-     "pricePerKg": null,
+     "pricePerKg": 8656,
      "available": true,
      "url": "https://beastlife.in/products/2-whey-concentrate-rich-chocolate-2-creatine-100g?variant=45758926061785"
     }
@@ -5868,17 +5822,17 @@
    "storeName": "Beastlife",
    "brand": "Beastlife",
    "brandSlug": "beastlife",
-   "title": "Muscle Power Combo | Performance Protein Chocolate Flavour + Creatine",
+   "title": "Combo pack | Muscle Power Combo | Performance Protein | Chocolate | 1 kg + Creatine Monohydrate | Unflavoured | 100 g",
    "category": "creatine",
    "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/PP_Creatine.png?v=1766844118",
    "url": "https://beastlife.in/products/performance-protein-muscle-power-combo-chocolate-flavour-creatine",
    "variants": [
     {
-     "label": "Standard",
-     "kg": null,
+     "label": "1 kg",
+     "kg": 1,
      "price": 2698,
      "compareAt": 3335,
-     "pricePerKg": null,
+     "pricePerKg": 2698,
      "available": true,
      "url": "https://beastlife.in/products/performance-protein-muscle-power-combo-chocolate-flavour-creatine?variant=47469462225113"
     }
@@ -5891,17 +5845,17 @@
    "storeName": "Beastlife",
    "brand": "Beastlife",
    "brandSlug": "beastlife",
-   "title": "Gym Essentials Combo | Performance Protein Chocolate Flavour + Neon Shaker",
+   "title": "Combo pack | Gym Essentials Combo | Performance Protein | Chocolate | 1 kg + Neon Shaker",
    "category": "other",
    "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/PP_Shaker.png?v=1766843805",
    "url": "https://beastlife.in/products/performance-protein-gym-essentials-combo-chocolate-flavour-neon-shaker",
    "variants": [
     {
-     "label": "Standard",
-     "kg": null,
+     "label": "1 kg",
+     "kg": 1,
      "price": 2498,
      "compareAt": 3168,
-     "pricePerKg": null,
+     "pricePerKg": 2498,
      "available": true,
      "url": "https://beastlife.in/products/performance-protein-gym-essentials-combo-chocolate-flavour-neon-shaker?variant=47469461995737"
     }
@@ -8248,7 +8202,7 @@
      "price": 711,
      "compareAt": 889,
      "pricePerKg": null,
-     "available": false,
+     "available": true,
      "url": "https://beastlife.in/products/himalayan-shilajit-capsules-60n?variant=46745598623961"
     }
    ]
@@ -8271,7 +8225,7 @@
      "price": 533,
      "compareAt": 533,
      "pricePerKg": null,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/testo-booster-capsules-30n?variant=46745567658201"
     }
    ]
@@ -9088,7 +9042,7 @@
    "storeName": "Beastlife",
    "brand": "Beastlife",
    "brandSlug": "beastlife",
-   "title": "Isorich Blend Whey Protein with Ultrasorb Tech | Chocolate | Free Gym Bag and Shaker | 3.696 kg",
+   "title": "Combo pack | Isorich Blend Whey Protein with Ultrasorb Tech | Chocolate | Free Gym Bag and Shaker | 3.696 kg",
    "category": "whey-protein",
    "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/rn-image_picker_lib_temp_45a790d0-14e0-4bf1-a8d3-e378f8ba7619.jpg?v=1760616837",
    "url": "https://beastlife.in/products/isorich-blend-whey-protein-with-ultrasorb-tech-3696g-free-gym-bag-and-shaker",
@@ -9506,7 +9460,7 @@
    "storeName": "Beastlife",
    "brand": "Beastlife",
    "brandSlug": "beastlife",
-   "title": "Pro Concentrate Whey Protein with Ultrasorb Tech | Rich Chocolate | Free Gym Bag and Shaker | 3.696 kg",
+   "title": "Combo pack | Pro Concentrate Whey Protein with Ultrasorb Tech | Rich Chocolate | Free Gym Bag and Shaker | 3.696 kg",
    "category": "whey-protein",
    "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/Combo_e05c61ff-e37d-4848-abb7-fcadd1f2aa37.jpg?v=1742802510",
    "url": "https://beastlife.in/products/pro-concentrate-whey-protein-rich-chocolate-3696g-free-gym-bag-and-shaker",
@@ -10304,7 +10258,7 @@
    "storeName": "Beastlife",
    "brand": "Beastlife",
    "brandSlug": "beastlife",
-   "title": "The DOMINANCE DUO | Gainer 2.5kg + Creatine 249 g",
+   "title": "Combo pack | The Dominance Duo | Gainer | Belgian Chocolate | 2.5 kg + Creatine Monohydrate | Unflavoured | 249 g",
    "category": "creatine",
    "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/Artboard_1_12.png?v=1776330116",
    "url": "https://beastlife.in/products/the-dominance-duo-gainer-2-5kg-creatine-240g",
@@ -10327,7 +10281,7 @@
    "storeName": "Beastlife",
    "brand": "Beastlife",
    "brandSlug": "beastlife",
-   "title": "THE BEAST BUILDER KIT | Gainer 1kg + Creatine 100 g",
+   "title": "Combo pack | The Beast Builder Kit | Gainer | 1 kg + Creatine Monohydrate | Unflavoured | 100 g",
    "category": "creatine",
    "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/1kg_white_bg.jpg?v=1737448129",
    "url": "https://beastlife.in/products/the-beast-builder-kit-gainer-1kg-creatine-100g",
@@ -10350,7 +10304,7 @@
    "storeName": "Beastlife",
    "brand": "Beastlife",
    "brandSlug": "beastlife",
-   "title": "THE GAIN TRAIN EXPRESS | Gainer 500g + Creatine 100 g",
+   "title": "Combo pack | The Gain Train Express | Gainer | 500 g + Creatine Monohydrate | Unflavoured | 100 g",
    "category": "creatine",
    "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/500_g_white_bg.jpg?v=1737448132",
    "url": "https://beastlife.in/products/the-gain-train-express-gainer-500g-creatine-100g",
@@ -10419,17 +10373,17 @@
    "storeName": "Beastlife",
    "brand": "Beastlife",
    "brandSlug": "beastlife",
-   "title": "Shake & Strength Bundle",
-   "category": "other",
+   "title": "Combo pack | Shake & Strength Bundle | Creatine Monohydrate | Unflavoured | 100 g + Neon Shaker | 500 ml",
+   "category": "creatine",
    "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/Artboard_5_2.jpg?v=1760617014",
    "url": "https://beastlife.in/products/shake-strength-bundle",
    "variants": [
     {
-     "label": "Standard",
-     "kg": null,
+     "label": "0.1 kg",
+     "kg": 0.1,
      "price": 798,
      "compareAt": 1248,
-     "pricePerKg": null,
+     "pricePerKg": 7980,
      "available": true,
      "url": "https://beastlife.in/products/shake-strength-bundle?variant=45952872480985"
     }
@@ -10442,17 +10396,17 @@
    "storeName": "Beastlife",
    "brand": "Beastlife",
    "brandSlug": "beastlife",
-   "title": "Shake & Gain Combo",
-   "category": "other",
+   "title": "Combo pack | Shake & Gain Combo | Pro Concentrate Whey Protein | Chocolate | 924 g + Neon Shaker",
+   "category": "whey-protein",
    "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/Artboard_1_3.jpg?v=1737448154",
    "url": "https://beastlife.in/products/shake-gain-combo",
    "variants": [
     {
-     "label": "Standard",
-     "kg": null,
+     "label": "0.924 kg",
+     "kg": 0.924,
      "price": 4298,
      "compareAt": 6498,
-     "pricePerKg": null,
+     "pricePerKg": 4652,
      "available": true,
      "url": "https://beastlife.in/products/shake-gain-combo?variant=45952827621593"
     }
@@ -10465,17 +10419,17 @@
    "storeName": "Beastlife",
    "brand": "Beastlife",
    "brandSlug": "beastlife",
-   "title": "Prime Power Pair",
-   "category": "other",
+   "title": "Combo pack | Prime Power Pair | Pro Concentrate Whey Protein | Chocolate | 1.848 kg + Creatine Monohydrate | Unflavoured | 249 g",
+   "category": "whey-protein",
    "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/12.jpg?v=1737448161",
    "url": "https://beastlife.in/products/prime-power-pair",
    "variants": [
     {
-     "label": "Standard",
-     "kg": null,
+     "label": "1.848 kg",
+     "kg": 1.848,
      "price": 7998,
      "compareAt": 13332,
-     "pricePerKg": null,
+     "pricePerKg": 4328,
      "available": true,
      "url": "https://beastlife.in/products/prime-power-pair?variant=45893610143961"
     }
@@ -10488,17 +10442,17 @@
    "storeName": "Beastlife",
    "brand": "Beastlife",
    "brandSlug": "beastlife",
-   "title": "Muscle Magic Duo",
-   "category": "other",
+   "title": "Combo pack | Muscle Magic Duo | Pro Concentrate Whey Protein | Rich Chocolate | 924 g + Creatine Monohydrate | Unflavoured | 100 g",
+   "category": "whey-protein",
    "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/combo.jpg?v=1737448159",
    "url": "https://beastlife.in/products/muscle-magic-duo",
    "variants": [
     {
-     "label": "Standard",
-     "kg": null,
+     "label": "0.924 kg",
+     "kg": 0.924,
      "price": 3898,
      "compareAt": 6665,
-     "pricePerKg": null,
+     "pricePerKg": 4219,
      "available": true,
      "url": "https://beastlife.in/products/muscle-magic-duo?variant=45893610176729"
     }
@@ -10603,17 +10557,17 @@
    "storeName": "Beastlife",
    "brand": "Beastlife",
    "brandSlug": "beastlife",
-   "title": "The Extreme Power Combo",
-   "category": "other",
+   "title": "Combo pack | The Extreme Power Combo | Isorich Blend Whey Protein | Rich Double Chocolate | 924 g + Creatine Monohydrate | Unflavoured | 100 g",
+   "category": "whey-protein",
    "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/WhatsApp_Image_2024-07-16_at_3.53.16_PM.jpg?v=1737448177",
    "url": "https://beastlife.in/products/the-extreme-power-combo",
    "variants": [
     {
-     "label": "Standard",
-     "kg": null,
+     "label": "0.924 kg",
+     "kg": 0.924,
      "price": 4898,
      "compareAt": 8665,
-     "pricePerKg": null,
+     "pricePerKg": 5301,
      "available": true,
      "url": "https://beastlife.in/products/the-extreme-power-combo?variant=45673938813145"
     }
@@ -12932,9 +12886,9 @@
     {
      "label": "Mango Ice Cream / 2 Kg",
      "kg": 2,
-     "price": 4099,
+     "price": 4145,
      "compareAt": 7699,
-     "pricePerKg": 2050,
+     "pricePerKg": 2073,
      "available": true,
      "url": "https://rippedupnutrition.com/products/next-gen-whey-protein?variant=45902604599436"
     },
@@ -12968,9 +12922,9 @@
     {
      "label": "Malai Kulfi / 2 Kg",
      "kg": 2,
-     "price": 4099,
+     "price": 4145,
      "compareAt": 7699,
-     "pricePerKg": 2050,
+     "pricePerKg": 2073,
      "available": true,
      "url": "https://rippedupnutrition.com/products/next-gen-whey-protein?variant=45902604796044"
     },
@@ -13004,9 +12958,9 @@
     {
      "label": "Chocolate Ice Cream / 2 Kg",
      "kg": 2,
-     "price": 4099,
+     "price": 4145,
      "compareAt": 7799,
-     "pricePerKg": 2050,
+     "pricePerKg": 2073,
      "available": true,
      "url": "https://rippedupnutrition.com/products/next-gen-whey-protein?variant=45902604861580"
     },
@@ -13040,9 +12994,9 @@
     {
      "label": "Coconut Ice Cream / 2 Kg",
      "kg": 2,
-     "price": 4099,
+     "price": 4145,
      "compareAt": 7699,
-     "pricePerKg": 2050,
+     "pricePerKg": 2073,
      "available": true,
      "url": "https://rippedupnutrition.com/products/next-gen-whey-protein?variant=45902604730508"
     },
@@ -13061,7 +13015,7 @@
      "price": 2199,
      "compareAt": 3999,
      "pricePerKg": 2199,
-     "available": true,
+     "available": false,
      "url": "https://rippedupnutrition.com/products/next-gen-whey-protein?variant=45902604697740"
     },
     {
@@ -13880,27 +13834,27 @@
     {
      "label": "Pistachio Ice Cream / 1.81 KG (52 Servings)",
      "kg": 1.81,
-     "price": 7899,
+     "price": 8149,
      "compareAt": 13499,
-     "pricePerKg": 4364,
+     "pricePerKg": 4502,
      "available": true,
      "url": "https://rippedupnutrition.com/products/shredz-gold?variant=41529335939212"
     },
     {
      "label": "Choco Brownie / 1.81 KG (52 Servings)",
      "kg": 1.81,
-     "price": 7899,
+     "price": 8149,
      "compareAt": 13499,
-     "pricePerKg": 4364,
+     "pricePerKg": 4502,
      "available": true,
      "url": "https://rippedupnutrition.com/products/shredz-gold?variant=41529335971980"
     },
     {
      "label": "Coconut Delight / 1.81 KG (52 Servings)",
      "kg": 1.81,
-     "price": 7899,
+     "price": 8149,
      "compareAt": 13499,
-     "pricePerKg": 4364,
+     "pricePerKg": 4502,
      "available": true,
      "url": "https://rippedupnutrition.com/products/shredz-gold?variant=41529336004748"
     }
@@ -14012,108 +13966,108 @@
     {
      "label": "Chocolate Milkshake / 1.8kg (4lbs)",
      "kg": 1.8,
-     "price": 6549,
+     "price": 6999,
      "compareAt": 11499,
-     "pricePerKg": 3638,
+     "pricePerKg": 3888,
      "available": true,
      "url": "https://rippedupnutrition.com/products/muscle-whey?variant=40584464105612"
     },
     {
      "label": "Chocolate Milkshake / 907gm (2lbs)",
      "kg": 0.907,
-     "price": 3499,
+     "price": 3699,
      "compareAt": 5999,
-     "pricePerKg": 3858,
+     "pricePerKg": 4078,
      "available": true,
      "url": "https://rippedupnutrition.com/products/muscle-whey?variant=40584464040076"
     },
     {
      "label": "Chocolate Milkshake / 3.62Kg (8lbs)",
      "kg": 3.62,
-     "price": 12699,
+     "price": 13799,
      "compareAt": 22998,
-     "pricePerKg": 3508,
+     "pricePerKg": 3812,
      "available": true,
      "url": "https://rippedupnutrition.com/products/muscle-whey?variant=40600926912652"
     },
     {
      "label": "Cookies & Cream / 1.8kg (4lbs)",
      "kg": 1.8,
-     "price": 6549,
+     "price": 6999,
      "compareAt": 11499,
-     "pricePerKg": 3638,
+     "pricePerKg": 3888,
      "available": true,
      "url": "https://rippedupnutrition.com/products/muscle-whey?variant=40584464138380"
     },
     {
      "label": "Cookies & Cream / 907gm (2lbs)",
      "kg": 0.907,
-     "price": 3499,
+     "price": 3699,
      "compareAt": 5999,
-     "pricePerKg": 3858,
+     "pricePerKg": 4078,
      "available": true,
      "url": "https://rippedupnutrition.com/products/muscle-whey?variant=40584464072844"
     },
     {
      "label": "Coconut Ice Cream / 1.8kg (4lbs)",
      "kg": 1.8,
-     "price": 6549,
+     "price": 6999,
      "compareAt": 11499,
-     "pricePerKg": 3638,
+     "pricePerKg": 3888,
      "available": true,
      "url": "https://rippedupnutrition.com/products/muscle-whey?variant=40884092829836"
     },
     {
      "label": "Coconut Ice Cream / 907gm (2lbs)",
      "kg": 0.907,
-     "price": 3499,
+     "price": 3699,
      "compareAt": 5999,
-     "pricePerKg": 3858,
+     "pricePerKg": 4078,
      "available": true,
      "url": "https://rippedupnutrition.com/products/muscle-whey?variant=40884092764300"
     },
     {
      "label": "Coconut Ice Cream / 3.62Kg (8lbs)",
      "kg": 3.62,
-     "price": 12699,
+     "price": 13799,
      "compareAt": 22998,
-     "pricePerKg": 3508,
+     "pricePerKg": 3812,
      "available": true,
      "url": "https://rippedupnutrition.com/products/muscle-whey?variant=40884092895372"
     },
     {
      "label": "Pistachio Ice Cream / 1.8kg (4lbs)",
      "kg": 1.8,
-     "price": 6549,
+     "price": 6999,
      "compareAt": 11499,
-     "pricePerKg": 3638,
+     "pricePerKg": 3888,
      "available": true,
      "url": "https://rippedupnutrition.com/products/muscle-whey?variant=40884092862604"
     },
     {
      "label": "Pistachio Ice Cream / 907gm (2lbs)",
      "kg": 0.907,
-     "price": 3499,
+     "price": 3699,
      "compareAt": 5999,
-     "pricePerKg": 3858,
+     "pricePerKg": 4078,
      "available": true,
      "url": "https://rippedupnutrition.com/products/muscle-whey?variant=40884092797068"
     },
     {
      "label": "Pistachio Ice Cream / 3.62Kg (8lbs)",
      "kg": 3.62,
-     "price": 12699,
+     "price": 13799,
      "compareAt": 22998,
-     "pricePerKg": 3508,
+     "pricePerKg": 3812,
      "available": true,
      "url": "https://rippedupnutrition.com/products/muscle-whey?variant=40884092928140"
     },
     {
      "label": "Cookies & Cream / 3.62Kg (8lbs)",
      "kg": 3.62,
-     "price": 12699,
+     "price": 13799,
      "compareAt": 22998,
-     "pricePerKg": 3508,
+     "pricePerKg": 3812,
      "available": true,
      "url": "https://rippedupnutrition.com/products/muscle-whey?variant=61668014784652"
     }
@@ -14293,9 +14247,9 @@
     {
      "label": "Chocolate Bliss / 500gm",
      "kg": 0.5,
-     "price": 949,
+     "price": 1049,
      "compareAt": 1699,
-     "pricePerKg": 1898,
+     "pricePerKg": 2098,
      "available": true,
      "url": "https://rippedupnutrition.com/products/sovitals-plant-protein?variant=39668803633292"
     }
@@ -14475,27 +14429,27 @@
     {
      "label": "Pistachio Ice Cream / 1.81 KG (4lbs)",
      "kg": 1.81,
-     "price": 7449,
+     "price": 7599,
      "compareAt": 13499,
-     "pricePerKg": 4115,
+     "pricePerKg": 4198,
      "available": true,
      "url": "https://rippedupnutrition.com/products/premium-nitro-whey?variant=40137996304524"
     },
     {
      "label": "Coconut Ice cream / 1.81 KG (4lbs)",
      "kg": 1.81,
-     "price": 7449,
+     "price": 7599,
      "compareAt": 13499,
-     "pricePerKg": 4115,
+     "pricePerKg": 4198,
      "available": true,
      "url": "https://rippedupnutrition.com/products/premium-nitro-whey?variant=41536549159052"
     },
     {
      "label": "Chocolate Milk Shake / 1.81 KG (4lbs)",
      "kg": 1.81,
-     "price": 7449,
+     "price": 7599,
      "compareAt": 13499,
-     "pricePerKg": 4115,
+     "pricePerKg": 4198,
      "available": true,
      "url": "https://rippedupnutrition.com/products/premium-nitro-whey?variant=39264651739276"
     }
@@ -14639,135 +14593,135 @@
     {
      "label": "Pistachio Ice-Cream / 1.8 Kg (4 lbs)",
      "kg": 1.8,
-     "price": 7149,
+     "price": 7599,
      "compareAt": 12499,
-     "pricePerKg": 3972,
+     "pricePerKg": 4222,
      "available": true,
      "url": "https://rippedupnutrition.com/products/whey-pro?variant=43357982621836"
     },
     {
      "label": "Pistachio Ice-Cream / 907 g (2 lbs)",
      "kg": 0.907,
-     "price": 3749,
+     "price": 3999,
      "compareAt": 6499,
-     "pricePerKg": 4133,
+     "pricePerKg": 4409,
      "available": true,
      "url": "https://rippedupnutrition.com/products/whey-pro?variant=43357981376652"
     },
     {
      "label": "Tiramisu / 1.8 Kg (4 lbs)",
      "kg": 1.8,
-     "price": 7149,
+     "price": 7599,
      "compareAt": 12499,
-     "pricePerKg": 3972,
+     "pricePerKg": 4222,
      "available": true,
      "url": "https://rippedupnutrition.com/products/whey-pro?variant=43482695401612"
     },
     {
      "label": "Tiramisu / 907 g (2 lbs)",
      "kg": 0.907,
-     "price": 3749,
+     "price": 3999,
      "compareAt": 6499,
-     "pricePerKg": 4133,
+     "pricePerKg": 4409,
      "available": true,
      "url": "https://rippedupnutrition.com/products/whey-pro?variant=43482695434380"
     },
     {
      "label": "Rich Chocolate / 1.8 Kg (4 lbs)",
      "kg": 1.8,
-     "price": 7149,
+     "price": 7599,
      "compareAt": 12499,
-     "pricePerKg": 3972,
+     "pricePerKg": 4222,
      "available": true,
      "url": "https://rippedupnutrition.com/products/whey-pro?variant=43357982752908"
     },
     {
      "label": "Rich Chocolate / 907 g (2 lbs)",
      "kg": 0.907,
-     "price": 3749,
+     "price": 3999,
      "compareAt": 6499,
-     "pricePerKg": 4133,
+     "pricePerKg": 4409,
      "available": true,
      "url": "https://rippedupnutrition.com/products/whey-pro?variant=43357981474956"
     },
     {
      "label": "Mango Ice Cream / 1.8 Kg (4 lbs)",
      "kg": 1.8,
-     "price": 7149,
+     "price": 7599,
      "compareAt": 12499,
-     "pricePerKg": 3972,
+     "pricePerKg": 4222,
      "available": true,
      "url": "https://rippedupnutrition.com/products/whey-pro?variant=43357982654604"
     },
     {
      "label": "Mango Ice Cream / 907 g (2 lbs)",
      "kg": 0.907,
-     "price": 3749,
+     "price": 3999,
      "compareAt": 6499,
-     "pricePerKg": 4133,
+     "pricePerKg": 4409,
      "available": true,
      "url": "https://rippedupnutrition.com/products/whey-pro?variant=43357981409420"
     },
     {
      "label": "Kesar Thandai / 1.8 Kg (4 lbs)",
      "kg": 1.8,
-     "price": 7149,
+     "price": 7599,
      "compareAt": 12499,
-     "pricePerKg": 3972,
+     "pricePerKg": 4222,
      "available": true,
      "url": "https://rippedupnutrition.com/products/whey-pro?variant=43357982687372"
     },
     {
      "label": "Kesar Thandai / 907 g (2 lbs)",
      "kg": 0.907,
-     "price": 3749,
+     "price": 3999,
      "compareAt": 6499,
-     "pricePerKg": 4133,
+     "pricePerKg": 4409,
      "available": true,
      "url": "https://rippedupnutrition.com/products/whey-pro?variant=43357981442188"
     },
     {
      "label": "Tiramisu / 3.6 KG (8lbs)",
      "kg": 3.6,
-     "price": 13799,
+     "price": 14999,
      "compareAt": 24998,
-     "pricePerKg": 3833,
+     "pricePerKg": 4166,
      "available": true,
      "url": "https://rippedupnutrition.com/products/whey-pro?variant=61667747627148"
     },
     {
      "label": "Mango Ice Cream / 3.6 KG (8lbs)",
      "kg": 3.6,
-     "price": 13799,
+     "price": 14999,
      "compareAt": 24998,
-     "pricePerKg": 3833,
+     "pricePerKg": 4166,
      "available": true,
      "url": "https://rippedupnutrition.com/products/whey-pro?variant=61667748216972"
     },
     {
      "label": "Kesar Thandai / 3.6 KG (8lbs)",
      "kg": 3.6,
-     "price": 13799,
+     "price": 14999,
      "compareAt": 24998,
-     "pricePerKg": 3833,
+     "pricePerKg": 4166,
      "available": true,
      "url": "https://rippedupnutrition.com/products/whey-pro?variant=61667748446348"
     },
     {
      "label": "Pistachio Ice-Cream / 3.6 KG (8lbs)",
      "kg": 3.6,
-     "price": 13799,
+     "price": 14999,
      "compareAt": 24998,
-     "pricePerKg": 3833,
+     "pricePerKg": 4166,
      "available": true,
      "url": "https://rippedupnutrition.com/products/whey-pro?variant=61667749560460"
     },
     {
      "label": "Rich Chocolate / 3.6 KG (8lbs)",
      "kg": 3.6,
-     "price": 13799,
+     "price": 14999,
      "compareAt": 24998,
-     "pricePerKg": 3833,
+     "pricePerKg": 4166,
      "available": true,
      "url": "https://rippedupnutrition.com/products/whey-pro?variant=61667749986444"
     }
@@ -14883,9 +14837,9 @@
     {
      "label": "Coconut Ice Cream / 3.62 kg (8lbs)",
      "kg": 3.62,
-     "price": 17099,
+     "price": 17999,
      "compareAt": 29998,
-     "pricePerKg": 4723,
+     "pricePerKg": 4972,
      "available": true,
      "url": "https://rippedupnutrition.com/products/whey-protein-isolate-core-series?variant=39709256745100"
     },
@@ -14904,15 +14858,15 @@
      "price": 8999,
      "compareAt": 14999,
      "pricePerKg": 4972,
-     "available": false,
+     "available": true,
      "url": "https://rippedupnutrition.com/products/whey-protein-isolate-core-series?variant=63545007636620"
     },
     {
      "label": "Biscoff Crème / 3.62 kg (8lbs)",
      "kg": 3.62,
-     "price": 17099,
+     "price": 17999,
      "compareAt": 29998,
-     "pricePerKg": 4723,
+     "pricePerKg": 4972,
      "available": false,
      "url": "https://rippedupnutrition.com/products/whey-protein-isolate-core-series?variant=63545274433676"
     },
@@ -14928,9 +14882,9 @@
     {
      "label": "Colombian Coffee / 3.62 kg (8lbs)",
      "kg": 3.62,
-     "price": 17099,
+     "price": 17999,
      "compareAt": 29998,
-     "pricePerKg": 4723,
+     "pricePerKg": 4972,
      "available": true,
      "url": "https://rippedupnutrition.com/products/whey-protein-isolate-core-series?variant=39709287219340"
     },
@@ -14955,9 +14909,9 @@
     {
      "label": "Pistachio Ice Cream / 3.62 kg (8lbs)",
      "kg": 3.62,
-     "price": 17099,
+     "price": 17999,
      "compareAt": 29998,
-     "pricePerKg": 4723,
+     "pricePerKg": 4972,
      "available": true,
      "url": "https://rippedupnutrition.com/products/whey-protein-isolate-core-series?variant=41574807994508"
     },
@@ -14982,9 +14936,9 @@
     {
      "label": "Creamy Chocolate / 3.62 kg (8lbs)",
      "kg": 3.62,
-     "price": 17099,
+     "price": 17999,
      "compareAt": 29998,
-     "pricePerKg": 4723,
+     "pricePerKg": 4972,
      "available": true,
      "url": "https://rippedupnutrition.com/products/whey-protein-isolate-core-series?variant=39709299736716"
     },
@@ -15009,9 +14963,9 @@
     {
      "label": "Cookies and Cream / 3.62 kg (8lbs)",
      "kg": 3.62,
-     "price": 17099,
+     "price": 17999,
      "compareAt": 29998,
-     "pricePerKg": 4723,
+     "pricePerKg": 4972,
      "available": true,
      "url": "https://rippedupnutrition.com/products/whey-protein-isolate-core-series?variant=61667728588940"
     },
@@ -15030,7 +14984,7 @@
      "price": 4749,
      "compareAt": 7699,
      "pricePerKg": 5236,
-     "available": false,
+     "available": true,
      "url": "https://rippedupnutrition.com/products/whey-protein-isolate-core-series?variant=63546208583820"
     }
    ]

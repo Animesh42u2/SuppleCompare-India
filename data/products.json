@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "products": [
   {
    "id": "optimum-nutrition__gold-standard-100-whey-protein-powder-double-rich-chocolate-5-lbs-bfcm",
@@ -3069,7 +3069,7 @@
    "brandSlug": "beastlife",
    "title": "Isorich Blend Whey Protein with Ultrasorb Tech | Chocolate | 500g",
    "category": "whey-protein",
-   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/iso-500-chlt-splash.png?v=1796815866",
+   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/iso-500-chlt-splash_1.png?v=1796901796",
    "url": "https://beastlife.in/products/isorich-blend-whey-protein-with-ultrasorb-tech-chocolate-500-g",
    "variants": [
     {
@@ -3092,7 +3092,7 @@
    "brandSlug": "beastlife",
    "title": "Isorich Blend Whey Protein with Ultrasorb Tech | Vanilla | 500g",
    "category": "whey-protein",
-   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/iso-500-vanilla-splash.png?v=1796813969",
+   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/iso-500-vanilla-splash_1.png?v=1796901795",
    "url": "https://beastlife.in/products/isorich-blend-whey-protein-with-ultrasorb-tech-vanilla-500-g",
    "variants": [
     {
@@ -5212,7 +5212,7 @@
      "price": 699,
      "compareAt": 899,
      "pricePerKg": 6990,
-     "available": false,
+     "available": true,
      "url": "https://beastlife.in/products/creatine-nano-400-100-gm?variant=48574494736601"
     }
    ]
@@ -6155,7 +6155,7 @@
      "price": 1698,
      "compareAt": 1999,
      "pricePerKg": 3396,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/creatine-monohydrate-litchi-500g-plastic-shaker-red?variant=47770969571545"
     }
    ]
@@ -6385,7 +6385,7 @@
      "price": 999,
      "compareAt": 1999,
      "pricePerKg": 1998,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/litchi-creatine-monohydrate-500g?variant=47711881330905"
     }
    ]
@@ -11825,7 +11825,7 @@
      "price": 1599,
      "compareAt": 2299,
      "pricePerKg": 15990,
-     "available": true,
+     "available": false,
      "url": "https://rippedupnutrition.com/products/nvrold-core-lower?variant=50299141324940"
     },
     {
@@ -12101,7 +12101,7 @@
      "price": 799,
      "compareAt": 1149,
      "pricePerKg": 7990,
-     "available": true,
+     "available": false,
      "url": "https://rippedupnutrition.com/products/nvrold-classic-rib-tank?variant=50299276394636"
     },
     {
@@ -12241,7 +12241,7 @@
      "price": 3799,
      "compareAt": 7099,
      "pricePerKg": 1900,
-     "available": true,
+     "available": false,
      "url": "https://rippedupnutrition.com/products/impactprotein?variant=61228735627404"
     },
     {
@@ -12259,7 +12259,7 @@
      "price": 7499,
      "compareAt": 14198,
      "pricePerKg": 1875,
-     "available": true,
+     "available": false,
      "url": "https://rippedupnutrition.com/products/impactprotein?variant=61667857629324"
     },
     {
@@ -12948,7 +12948,7 @@
    "brandSlug": "ripped-up-nutrition",
    "title": "Next Gen Protein (Whey + Fermented Yeast Protein)",
    "category": "whey-protein",
-   "image": "https://cdn.shopify.com/s/files/1/2857/5536/files/Floating_Chocolate_Protein_Pouch.png?v=1793014529",
+   "image": "https://cdn.shopify.com/s/files/1/2857/5536/files/NXT_GEN_CHOCOLATE_2c1cf536-8351-4661-855a-64da8907fa44.jpg?v=1796893052",
    "url": "https://rippedupnutrition.com/products/next-gen-whey-protein",
    "variants": [
     {
@@ -13083,7 +13083,7 @@
      "price": 2199,
      "compareAt": 3999,
      "pricePerKg": 2199,
-     "available": true,
+     "available": false,
      "url": "https://rippedupnutrition.com/products/next-gen-whey-protein?variant=45902604697740"
     },
     {
@@ -14890,7 +14890,7 @@
    "brandSlug": "ripped-up-nutrition",
    "title": "Whey Protein Isolate",
    "category": "whey-protein",
-   "image": "https://cdn.shopify.com/s/files/1/2857/5536/files/Biscoff_Creme_Whey_Isolate_Glow.png?v=1793438056",
+   "image": "https://cdn.shopify.com/s/files/1/2857/5536/files/Isolate.jpg?v=1796892999",
    "url": "https://rippedupnutrition.com/products/whey-protein-isolate-core-series",
    "variants": [
     {

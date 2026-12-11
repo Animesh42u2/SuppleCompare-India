@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "products": [
   {
    "id": "optimum-nutrition__gold-standard-100-whey-protein-powder-double-rich-chocolate-5-lbs-bfcm",
@@ -343,29 +343,6 @@
      "pricePerKg": 1499,
      "available": true,
      "url": "https://www.optimumnutrition.co.in/products/serious-mass-weight-gainer-vanilla-flavour-1kg-wgs-1?variant=48314971390178"
-    }
-   ]
-  },
-  {
-   "id": "optimum-nutrition__serious-mass-weight-gainer-1-kg-2-2-lbs-chocolate-wgs",
-   "slug": "optimum-nutrition-serious-mass-weight-gainer-1-kg-2-2-lbs-chocolate-wgs",
-   "store": "optimum-nutrition",
-   "storeName": "Optimum Nutrition India",
-   "brand": "Optimum Nutrition",
-   "brandSlug": "optimum-nutrition",
-   "title": "Serious Mass Weight Gainer | 1 kg (2.2 lbs) | Chocolate",
-   "category": "mass-gainer",
-   "image": "https://cdn.shopify.com/s/files/1/0738/8649/9042/files/1115238_1_b72a9e59-4a61-435e-9dbb-5087e620db73.webp?v=1752258612",
-   "url": "https://www.optimumnutrition.co.in/products/serious-mass-weight-gainer-1-kg-2-2-lbs-chocolate-wgs",
-   "variants": [
-    {
-     "label": "1 kg",
-     "kg": 1,
-     "price": 1359,
-     "compareAt": 1359,
-     "pricePerKg": 1359,
-     "available": true,
-     "url": "https://www.optimumnutrition.co.in/products/serious-mass-weight-gainer-1-kg-2-2-lbs-chocolate-wgs?variant=48264069415138"
     }
    ]
   },
@@ -870,7 +847,7 @@
      "price": 3689,
      "compareAt": 3689,
      "pricePerKg": 7378,
-     "available": false,
+     "available": true,
      "url": "https://www.optimumnutrition.co.in/products/isopure-zero-carb-protein-500g-1-1lb-unflavoured?variant=47722414440674"
     }
    ]
@@ -3285,7 +3262,7 @@
      "price": 799,
      "compareAt": 1601,
      "pricePerKg": 1598,
-     "available": false,
+     "available": true,
      "url": "https://beastlife.in/products/roti-protein-mix-roti-2-0-500-g-copy?variant=51917968244953"
     }
    ]
@@ -3929,7 +3906,7 @@
      "price": 1049,
      "compareAt": 1698,
      "pricePerKg": 10490,
-     "available": false,
+     "available": true,
      "url": "https://beastlife.in/products/combo-pack-creatine-nano-400-unflavoured-100-g-preworkout-fruit-punch-105-g?variant=49256506327257"
     }
    ]
@@ -4591,7 +4568,7 @@
      "price": 1598,
      "compareAt": 2678,
      "pricePerKg": 15980,
-     "available": false,
+     "available": true,
      "url": "https://beastlife.in/products/creatine-nano-400-unflavoured-100g-anabolic-mass-gainer-1kg-belgian-chocolate?variant=48588454199513"
     }
    ]
@@ -4683,7 +4660,7 @@
      "price": 2799,
      "compareAt": 3898,
      "pricePerKg": 27990,
-     "available": false,
+     "available": true,
      "url": "https://beastlife.in/products/creatine-nano-400-unflavoured-100g-performance-protein-1kg-cold-coffee?variant=48588425429209"
     }
    ]
@@ -4775,7 +4752,7 @@
      "price": 2799,
      "compareAt": 3568,
      "pricePerKg": 27990,
-     "available": false,
+     "available": true,
      "url": "https://beastlife.in/products/creatine-nano-400-unflavoured-100g-performance-protein-1kg-chocolate?variant=48588407308505"
     }
    ]
@@ -4913,7 +4890,7 @@
      "price": 6399,
      "compareAt": 8898,
      "pricePerKg": 63990,
-     "available": false,
+     "available": true,
      "url": "https://beastlife.in/products/creatine-nano-400-unflavoured-100g-isorich-blend-whey-protein-924g-rich-double-chocolate?variant=48585491153113"
     }
    ]
@@ -4936,7 +4913,7 @@
      "price": 5399,
      "compareAt": 6898,
      "pricePerKg": 53990,
-     "available": false,
+     "available": true,
      "url": "https://beastlife.in/products/creatine-nano-400-unflavoured-100g-pro-concentrate-whey-protein-924g-rich-chocolate?variant=48585490432217"
     }
    ]
@@ -8202,7 +8179,7 @@
      "price": 711,
      "compareAt": 889,
      "pricePerKg": null,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/himalayan-shilajit-capsules-60n?variant=46745598623961"
     }
    ]
@@ -9632,7 +9609,7 @@
      "price": 1199,
      "compareAt": 1199,
      "pricePerKg": null,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/pro-whey-protein-rich-chocolate-travel-pack-5x35g-sachets?variant=46338883715289"
     }
    ]
@@ -9737,7 +9714,7 @@
      "price": 799,
      "compareAt": 1601,
      "pricePerKg": 1598,
-     "available": false,
+     "available": true,
      "url": "https://beastlife.in/products/beastlife-roti-protein-500g-roti-2-0?variant=46302348673241"
     }
    ]
@@ -13002,7 +12979,7 @@
      "price": 7999,
      "compareAt": 15398,
      "pricePerKg": 2000,
-     "available": false,
+     "available": true,
      "url": "https://rippedupnutrition.com/products/next-gen-whey-protein?variant=61810382176396"
     },
     {
@@ -13011,7 +12988,7 @@
      "price": 2199,
      "compareAt": 3999,
      "pricePerKg": 2199,
-     "available": true,
+     "available": false,
      "url": "https://rippedupnutrition.com/products/next-gen-whey-protein?variant=45902604763276"
     },
     {
@@ -14926,7 +14903,7 @@
      "price": 8999,
      "compareAt": 14999,
      "pricePerKg": 4972,
-     "available": true,
+     "available": false,
      "url": "https://rippedupnutrition.com/products/whey-protein-isolate-core-series?variant=63545007636620"
     },
     {
@@ -15052,7 +15029,7 @@
      "price": 4749,
      "compareAt": 7699,
      "pricePerKg": 5236,
-     "available": true,
+     "available": false,
      "url": "https://rippedupnutrition.com/products/whey-protein-isolate-core-series?variant=63546208583820"
     }
    ]

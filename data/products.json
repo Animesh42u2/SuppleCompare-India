@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "products": [
   {
    "id": "optimum-nutrition__gold-standard-100-whey-protein-powder-double-rich-chocolate-5-lbs-bfcm",
@@ -3391,7 +3391,7 @@
    "brandSlug": "beastlife",
    "title": "Pro Concentrate Whey Protein with Ultrasorb Tech | Malai Kulfi | 500g",
    "category": "whey-protein",
-   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/Splash_3.png?v=1795884564",
+   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/Splash_6.png?v=1797227734",
    "url": "https://beastlife.in/products/pro-concentrate-whey-protein-with-ultrasorb-tech-malai-kulfi-500g",
    "variants": [
     {
@@ -5419,7 +5419,7 @@
      "price": 799,
      "compareAt": 2543,
      "pricePerKg": 15980,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/creatine-combo-6-sachets-50g-each-500ml-shaker?variant=48394315497689"
     }
    ]
@@ -5442,7 +5442,7 @@
      "price": 799,
      "compareAt": 2044,
      "pricePerKg": 15980,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/creatine-combo-6-sachets-50g-each?variant=48394307502297"
     }
    ]
@@ -5994,7 +5994,7 @@
      "price": 249,
      "compareAt": 799,
      "pricePerKg": null,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/creatine-gummies-lemon-flavor-30-n?variant=47589751619801"
     }
    ]
@@ -6385,7 +6385,7 @@
      "price": 959,
      "compareAt": 1599,
      "pricePerKg": null,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/himalayan-shilajit-capsules-90n?variant=47539903496409"
     }
    ]
@@ -6707,7 +6707,7 @@
      "price": 999,
      "compareAt": 1799,
      "pricePerKg": 1998,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/super-micronized-creatine-monohydrate-500g?variant=47657807970521"
     }
    ]
@@ -6730,7 +6730,7 @@
      "price": 444,
      "compareAt": 444,
      "pricePerKg": null,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/liposomal-zma-capsules-30n?variant=46746628882649"
     }
    ]
@@ -7512,7 +7512,7 @@
      "price": 7299,
      "compareAt": 11998,
      "pricePerKg": 3950,
-     "available": false,
+     "available": true,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-cookies-cream-1848g?variant=47326360600793"
     }
    ]
@@ -8001,29 +8001,6 @@
    ]
   },
   {
-   "id": "beastlife__pro-concentrate-whey-protein-butterscotch-1lbs",
-   "slug": "beastlife-pro-concentrate-whey-protein-butterscotch-1lbs",
-   "store": "beastlife",
-   "storeName": "Beastlife",
-   "brand": "Beastlife",
-   "brandSlug": "beastlife",
-   "title": "Pro Concentrate Whey Protein with Ultrasorb Tech | Butterscotch | 453.6g",
-   "category": "whey-protein",
-   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/1.png?v=1748345930",
-   "url": "https://beastlife.in/products/pro-concentrate-whey-protein-butterscotch-1lbs",
-   "variants": [
-    {
-     "label": "0.454 kg",
-     "kg": 0.454,
-     "price": 2299,
-     "compareAt": 2999,
-     "pricePerKg": 5068,
-     "available": false,
-     "url": "https://beastlife.in/products/pro-concentrate-whey-protein-butterscotch-1lbs?variant=46655979159769"
-    }
-   ]
-  },
-  {
    "id": "beastlife__liver-detox-capsules-60n",
    "slug": "beastlife-liver-detox-capsules-60n",
    "store": "beastlife",
@@ -8041,7 +8018,7 @@
      "price": 1352,
      "compareAt": 1690,
      "pricePerKg": null,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/liver-detox-capsules-60n?variant=46746202964185"
     }
    ]
@@ -8515,7 +8492,7 @@
    "brandSlug": "beastlife",
    "title": "Pro Concentrate Whey Protein with Ultrasorb Tech | Malai Kulfi | 924g",
    "category": "whey-protein",
-   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/Artboard_22.png?v=1773729926",
+   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/Artboard22.png?v=1797227857",
    "url": "https://beastlife.in/products/pro-concentrate-whey-protein-malai-kulfi-924g",
    "variants": [
     {
@@ -11924,7 +11901,7 @@
      "price": 949,
      "compareAt": 1449,
      "pricePerKg": 9490,
-     "available": true,
+     "available": false,
      "url": "https://rippedupnutrition.com/products/nvrold-lifting-club-stringer?variant=50257705664652"
     },
     {
@@ -12947,7 +12924,7 @@
      "price": 3949,
      "compareAt": 7699,
      "pricePerKg": 1975,
-     "available": true,
+     "available": false,
      "url": "https://rippedupnutrition.com/products/next-gen-whey-protein?variant=45902604796044"
     },
     {
@@ -12983,7 +12960,7 @@
      "price": 3949,
      "compareAt": 7799,
      "pricePerKg": 1975,
-     "available": true,
+     "available": false,
      "url": "https://rippedupnutrition.com/products/next-gen-whey-protein?variant=45902604861580"
     },
     {
@@ -12992,7 +12969,7 @@
      "price": 7599,
      "compareAt": 15398,
      "pricePerKg": 1900,
-     "available": true,
+     "available": false,
      "url": "https://rippedupnutrition.com/products/next-gen-whey-protein?variant=61810382209164"
     },
     {
@@ -14340,7 +14317,7 @@
      "price": 3799,
      "compareAt": 6899,
      "pricePerKg": 760,
-     "available": true,
+     "available": false,
      "url": "https://rippedupnutrition.com/products/massive-mass-gainer?variant=63959192535180"
     }
    ]

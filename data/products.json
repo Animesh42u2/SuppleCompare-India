@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "products": [
   {
    "id": "optimum-nutrition__gold-standard-100-whey-protein-powder-double-rich-chocolate-5-lbs-bfcm",
@@ -2547,7 +2547,7 @@
      "label": "Standard",
      "kg": null,
      "price": 1699,
-     "compareAt": 2454,
+     "compareAt": 2637,
      "pricePerKg": null,
      "available": true,
      "url": "https://www.optimumnutrition.co.in/products/multivitamin-for-men-60-tablets-zinc-magnesium-aspartate-zma-60-capsules-fish-oil-60-capsules?variant=46726665142498"
@@ -3745,7 +3745,7 @@
      "price": 899,
      "compareAt": 1499,
      "pricePerKg": 4281,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/pre-workout-fruit-punch-210g?variant=49183584223449"
     }
    ]
@@ -6431,7 +6431,7 @@
      "price": 1199,
      "compareAt": 1998,
      "pricePerKg": null,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/liposomal-vitamin-d3-capsules-90n?variant=47539903135961"
     }
    ]
@@ -6707,7 +6707,7 @@
      "price": 999,
      "compareAt": 1799,
      "pricePerKg": 1998,
-     "available": false,
+     "available": true,
      "url": "https://beastlife.in/products/super-micronized-creatine-monohydrate-500g?variant=47657807970521"
     }
    ]
@@ -7512,7 +7512,7 @@
      "price": 7299,
      "compareAt": 11998,
      "pricePerKg": 3950,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-cookies-cream-1848g?variant=47326360600793"
     }
    ]
@@ -11729,7 +11729,7 @@
      "price": 1499,
      "compareAt": 2299,
      "pricePerKg": 14990,
-     "available": true,
+     "available": false,
      "url": "https://rippedupnutrition.com/products/nvrold-core-lower?variant=50299141292172"
     },
     {
@@ -12367,7 +12367,7 @@
      "price": 799,
      "compareAt": 1299,
      "pricePerKg": 7990,
-     "available": true,
+     "available": false,
      "url": "https://rippedupnutrition.com/products/run-muscle-tank?variant=52647081934988"
     }
    ]

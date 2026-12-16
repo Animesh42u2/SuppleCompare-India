@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "products": [
   {
    "id": "optimum-nutrition__gold-standard-100-whey-protein-powder-double-rich-chocolate-5-lbs-bfcm",
@@ -5120,7 +5120,7 @@
      "price": 699,
      "compareAt": 899,
      "pricePerKg": 6078,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-shikanji-115-gm?variant=48574608179417"
     }
    ]
@@ -6897,52 +6897,6 @@
    ]
   },
   {
-   "id": "beastlife__🎁-beastlife-lifting-strap",
-   "slug": "beastlife-beastlife-lifting-strap",
-   "store": "beastlife",
-   "storeName": "Beastlife",
-   "brand": "Beastlife",
-   "brandSlug": "beastlife",
-   "title": "Lifting Strap",
-   "category": "other",
-   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/1_1_76f50f6b-addc-48f1-8c2f-ddd8cdcf480a.jpg?v=1765436517",
-   "url": "https://beastlife.in/products/🎁-beastlife-lifting-strap",
-   "variants": [
-    {
-     "label": "Standard",
-     "kg": null,
-     "price": 599,
-     "compareAt": 899,
-     "pricePerKg": null,
-     "available": true,
-     "url": "https://beastlife.in/products/🎁-beastlife-lifting-strap?variant=47592473854169"
-    }
-   ]
-  },
-  {
-   "id": "beastlife__🎁-beast-life-gym-towel",
-   "slug": "beastlife-beast-life-gym-towel",
-   "store": "beastlife",
-   "storeName": "Beastlife",
-   "brand": "Beastlife",
-   "brandSlug": "beastlife",
-   "title": "🎁 Beast Life Gym Towel",
-   "category": "other",
-   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/Towel-6_packof1_3874c864-9c24-41b6-b81c-df052749fc39.jpg?v=1765436515",
-   "url": "https://beastlife.in/products/🎁-beast-life-gym-towel",
-   "variants": [
-    {
-     "label": "Standard",
-     "kg": null,
-     "price": 299,
-     "compareAt": 299,
-     "pricePerKg": null,
-     "available": true,
-     "url": "https://beastlife.in/products/🎁-beast-life-gym-towel?variant=47592473821401"
-    }
-   ]
-  },
-  {
    "id": "beastlife__pro-concentrate-whey-protein-malai-kulfi-pack-of-5-sachets-165g",
    "slug": "beastlife-pro-concentrate-whey-protein-malai-kulfi-pack-of-5-sachets-165g",
    "store": "beastlife",
@@ -8133,7 +8087,7 @@
      "price": 711,
      "compareAt": 889,
      "pricePerKg": null,
-     "available": false,
+     "available": true,
      "url": "https://beastlife.in/products/himalayan-shilajit-capsules-60n?variant=46745598623961"
     }
    ]
@@ -11144,7 +11098,7 @@
      "price": 949,
      "compareAt": 1449,
      "pricePerKg": 9490,
-     "available": true,
+     "available": false,
      "url": "https://rippedupnutrition.com/products/nvrold-leg-day-muscle-tank?variant=50299197259916"
     },
     {
@@ -12208,7 +12162,7 @@
      "price": 3599,
      "compareAt": 7099,
      "pricePerKg": 1800,
-     "available": false,
+     "available": true,
      "url": "https://rippedupnutrition.com/products/impactprotein?variant=61228735627404"
     },
     {
@@ -12217,7 +12171,7 @@
      "price": 7149,
      "compareAt": 14198,
      "pricePerKg": 1787,
-     "available": false,
+     "available": true,
      "url": "https://rippedupnutrition.com/products/impactprotein?variant=61667857629324"
     }
    ]
@@ -12924,7 +12878,7 @@
      "price": 3949,
      "compareAt": 7699,
      "pricePerKg": 1975,
-     "available": false,
+     "available": true,
      "url": "https://rippedupnutrition.com/products/next-gen-whey-protein?variant=45902604796044"
     },
     {
@@ -12942,7 +12896,7 @@
      "price": 2099,
      "compareAt": 3999,
      "pricePerKg": 2099,
-     "available": false,
+     "available": true,
      "url": "https://rippedupnutrition.com/products/next-gen-whey-protein?variant=45902604763276"
     },
     {
@@ -12960,7 +12914,7 @@
      "price": 3949,
      "compareAt": 7799,
      "pricePerKg": 1975,
-     "available": false,
+     "available": true,
      "url": "https://rippedupnutrition.com/products/next-gen-whey-protein?variant=45902604861580"
     },
     {
@@ -12969,7 +12923,7 @@
      "price": 7599,
      "compareAt": 15398,
      "pricePerKg": 1900,
-     "available": false,
+     "available": true,
      "url": "https://rippedupnutrition.com/products/next-gen-whey-protein?variant=61810382209164"
     },
     {
@@ -13041,7 +12995,7 @@
      "price": 1099,
      "compareAt": 1999,
      "pricePerKg": 2198,
-     "available": false,
+     "available": true,
      "url": "https://rippedupnutrition.com/products/next-gen-whey-protein?variant=46775212966028"
     }
    ]
@@ -14317,7 +14271,7 @@
      "price": 3799,
      "compareAt": 6899,
      "pricePerKg": 760,
-     "available": false,
+     "available": true,
      "url": "https://rippedupnutrition.com/products/massive-mass-gainer?variant=63959192535180"
     }
    ]

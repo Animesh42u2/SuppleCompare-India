@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "products": [
   {
    "id": "optimum-nutrition__gold-standard-100-whey-protein-powder-double-rich-chocolate-5-lbs-bfcm",
@@ -3136,7 +3136,7 @@
    "storeName": "Beastlife",
    "brand": "Beastlife",
    "brandSlug": "beastlife",
-   "title": "Steel Shaker | 700ml",
+   "title": "Stainless Steel Shaker Pro | 700ml",
    "category": "other",
    "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/Artboard1_089b69ad-5d5d-4fec-8496-9fd45415e254.png?v=1795687291",
    "url": "https://beastlife.in/products/beastlife-steel-shaker-700-ml",
@@ -3584,7 +3584,7 @@
      "price": 2599,
      "compareAt": 4498,
      "pricePerKg": 2599,
-     "available": false,
+     "available": true,
      "url": "https://beastlife.in/products/combo-pack-performance-fermented-yeast-protein-with-ultrasorb-tech-cold-coffee-1-kg-pre-workout-fruit-punch-210-g?variant=51611531116761"
     }
    ]
@@ -3607,7 +3607,7 @@
      "price": 2599,
      "compareAt": 4498,
      "pricePerKg": 2599,
-     "available": false,
+     "available": true,
      "url": "https://beastlife.in/products/combo-pack-performance-fermented-yeast-protein-with-ultrasorb-tech-chocolate-fruit-punch-210-g?variant=51611531935961"
     }
    ]
@@ -3745,7 +3745,7 @@
      "price": 899,
      "compareAt": 1499,
      "pricePerKg": 4281,
-     "available": false,
+     "available": true,
      "url": "https://beastlife.in/products/pre-workout-fruit-punch-210g?variant=49183584223449"
     }
    ]
@@ -7466,7 +7466,7 @@
      "price": 7299,
      "compareAt": 11998,
      "pricePerKg": 3950,
-     "available": false,
+     "available": true,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-cookies-cream-1848g?variant=47326360600793"
     }
    ]
@@ -7719,7 +7719,7 @@
      "price": 622,
      "compareAt": 622,
      "pricePerKg": null,
-     "available": false,
+     "available": true,
      "url": "https://beastlife.in/products/korean-red-ginseng-capsules-30n?variant=46746158530777"
     }
    ]
@@ -8110,7 +8110,7 @@
      "price": 533,
      "compareAt": 533,
      "pricePerKg": null,
-     "available": false,
+     "available": true,
      "url": "https://beastlife.in/products/testo-booster-capsules-30n?variant=46745567658201"
     }
    ]
@@ -10430,7 +10430,7 @@
      "price": 9698,
      "compareAt": 17332,
      "pricePerKg": null,
-     "available": false,
+     "available": true,
      "url": "https://beastlife.in/products/the-pro-performance-stack?variant=45673939468505"
     }
    ]
@@ -10614,7 +10614,7 @@
      "price": 8999,
      "compareAt": 15998,
      "pricePerKg": 4870,
-     "available": false,
+     "available": true,
      "url": "https://beastlife.in/products/isorich-blend-whey-protein-with-ultrasorb-tech-1848g?variant=45323586633945"
     }
    ]

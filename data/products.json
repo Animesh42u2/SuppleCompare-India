@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "products": [
   {
    "id": "optimum-nutrition__optimum-nutrition-gym-bag-1",
@@ -7489,7 +7489,7 @@
      "price": 7299,
      "compareAt": 11998,
      "pricePerKg": 3950,
-     "available": false,
+     "available": true,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-cookies-cream-1848g?variant=47326360600793"
     }
    ]

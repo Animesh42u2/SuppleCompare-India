@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "products": [
   {
    "id": "optimum-nutrition__optimum-nutrition-gym-bag-1",
@@ -274,29 +274,6 @@
      "pricePerKg": 4732,
      "available": true,
      "url": "https://www.optimumnutrition.co.in/products/gold-standard-100-whey-protein-powder-double-rich-chocolate-4-kg-copy?variant=68356286152930"
-    }
-   ]
-  },
-  {
-   "id": "optimum-nutrition__gold-standard-100-whey-protein-powder-vanilla-ice-cream-4-kg-copy-1",
-   "slug": "optimum-nutrition-gold-standard-100-whey-protein-powder-vanilla-ice-cream-4-kg-copy-1",
-   "store": "optimum-nutrition",
-   "storeName": "Optimum Nutrition India",
-   "brand": "Optimum Nutrition",
-   "brandSlug": "optimum-nutrition",
-   "title": "Gold Standard 100% Whey Protein Powder | Vanilla Ice Cream | 4 kg",
-   "category": "whey-protein",
-   "image": "https://cdn.shopify.com/s/files/1/0738/8649/9042/files/1118945_1_1f2f5dd8-5121-4f59-aef7-fc83883f0987.webp?v=1759921191",
-   "url": "https://www.optimumnutrition.co.in/products/gold-standard-100-whey-protein-powder-vanilla-ice-cream-4-kg-copy-1",
-   "variants": [
-    {
-     "label": "4 kg",
-     "kg": 4,
-     "price": 18929,
-     "compareAt": 18929,
-     "pricePerKg": 4732,
-     "available": false,
-     "url": "https://www.optimumnutrition.co.in/products/gold-standard-100-whey-protein-powder-vanilla-ice-cream-4-kg-copy-1?variant=68357094703330"
     }
    ]
   },
@@ -9540,7 +9517,7 @@
      "price": 1199,
      "compareAt": 1199,
      "pricePerKg": null,
-     "available": false,
+     "available": true,
      "url": "https://beastlife.in/products/pro-whey-protein-rich-chocolate-travel-pack-5x35g-sachets?variant=46338883715289"
     }
    ]
@@ -12212,7 +12189,7 @@
    "url": "https://rippedupnutrition.com/products/run-rag-tshirt",
    "variants": [
     {
-     "label": "S / Grey",
+     "label": "Grey / S",
      "kg": 0.1,
      "price": 849,
      "compareAt": 1499,
@@ -12221,7 +12198,7 @@
      "url": "https://rippedupnutrition.com/products/run-rag-tshirt?variant=52647139213452"
     },
     {
-     "label": "M / Grey",
+     "label": "Grey / M",
      "kg": 0.1,
      "price": 849,
      "compareAt": 1499,
@@ -12230,7 +12207,7 @@
      "url": "https://rippedupnutrition.com/products/run-rag-tshirt?variant=52647139278988"
     },
     {
-     "label": "L / Grey",
+     "label": "Grey / L",
      "kg": 0.1,
      "price": 849,
      "compareAt": 1499,
@@ -12239,7 +12216,7 @@
      "url": "https://rippedupnutrition.com/products/run-rag-tshirt?variant=52647139344524"
     },
     {
-     "label": "XL / Grey",
+     "label": "Grey / XL",
      "kg": 0.1,
      "price": 849,
      "compareAt": 1499,
@@ -12262,7 +12239,7 @@
    "url": "https://rippedupnutrition.com/products/run-deep-armhole-tank",
    "variants": [
     {
-     "label": "S / White",
+     "label": "White / S",
      "kg": 0.1,
      "price": 799,
      "compareAt": 1299,
@@ -12271,7 +12248,7 @@
      "url": "https://rippedupnutrition.com/products/run-deep-armhole-tank?variant=52647108673676"
     },
     {
-     "label": "M / White",
+     "label": "White / M",
      "kg": 0.1,
      "price": 799,
      "compareAt": 1299,
@@ -12280,7 +12257,7 @@
      "url": "https://rippedupnutrition.com/products/run-deep-armhole-tank?variant=52647108706444"
     },
     {
-     "label": "L / White",
+     "label": "White / L",
      "kg": 0.1,
      "price": 799,
      "compareAt": 1299,
@@ -12289,7 +12266,7 @@
      "url": "https://rippedupnutrition.com/products/run-deep-armhole-tank?variant=52647108739212"
     },
     {
-     "label": "XL / White",
+     "label": "White / XL",
      "kg": 0.1,
      "price": 799,
      "compareAt": 1299,
@@ -12312,7 +12289,7 @@
    "url": "https://rippedupnutrition.com/products/run-muscle-tank",
    "variants": [
     {
-     "label": "S / Dark Grey",
+     "label": "Dark Grey / S",
      "kg": 0.1,
      "price": 799,
      "compareAt": 1299,
@@ -12321,7 +12298,7 @@
      "url": "https://rippedupnutrition.com/products/run-muscle-tank?variant=52647081836684"
     },
     {
-     "label": "M / Dark Grey",
+     "label": "Dark Grey / M",
      "kg": 0.1,
      "price": 799,
      "compareAt": 1299,
@@ -12330,7 +12307,7 @@
      "url": "https://rippedupnutrition.com/products/run-muscle-tank?variant=52647081869452"
     },
     {
-     "label": "L / Dark Grey",
+     "label": "Dark Grey / L",
      "kg": 0.1,
      "price": 799,
      "compareAt": 1299,
@@ -12339,7 +12316,7 @@
      "url": "https://rippedupnutrition.com/products/run-muscle-tank?variant=52647081902220"
     },
     {
-     "label": "XL / Dark Grey",
+     "label": "Dark Grey / XL",
      "kg": 0.1,
      "price": 799,
      "compareAt": 1299,
@@ -12362,7 +12339,7 @@
    "url": "https://rippedupnutrition.com/products/1043-heritage-ringer-tee-copy",
    "variants": [
     {
-     "label": "S / White",
+     "label": "White / S",
      "kg": 0.1,
      "price": 799,
      "compareAt": 1299,
@@ -12371,7 +12348,7 @@
      "url": "https://rippedupnutrition.com/products/1043-heritage-ringer-tee-copy?variant=52646620201100"
     },
     {
-     "label": "M / White",
+     "label": "White / M",
      "kg": 0.1,
      "price": 799,
      "compareAt": 1299,
@@ -12380,7 +12357,7 @@
      "url": "https://rippedupnutrition.com/products/1043-heritage-ringer-tee-copy?variant=52646620233868"
     },
     {
-     "label": "L / White",
+     "label": "White / L",
      "kg": 0.1,
      "price": 799,
      "compareAt": 1299,
@@ -12389,7 +12366,7 @@
      "url": "https://rippedupnutrition.com/products/1043-heritage-ringer-tee-copy?variant=52646620266636"
     },
     {
-     "label": "XL / White",
+     "label": "White / XL",
      "kg": 0.1,
      "price": 799,
      "compareAt": 1299,
@@ -12412,7 +12389,7 @@
    "url": "https://rippedupnutrition.com/products/docapp-free-gift-free-t-shirt",
    "variants": [
     {
-     "label": "S / Black",
+     "label": "Black / S",
      "kg": 0.5,
      "price": 849,
      "compareAt": 1499,
@@ -12421,16 +12398,7 @@
      "url": "https://rippedupnutrition.com/products/docapp-free-gift-free-t-shirt?variant=39802471415948"
     },
     {
-     "label": "S / White",
-     "kg": 0.5,
-     "price": 849,
-     "compareAt": 1499,
-     "pricePerKg": 1698,
-     "available": false,
-     "url": "https://rippedupnutrition.com/products/docapp-free-gift-free-t-shirt?variant=52236267716748"
-    },
-    {
-     "label": "M / Black",
+     "label": "Black / M",
      "kg": 0.5,
      "price": 849,
      "compareAt": 1499,
@@ -12439,16 +12407,7 @@
      "url": "https://rippedupnutrition.com/products/docapp-free-gift-free-t-shirt?variant=39802471448716"
     },
     {
-     "label": "M / White",
-     "kg": 0.5,
-     "price": 849,
-     "compareAt": 1499,
-     "pricePerKg": 1698,
-     "available": false,
-     "url": "https://rippedupnutrition.com/products/docapp-free-gift-free-t-shirt?variant=52236267749516"
-    },
-    {
-     "label": "L / Black",
+     "label": "Black / L",
      "kg": 0.5,
      "price": 849,
      "compareAt": 1499,
@@ -12457,16 +12416,7 @@
      "url": "https://rippedupnutrition.com/products/docapp-free-gift-free-t-shirt?variant=39802471481484"
     },
     {
-     "label": "L / White",
-     "kg": 0.5,
-     "price": 849,
-     "compareAt": 1499,
-     "pricePerKg": 1698,
-     "available": false,
-     "url": "https://rippedupnutrition.com/products/docapp-free-gift-free-t-shirt?variant=52236267782284"
-    },
-    {
-     "label": "xl / Black",
+     "label": "Black / xl",
      "kg": 0.5,
      "price": 849,
      "compareAt": 1499,
@@ -12475,16 +12425,7 @@
      "url": "https://rippedupnutrition.com/products/docapp-free-gift-free-t-shirt?variant=39802471514252"
     },
     {
-     "label": "xl / White",
-     "kg": 0.5,
-     "price": 849,
-     "compareAt": 1499,
-     "pricePerKg": 1698,
-     "available": false,
-     "url": "https://rippedupnutrition.com/products/docapp-free-gift-free-t-shirt?variant=52236267815052"
-    },
-    {
-     "label": "xxl / Black",
+     "label": "Black / xxl",
      "kg": 0.5,
      "price": 849,
      "compareAt": 1499,
@@ -12493,7 +12434,43 @@
      "url": "https://rippedupnutrition.com/products/docapp-free-gift-free-t-shirt?variant=43245823557772"
     },
     {
-     "label": "xxl / White",
+     "label": "White / S",
+     "kg": 0.5,
+     "price": 849,
+     "compareAt": 1499,
+     "pricePerKg": 1698,
+     "available": false,
+     "url": "https://rippedupnutrition.com/products/docapp-free-gift-free-t-shirt?variant=52236267716748"
+    },
+    {
+     "label": "White / M",
+     "kg": 0.5,
+     "price": 849,
+     "compareAt": 1499,
+     "pricePerKg": 1698,
+     "available": false,
+     "url": "https://rippedupnutrition.com/products/docapp-free-gift-free-t-shirt?variant=52236267749516"
+    },
+    {
+     "label": "White / L",
+     "kg": 0.5,
+     "price": 849,
+     "compareAt": 1499,
+     "pricePerKg": 1698,
+     "available": false,
+     "url": "https://rippedupnutrition.com/products/docapp-free-gift-free-t-shirt?variant=52236267782284"
+    },
+    {
+     "label": "White / xl",
+     "kg": 0.5,
+     "price": 849,
+     "compareAt": 1499,
+     "pricePerKg": 1698,
+     "available": false,
+     "url": "https://rippedupnutrition.com/products/docapp-free-gift-free-t-shirt?variant=52236267815052"
+    },
+    {
+     "label": "White / xxl",
      "kg": 0.5,
      "price": 849,
      "compareAt": 1499,

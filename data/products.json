@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "products": [
   {
    "id": "optimum-nutrition__optimum-nutrition-gym-bag-1",
@@ -4775,7 +4775,7 @@
      "price": 699,
      "compareAt": 899,
      "pricePerKg": 6078,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-shikanji-115-gm?variant=48574608179417"
     }
    ]
@@ -6362,7 +6362,7 @@
      "price": 999,
      "compareAt": 1799,
      "pricePerKg": 1998,
-     "available": false,
+     "available": true,
      "url": "https://beastlife.in/products/super-micronized-creatine-monohydrate-500g?variant=47657807970521"
     }
    ]
@@ -6548,6 +6548,52 @@
      "pricePerKg": 7338,
      "available": false,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-assorted-pack-of-5-163-4g?variant=47541981544665"
+    }
+   ]
+  },
+  {
+   "id": "beastlife__🎁-beastlife-lifting-strap",
+   "slug": "beastlife-beastlife-lifting-strap",
+   "store": "beastlife",
+   "storeName": "Beastlife",
+   "brand": "Beastlife",
+   "brandSlug": "beastlife",
+   "title": "Lifting Strap",
+   "category": "other",
+   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/1_1_76f50f6b-addc-48f1-8c2f-ddd8cdcf480a.jpg?v=1765436517",
+   "url": "https://beastlife.in/products/🎁-beastlife-lifting-strap",
+   "variants": [
+    {
+     "label": "Standard",
+     "kg": null,
+     "price": 899,
+     "compareAt": 899,
+     "pricePerKg": null,
+     "available": true,
+     "url": "https://beastlife.in/products/🎁-beastlife-lifting-strap?variant=47592473854169"
+    }
+   ]
+  },
+  {
+   "id": "beastlife__🎁-beast-life-gym-towel",
+   "slug": "beastlife-beast-life-gym-towel",
+   "store": "beastlife",
+   "storeName": "Beastlife",
+   "brand": "Beastlife",
+   "brandSlug": "beastlife",
+   "title": "🎁 Beast Life Gym Towel",
+   "category": "other",
+   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/Towel-6_packof1_3874c864-9c24-41b6-b81c-df052749fc39.jpg?v=1765436515",
+   "url": "https://beastlife.in/products/🎁-beast-life-gym-towel",
+   "variants": [
+    {
+     "label": "Standard",
+     "kg": null,
+     "price": 299,
+     "compareAt": 299,
+     "pricePerKg": null,
+     "available": true,
+     "url": "https://beastlife.in/products/🎁-beast-life-gym-towel?variant=47592473821401"
     }
    ]
   },
@@ -7121,7 +7167,7 @@
      "price": 7299,
      "compareAt": 11998,
      "pricePerKg": 3950,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-cookies-cream-1848g?variant=47326360600793"
     }
    ]
@@ -11619,7 +11665,7 @@
      "price": 799,
      "compareAt": 1149,
      "pricePerKg": 7990,
-     "available": true,
+     "available": false,
      "url": "https://rippedupnutrition.com/products/nvrold-classic-rib-tank?variant=50299275214988"
     },
     {
@@ -12924,7 +12970,7 @@
      "price": 1049,
      "compareAt": 1799,
      "pricePerKg": 10490,
-     "available": false,
+     "available": true,
      "url": "https://rippedupnutrition.com/products/k2-d3-k2-55-mcg-d3-1500-iu?variant=39508030193804"
     }
    ]

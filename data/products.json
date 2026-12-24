@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "products": [
   {
    "id": "optimum-nutrition__optimum-nutrition-gym-bag-1",
@@ -2620,6 +2620,144 @@
      "pricePerKg": 3596,
      "available": true,
      "url": "https://www.optimumnutrition.co.in/products/glutamine-powder-unflavoured-1118953?variant=46438069567714"
+    }
+   ]
+  },
+  {
+   "id": "beastlife__isorich-blend-whey-protein-with-ultrasorb-tech-coffee-500-g",
+   "slug": "beastlife-isorich-blend-whey-protein-with-ultrasorb-tech-coffee-500-g",
+   "store": "beastlife",
+   "storeName": "Beastlife",
+   "brand": "Beastlife",
+   "brandSlug": "beastlife",
+   "title": "Isorich Blend Whey Protein with Ultrasorb Tech | Coffee | 500g",
+   "category": "whey-protein",
+   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/iso-500-coffee-splash_1.png?v=1796901794",
+   "url": "https://beastlife.in/products/isorich-blend-whey-protein-with-ultrasorb-tech-coffee-500-g",
+   "variants": [
+    {
+     "label": "0.5 kg",
+     "kg": 0.5,
+     "price": 2499,
+     "compareAt": 3999,
+     "pricePerKg": 4998,
+     "available": true,
+     "url": "https://beastlife.in/products/isorich-blend-whey-protein-with-ultrasorb-tech-coffee-500-g?variant=51891957006553"
+    }
+   ]
+  },
+  {
+   "id": "beastlife__performance-fermented-yeast-protein-with-ultrasorb-tech-creamy-orange-1-kg",
+   "slug": "beastlife-performance-fermented-yeast-protein-with-ultrasorb-tech-creamy-orange-1-kg",
+   "store": "beastlife",
+   "storeName": "Beastlife",
+   "brand": "Beastlife",
+   "brandSlug": "beastlife",
+   "title": "Performance Fermented Yeast Protein with Ultrasorb Tech | Creamy Orange | 1kg",
+   "category": "other",
+   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/0000515.png?v=1798002072",
+   "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-creamy-orange-1-kg",
+   "variants": [
+    {
+     "label": "1 kg",
+     "kg": 1,
+     "price": 2199,
+     "compareAt": 2999,
+     "pricePerKg": 2199,
+     "available": true,
+     "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-creamy-orange-1-kg?variant=49041523212505"
+    }
+   ]
+  },
+  {
+   "id": "beastlife__performance-fermented-yeast-protein-with-ultrasorb-tech-pinacolada-1-kg",
+   "slug": "beastlife-performance-fermented-yeast-protein-with-ultrasorb-tech-pinacolada-1-kg",
+   "store": "beastlife",
+   "storeName": "Beastlife",
+   "brand": "Beastlife",
+   "brandSlug": "beastlife",
+   "title": "Performance Fermented Yeast Protein with Ultrasorb Tech | Pinacolada | 1kg",
+   "category": "other",
+   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/63.png?v=1797955490",
+   "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-pinacolada-1-kg",
+   "variants": [
+    {
+     "label": "1 kg",
+     "kg": 1,
+     "price": 2199,
+     "compareAt": 2999,
+     "pricePerKg": 2199,
+     "available": true,
+     "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-pinacolada-1-kg?variant=49042036752601"
+    }
+   ]
+  },
+  {
+   "id": "beastlife__biker-bag",
+   "slug": "beastlife-biker-bag",
+   "store": "beastlife",
+   "storeName": "Beastlife",
+   "brand": "BeastLife",
+   "brandSlug": "beastlife",
+   "title": "Biker Bag",
+   "category": "other",
+   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/1_6.png?v=1797844833",
+   "url": "https://beastlife.in/products/biker-bag",
+   "variants": [
+    {
+     "label": "Standard",
+     "kg": null,
+     "price": 299,
+     "compareAt": 499,
+     "pricePerKg": null,
+     "available": true,
+     "url": "https://beastlife.in/products/biker-bag?variant=52430417527001"
+    }
+   ]
+  },
+  {
+   "id": "beastlife__gym-socks-for-men-women",
+   "slug": "beastlife-gym-socks-for-men-women",
+   "store": "beastlife",
+   "storeName": "Beastlife",
+   "brand": "BeastLife",
+   "brandSlug": "beastlife",
+   "title": "Leg Day Gym Socks",
+   "category": "other",
+   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/1-1_3.png?v=1798019314",
+   "url": "https://beastlife.in/products/gym-socks-for-men-women",
+   "variants": [
+    {
+     "label": "Standard",
+     "kg": null,
+     "price": 149,
+     "compareAt": 399,
+     "pricePerKg": null,
+     "available": true,
+     "url": "https://beastlife.in/products/gym-socks-for-men-women?variant=52443068956889"
+    }
+   ]
+  },
+  {
+   "id": "beastlife__leg-day-gym-socks-gift",
+   "slug": "beastlife-leg-day-gym-socks-gift",
+   "store": "beastlife",
+   "storeName": "Beastlife",
+   "brand": "BeastLife",
+   "brandSlug": "beastlife",
+   "title": "Leg Day Gym Socks - Gift",
+   "category": "other",
+   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/1-1_3.png?v=1798019314",
+   "url": "https://beastlife.in/products/leg-day-gym-socks-gift",
+   "variants": [
+    {
+     "label": "Standard",
+     "kg": null,
+     "price": 149,
+     "compareAt": 399,
+     "pricePerKg": null,
+     "available": true,
+     "url": "https://beastlife.in/products/leg-day-gym-socks-gift?variant=52444447768793"
     }
    ]
   },
@@ -12970,7 +13108,7 @@
      "price": 1049,
      "compareAt": 1799,
      "pricePerKg": 10490,
-     "available": true,
+     "available": false,
      "url": "https://rippedupnutrition.com/products/k2-d3-k2-55-mcg-d3-1500-iu?variant=39508030193804"
     }
    ]

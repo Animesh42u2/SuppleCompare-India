@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "products": [
   {
    "id": "optimum-nutrition__gold-standard-100-whey-protein-powder-double-rich-chocolate-5-lbs-bfcm",
@@ -1192,7 +1192,7 @@
      "price": 6759,
      "compareAt": 6759,
      "pricePerKg": 3380,
-     "available": false,
+     "available": true,
      "url": "https://www.optimumnutrition.co.in/products/optimum-nutrition-on-performance-whey-protein-powder-24g-protein-2kg-chocolate-milkshake-ultra-filtered-and-concentrated-all-whey-protein?variant=46820096082146"
     }
    ]
@@ -4890,7 +4890,7 @@
      "price": 699,
      "compareAt": 899,
      "pricePerKg": 6078,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-shikanji-115-gm?variant=48574608179417"
     }
    ]
@@ -14356,7 +14356,7 @@
    "brandSlug": "ripped-up-nutrition",
    "title": "L-Glutamine",
    "category": "other",
-   "image": "https://cdn.shopify.com/s/files/1/2857/5536/files/Glutamine_Front.jpg?v=1798111663",
+   "image": "https://cdn.shopify.com/s/files/1/2857/5536/files/Premium_White_Glutamine_Jar_Product_Shot_1.png?v=1798184034",
    "url": "https://rippedupnutrition.com/products/l-glutamine",
    "variants": [
     {

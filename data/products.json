@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "products": [
   {
    "id": "optimum-nutrition__gold-standard-100-whey-protein-powder-double-rich-chocolate-5-lbs-bfcm",
@@ -1192,7 +1192,7 @@
      "price": 6759,
      "compareAt": 6759,
      "pricePerKg": 3380,
-     "available": true,
+     "available": false,
      "url": "https://www.optimumnutrition.co.in/products/optimum-nutrition-on-performance-whey-protein-powder-24g-protein-2kg-chocolate-milkshake-ultra-filtered-and-concentrated-all-whey-protein?variant=46820096082146"
     }
    ]
@@ -2601,6 +2601,29 @@
    ]
   },
   {
+   "id": "beastlife__performance-fermented-yeast-protein-with-ultrasorb-tech-cold-coffee-500g",
+   "slug": "beastlife-performance-fermented-yeast-protein-with-ultrasorb-tech-cold-coffee-500g",
+   "store": "beastlife",
+   "storeName": "Beastlife",
+   "brand": "Beastlife",
+   "brandSlug": "beastlife",
+   "title": "Performance Fermented Yeast Protein with Ultrasorb Tech | Cold Coffee | 500g",
+   "category": "other",
+   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/coffee-spalsh.png?v=1795761233",
+   "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-cold-coffee-500g",
+   "variants": [
+    {
+     "label": "0.5 kg",
+     "kg": 0.5,
+     "price": 1099,
+     "compareAt": 2999,
+     "pricePerKg": 2198,
+     "available": true,
+     "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-cold-coffee-500g?variant=51919075737817"
+    }
+   ]
+  },
+  {
    "id": "beastlife__isorich-blend-whey-protein-with-ultrasorb-tech-coffee-500-g",
    "slug": "beastlife-isorich-blend-whey-protein-with-ultrasorb-tech-coffee-500-g",
    "store": "beastlife",
@@ -3492,7 +3515,7 @@
      "price": 3999,
      "compareAt": 5799,
      "pricePerKg": 2000,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-mango-2-kg?variant=50525649961177"
     }
    ]

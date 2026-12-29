@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "products": [
   {
    "id": "optimum-nutrition__gold-standard-100-whey-protein-powder-double-rich-chocolate-5-lbs-bfcm",
@@ -3582,7 +3582,7 @@
      "label": "5 kg",
      "kg": 5,
      "price": 3999,
-     "compareAt": 8499,
+     "compareAt": 7999,
      "pricePerKg": 800,
      "available": true,
      "url": "https://beastlife.in/products/anabolic-mass-gainer-with-ultrasorb-tech-no-maltodextrin-cookies-cream-5-kg?variant=48787427197145"
@@ -4154,7 +4154,7 @@
      "price": 8999,
      "compareAt": 15999,
      "pricePerKg": 1500,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-cold-coffee-6-kg?variant=48484456464601"
     }
    ]
@@ -5856,7 +5856,7 @@
      "price": 1698,
      "compareAt": 1999,
      "pricePerKg": 3396,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/creatine-monohydrate-shikanji500g-plastic-shaker-red?variant=47770969669849"
     }
    ]

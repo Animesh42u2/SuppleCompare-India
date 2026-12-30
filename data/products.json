@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "products": [
   {
    "id": "optimum-nutrition__gold-standard-100-whey-protein-powder-double-rich-chocolate-5-lbs-bfcm",
@@ -2601,6 +2601,121 @@
    ]
   },
   {
+   "id": "beastlife__back-day-gym-socks-copy",
+   "slug": "beastlife-back-day-gym-socks-copy",
+   "store": "beastlife",
+   "storeName": "Beastlife",
+   "brand": "BeastLife",
+   "brandSlug": "beastlife",
+   "title": "Back Day Gym Socks - Gift",
+   "category": "other",
+   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/1-1_6.png?v=1798521781",
+   "url": "https://beastlife.in/products/back-day-gym-socks-copy",
+   "variants": [
+    {
+     "label": "Standard",
+     "kg": null,
+     "price": 149,
+     "compareAt": 399,
+     "pricePerKg": null,
+     "available": true,
+     "url": "https://beastlife.in/products/back-day-gym-socks-copy?variant=52566317596889"
+    }
+   ]
+  },
+  {
+   "id": "beastlife__pre-workout-beta-alanine-caffeine-zero-crash-fruit-punch-210gcombo",
+   "slug": "beastlife-pre-workout-beta-alanine-caffeine-zero-crash-fruit-punch-210gcombo",
+   "store": "beastlife",
+   "storeName": "Beastlife",
+   "brand": "Beastlife",
+   "brandSlug": "beastlife",
+   "title": "Combo pack | Preworkout | Fruit punch | 210 g + Creatine | Tropical Tango | 125 g",
+   "category": "creatine",
+   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/Pre_210g_FP_Creatine_TT_105g.png?v=1798461467",
+   "url": "https://beastlife.in/products/pre-workout-beta-alanine-caffeine-zero-crash-fruit-punch-210gcombo",
+   "variants": [
+    {
+     "label": "0.21 kg",
+     "kg": 0.21,
+     "price": 1049,
+     "compareAt": 2298,
+     "pricePerKg": 4995,
+     "available": true,
+     "url": "https://beastlife.in/products/pre-workout-beta-alanine-caffeine-zero-crash-fruit-punch-210gcombo?variant=52553646506201"
+    }
+   ]
+  },
+  {
+   "id": "beastlife__back-day-gym-socks-copy-1",
+   "slug": "beastlife-back-day-gym-socks-copy-1",
+   "store": "beastlife",
+   "storeName": "Beastlife",
+   "brand": "BeastLife",
+   "brandSlug": "beastlife",
+   "title": "Chest Day Gym Socks",
+   "category": "other",
+   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/1-1_5.png?v=1798524351",
+   "url": "https://beastlife.in/products/back-day-gym-socks-copy-1",
+   "variants": [
+    {
+     "label": "Standard",
+     "kg": null,
+     "price": 149,
+     "compareAt": 399,
+     "pricePerKg": null,
+     "available": true,
+     "url": "https://beastlife.in/products/back-day-gym-socks-copy-1?variant=52566591144153"
+    }
+   ]
+  },
+  {
+   "id": "beastlife__chest-day-gym-socks-copy",
+   "slug": "beastlife-chest-day-gym-socks-copy",
+   "store": "beastlife",
+   "storeName": "Beastlife",
+   "brand": "BeastLife",
+   "brandSlug": "beastlife",
+   "title": "Chest Day Gym Socks - Gift",
+   "category": "other",
+   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/1-1_5.png?v=1798524351",
+   "url": "https://beastlife.in/products/chest-day-gym-socks-copy",
+   "variants": [
+    {
+     "label": "Standard",
+     "kg": null,
+     "price": 149,
+     "compareAt": 399,
+     "pricePerKg": null,
+     "available": true,
+     "url": "https://beastlife.in/products/chest-day-gym-socks-copy?variant=52566614802649"
+    }
+   ]
+  },
+  {
+   "id": "beastlife__leg-day-gym-socks-copy",
+   "slug": "beastlife-leg-day-gym-socks-copy",
+   "store": "beastlife",
+   "storeName": "Beastlife",
+   "brand": "BeastLife",
+   "brandSlug": "beastlife",
+   "title": "Back Day Gym Socks",
+   "category": "other",
+   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/1-1_6.png?v=1798521781",
+   "url": "https://beastlife.in/products/leg-day-gym-socks-copy",
+   "variants": [
+    {
+     "label": "Standard",
+     "kg": null,
+     "price": 149,
+     "compareAt": 399,
+     "pricePerKg": null,
+     "available": true,
+     "url": "https://beastlife.in/products/leg-day-gym-socks-copy?variant=52566149824729"
+    }
+   ]
+  },
+  {
    "id": "beastlife__performance-fermented-yeast-protein-with-ultrasorb-tech-cold-coffee-500g",
    "slug": "beastlife-performance-fermented-yeast-protein-with-ultrasorb-tech-cold-coffee-500g",
    "store": "beastlife",
@@ -2661,9 +2776,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 2199,
+     "price": 1999,
      "compareAt": 2999,
-     "pricePerKg": 2199,
+     "pricePerKg": 1999,
      "available": true,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-creamy-orange-1-kg?variant=49041523212505"
     }
@@ -2684,9 +2799,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 2199,
+     "price": 1999,
      "compareAt": 2999,
-     "pricePerKg": 2199,
+     "pricePerKg": 1999,
      "available": true,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-pinacolada-1-kg?variant=49042036752601"
     }
@@ -2776,9 +2891,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 2199,
+     "price": 1999,
      "compareAt": 2999,
-     "pricePerKg": 2199,
+     "pricePerKg": 1999,
      "available": true,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-strawberry-banana-1-kg?variant=49042036228313"
     }
@@ -2868,9 +2983,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 2199,
+     "price": 1999,
      "compareAt": 2999,
-     "pricePerKg": 2199,
+     "pricePerKg": 1999,
      "available": true,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-blueberry-1-kg?variant=51887107014873"
     }
@@ -2983,7 +3098,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 473,
+     "price": 399,
      "compareAt": 499,
      "pricePerKg": null,
      "available": true,
@@ -3006,7 +3121,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 999,
+     "price": 799,
      "compareAt": 1499,
      "pricePerKg": null,
      "available": true,
@@ -3374,9 +3489,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 2599,
+     "price": 2798,
      "compareAt": 4498,
-     "pricePerKg": 2599,
+     "pricePerKg": 2798,
      "available": true,
      "url": "https://beastlife.in/products/combo-pack-performance-fermented-yeast-protein-with-ultrasorb-tech-cold-coffee-1-kg-pre-workout-fruit-punch-210-g?variant=51611531116761"
     }
@@ -3397,9 +3512,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 2599,
+     "price": 2798,
      "compareAt": 4498,
-     "pricePerKg": 2599,
+     "pricePerKg": 2798,
      "available": true,
      "url": "https://beastlife.in/products/combo-pack-performance-fermented-yeast-protein-with-ultrasorb-tech-chocolate-fruit-punch-210-g?variant=51611531935961"
     }
@@ -3443,9 +3558,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 2199,
+     "price": 1999,
      "compareAt": 2999,
-     "pricePerKg": 2199,
+     "pricePerKg": 1999,
      "available": false,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-vanilla-1-kg?variant=49042037702873"
     }
@@ -3512,10 +3627,10 @@
     {
      "label": "2 kg",
      "kg": 2,
-     "price": 3999,
+     "price": 3599,
      "compareAt": 5799,
-     "pricePerKg": 2000,
-     "available": false,
+     "pricePerKg": 1800,
+     "available": true,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-mango-2-kg?variant=50525649961177"
     }
    ]
@@ -3535,9 +3650,9 @@
     {
      "label": "0.21 kg",
      "kg": 0.21,
-     "price": 899,
+     "price": 849,
      "compareAt": 1499,
-     "pricePerKg": 4281,
+     "pricePerKg": 4043,
      "available": true,
      "url": "https://beastlife.in/products/pre-workout-fruit-punch-210g?variant=49183584223449"
     }
@@ -3558,9 +3673,9 @@
     {
      "label": "5 kg",
      "kg": 5,
-     "price": 3999,
+     "price": 3799,
      "compareAt": 8499,
-     "pricePerKg": 800,
+     "pricePerKg": 760,
      "available": true,
      "url": "https://beastlife.in/products/anabolic-mass-gainer-with-ultrasorb-tech-no-maltodextrin-butterscotch-5-kg?variant=48787421167833"
     }
@@ -3581,9 +3696,9 @@
     {
      "label": "5 kg",
      "kg": 5,
-     "price": 3999,
+     "price": 3799,
      "compareAt": 7999,
-     "pricePerKg": 800,
+     "pricePerKg": 760,
      "available": true,
      "url": "https://beastlife.in/products/anabolic-mass-gainer-with-ultrasorb-tech-no-maltodextrin-cookies-cream-5-kg?variant=48787427197145"
     }
@@ -3604,9 +3719,9 @@
     {
      "label": "2.5 kg",
      "kg": 2.5,
-     "price": 1999,
+     "price": 1899,
      "compareAt": 4399,
-     "pricePerKg": 800,
+     "pricePerKg": 760,
      "available": true,
      "url": "https://beastlife.in/products/anabolic-mass-gainer-with-ultrasorb-tech-no-maltodextrin-butterscotch-2-5kg?variant=48787420446937"
     }
@@ -3627,9 +3742,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 1099,
+     "price": 999,
      "compareAt": 1999,
-     "pricePerKg": 1099,
+     "pricePerKg": 999,
      "available": true,
      "url": "https://beastlife.in/products/anabolic-mass-gainer-with-ultrasorb-tech-no-maltodextrin-butterscotch-1-kg?variant=48783916400857"
     }
@@ -3673,9 +3788,9 @@
     {
      "label": "0.1 kg",
      "kg": 0.1,
-     "price": 1049,
+     "price": 999,
      "compareAt": 1698,
-     "pricePerKg": 10490,
+     "pricePerKg": 9990,
      "available": true,
      "url": "https://beastlife.in/products/combo-pack-creatine-nano-400-unflavoured-100-g-preworkout-fruit-punch-105-g?variant=49256506327257"
     }
@@ -3696,9 +3811,9 @@
     {
      "label": "0.105 kg",
      "kg": 0.105,
-     "price": 1149,
+     "price": 949,
      "compareAt": 2053,
-     "pricePerKg": 10943,
+     "pricePerKg": 9038,
      "available": true,
      "url": "https://beastlife.in/products/pre-workout-fruit-punch-105g-creatine-monohydrate-shikanji-125g-shaker-neon-500ml?variant=49084684402905"
     }
@@ -3719,9 +3834,9 @@
     {
      "label": "2 kg",
      "kg": 2,
-     "price": 4699,
+     "price": 4198,
      "compareAt": 7132,
-     "pricePerKg": 2350,
+     "pricePerKg": 2099,
      "available": true,
      "url": "https://beastlife.in/products/performance-protein-cold-coffee-2kg-creatine-monohydrate-unflavoured-249g?variant=49016736121049"
     }
@@ -3742,9 +3857,9 @@
     {
      "label": "0.105 kg",
      "kg": 0.105,
-     "price": 849,
+     "price": 749,
      "compareAt": 1548,
-     "pricePerKg": 8086,
+     "pricePerKg": 7133,
      "available": true,
      "url": "https://beastlife.in/products/pre-workout-fruit-punch-105g-creatine-monohydrate-unflavoured-100g?variant=49028120871129"
     }
@@ -3765,9 +3880,9 @@
     {
      "label": "0.105 kg",
      "kg": 0.105,
-     "price": 749,
+     "price": 699,
      "compareAt": 1298,
-     "pricePerKg": 7133,
+     "pricePerKg": 6657,
      "available": true,
      "url": "https://beastlife.in/products/pre-workout-fruit-punch-105g-neon-shaker-450ml?variant=49028120707289"
     }
@@ -3788,9 +3903,9 @@
     {
      "label": "0.105 kg",
      "kg": 0.105,
-     "price": 899,
+     "price": 799,
      "compareAt": 1648,
-     "pricePerKg": 8562,
+     "pricePerKg": 7610,
      "available": true,
      "url": "https://beastlife.in/products/pre-workout-fruit-punch-105g-creatine-monohydrate-shikanji-125g?variant=49028118020313"
     }
@@ -3949,9 +4064,9 @@
     {
      "label": "2.5 kg",
      "kg": 2.5,
-     "price": 1999,
+     "price": 1899,
      "compareAt": 3914,
-     "pricePerKg": 800,
+     "pricePerKg": 760,
      "available": true,
      "url": "https://beastlife.in/products/anabolic-mass-gainer-with-ultrasorb-tech-no-maltodextrin-cookies-cream-2-5kg?variant=48787427164377"
     }
@@ -3972,9 +4087,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 1099,
+     "price": 999,
      "compareAt": 1778,
-     "pricePerKg": 1099,
+     "pricePerKg": 999,
      "available": true,
      "url": "https://beastlife.in/products/anabolic-mass-gainer-with-ultrasorb-tech-no-maltodextrin-cookies-cream-1-kg?variant=48787427131609"
     }
@@ -4064,9 +4179,9 @@
     {
      "label": "6 kg",
      "kg": 6,
-     "price": 9599,
+     "price": 8499,
      "compareAt": 14999,
-     "pricePerKg": 1600,
+     "pricePerKg": 1417,
      "available": true,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-chocolate-6-kg?variant=48484456497369"
     }
@@ -4128,7 +4243,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1577,
+     "price": 2043,
      "compareAt": 2043,
      "pricePerKg": null,
      "available": false,
@@ -4151,10 +4266,10 @@
     {
      "label": "6 kg",
      "kg": 6,
-     "price": 8999,
+     "price": 8499,
      "compareAt": 15999,
-     "pricePerKg": 1500,
-     "available": false,
+     "pricePerKg": 1417,
+     "available": true,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-cold-coffee-6-kg?variant=48484456464601"
     }
    ]
@@ -4174,9 +4289,9 @@
     {
      "label": "5 kg",
      "kg": 5,
-     "price": 3999,
+     "price": 3799,
      "compareAt": 7562,
-     "pricePerKg": 800,
+     "pricePerKg": 760,
      "available": true,
      "url": "https://beastlife.in/products/anabolic-mass-gainer-with-ultrasorb-tech-no-maltodextrin-malai-kulfi-5-kg?variant=48494778581209"
     }
@@ -4197,9 +4312,9 @@
     {
      "label": "2.5 kg",
      "kg": 2.5,
-     "price": 1999,
+     "price": 1899,
      "compareAt": 3499,
-     "pricePerKg": 800,
+     "pricePerKg": 760,
      "available": true,
      "url": "https://beastlife.in/products/anabolic-mass-gainer-with-ultrasorb-tech-no-maltodextrin-malai-kulfi-2-5-kg?variant=48494774649049"
     }
@@ -4243,9 +4358,9 @@
     {
      "label": "0.115 kg",
      "kg": 0.115,
-     "price": 1124,
+     "price": 1148,
      "compareAt": 1698,
-     "pricePerKg": 9774,
+     "pricePerKg": 9983,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-shikanji-115g-preworkout-sex-on-the-beach-105g?variant=48588483756249"
     }
@@ -4266,9 +4381,9 @@
     {
      "label": "0.305 kg",
      "kg": 0.305,
-     "price": 3198,
+     "price": 3598,
      "compareAt": 5913,
-     "pricePerKg": 10485,
+     "pricePerKg": 11797,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-shikanji-305g-anabolic-mass-gainer-2-5kg-belgian-chocolate?variant=48588475498713"
     }
@@ -4289,9 +4404,9 @@
     {
      "label": "0.25 kg",
      "kg": 0.25,
-     "price": 3198,
+     "price": 2898,
      "compareAt": 5913,
-     "pricePerKg": 12792,
+     "pricePerKg": 11592,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-unflavoured-250g-anabolic-mass-gainer-2-5kg-belgian-chocolate?variant=48588467372249"
     }
@@ -4312,9 +4427,9 @@
     {
      "label": "0.115 kg",
      "kg": 0.115,
-     "price": 1598,
+     "price": 1698,
      "compareAt": 2678,
-     "pricePerKg": 13896,
+     "pricePerKg": 14765,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-shikanji-115g-anabolic-mass-gainer-1kg-belgian-chocolate?variant=48588458459353"
     }
@@ -4335,9 +4450,9 @@
     {
      "label": "0.1 kg",
      "kg": 0.1,
-     "price": 1598,
+     "price": 1498,
      "compareAt": 2678,
-     "pricePerKg": 15980,
+     "pricePerKg": 14980,
      "available": true,
      "url": "https://beastlife.in/products/creatine-nano-400-unflavoured-100g-anabolic-mass-gainer-1kg-belgian-chocolate?variant=48588454199513"
     }
@@ -4358,9 +4473,9 @@
     {
      "label": "0.305 kg",
      "kg": 0.305,
-     "price": 4899,
+     "price": 5198,
      "compareAt": 7798,
-     "pricePerKg": 16062,
+     "pricePerKg": 17043,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-shikanji-305-g-performance-protein-2kg-cold-coffee?variant=48588443549913"
     }
@@ -4381,9 +4496,9 @@
     {
      "label": "0.25 kg",
      "kg": 0.25,
-     "price": 4899,
+     "price": 4498,
      "compareAt": 7798,
-     "pricePerKg": 19596,
+     "pricePerKg": 17992,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-unflavoured-250g-performance-protein-2kg-cold-coffee?variant=48588439224537"
     }
@@ -4404,9 +4519,9 @@
     {
      "label": "0.115 kg",
      "kg": 0.115,
-     "price": 2799,
+     "price": 2698,
      "compareAt": 3898,
-     "pricePerKg": 24339,
+     "pricePerKg": 23461,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-shikanji-115g-performance-protein-1kg-cold-coffee?variant=48588431196377"
     }
@@ -4427,9 +4542,9 @@
     {
      "label": "0.1 kg",
      "kg": 0.1,
-     "price": 2799,
+     "price": 2498,
      "compareAt": 3898,
-     "pricePerKg": 27990,
+     "pricePerKg": 24980,
      "available": true,
      "url": "https://beastlife.in/products/creatine-nano-400-unflavoured-100g-performance-protein-1kg-cold-coffee?variant=48588425429209"
     }
@@ -4450,9 +4565,9 @@
     {
      "label": "0.305 kg",
      "kg": 0.305,
-     "price": 4899,
+     "price": 5298,
      "compareAt": 7198,
-     "pricePerKg": 16062,
+     "pricePerKg": 17370,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-shikanji-305-g-performance-protein-2kg-chocolate?variant=48588420874457"
     }
@@ -4473,9 +4588,9 @@
     {
      "label": "0.25 kg",
      "kg": 0.25,
-     "price": 4899,
+     "price": 4598,
      "compareAt": 7198,
-     "pricePerKg": 19596,
+     "pricePerKg": 18392,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-unflavoured-250g-performance-protein-2kg-chocolate?variant=48588415631577"
     }
@@ -4496,9 +4611,9 @@
     {
      "label": "0.115 kg",
      "kg": 0.115,
-     "price": 2799,
+     "price": 2698,
      "compareAt": 3568,
-     "pricePerKg": 24339,
+     "pricePerKg": 23461,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-shikanji-115g-performance-protein-1kg-chocolate?variant=48588411240665"
     }
@@ -4519,9 +4634,9 @@
     {
      "label": "0.1 kg",
      "kg": 0.1,
-     "price": 2799,
+     "price": 2498,
      "compareAt": 3568,
-     "pricePerKg": 27990,
+     "pricePerKg": 24980,
      "available": true,
      "url": "https://beastlife.in/products/creatine-nano-400-unflavoured-100g-performance-protein-1kg-chocolate?variant=48588407308505"
     }
@@ -4542,9 +4657,9 @@
     {
      "label": "0.115 kg",
      "kg": 0.115,
-     "price": 6399,
+     "price": 5398,
      "compareAt": 8898,
-     "pricePerKg": 55643,
+     "pricePerKg": 46939,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-shikanji-115g-isorich-blend-whey-protein-924g-rich-double-chocolate?variant=48588403867865"
     }
@@ -4565,9 +4680,9 @@
     {
      "label": "0.305 kg",
      "kg": 0.305,
-     "price": 11399,
+     "price": 10198,
      "compareAt": 17997,
-     "pricePerKg": 37374,
+     "pricePerKg": 33436,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-shikanji-305-g-isorich-blend-whey-protein-1-848kg-rich-double-chocolate?variant=48588399837401"
     }
@@ -4588,9 +4703,9 @@
     {
      "label": "0.115 kg",
      "kg": 0.115,
-     "price": 5399,
+     "price": 4398,
      "compareAt": 6898,
-     "pricePerKg": 46948,
+     "pricePerKg": 38243,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-shikanji-115g-pro-conc-whey-protein-924g-rich-chocolate?variant=48588395839705"
     }
@@ -4611,9 +4726,9 @@
     {
      "label": "0.305 kg",
      "kg": 0.305,
-     "price": 10399,
+     "price": 8698,
      "compareAt": 13997,
-     "pricePerKg": 34095,
+     "pricePerKg": 28518,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-shikanji-305-g-pro-concentrate-whey-protein-1-848kg-rich-chocolate?variant=48588393152729"
     }
@@ -4634,9 +4749,9 @@
     {
      "label": "0.115 kg",
      "kg": 0.115,
-     "price": 1098,
+     "price": 1148,
      "compareAt": 1698,
-     "pricePerKg": 9548,
+     "pricePerKg": 9983,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-tropical-tango-115g-preworkout-fruit-punch-105g?variant=48585495412953"
     }
@@ -4657,9 +4772,9 @@
     {
      "label": "0.1 kg",
      "kg": 0.1,
-     "price": 6399,
+     "price": 5198,
      "compareAt": 8898,
-     "pricePerKg": 63990,
+     "pricePerKg": 51980,
      "available": true,
      "url": "https://beastlife.in/products/creatine-nano-400-unflavoured-100g-isorich-blend-whey-protein-924g-rich-double-chocolate?variant=48585491153113"
     }
@@ -4680,9 +4795,9 @@
     {
      "label": "0.1 kg",
      "kg": 0.1,
-     "price": 5399,
+     "price": 4198,
      "compareAt": 6898,
-     "pricePerKg": 53990,
+     "pricePerKg": 41980,
      "available": true,
      "url": "https://beastlife.in/products/creatine-nano-400-unflavoured-100g-pro-concentrate-whey-protein-924g-rich-chocolate?variant=48585490432217"
     }
@@ -4703,9 +4818,9 @@
     {
      "label": "0.25 kg",
      "kg": 0.25,
-     "price": 10399,
+     "price": 7998,
      "compareAt": 13997,
-     "pricePerKg": 41596,
+     "pricePerKg": 31992,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-unflavoured-250g-pro-concentrate-whey-protein-1-848kg-rich-chocolate?variant=48585489907929"
     }
@@ -4749,9 +4864,9 @@
     {
      "label": "0.305 kg",
      "kg": 0.305,
-     "price": 3597,
+     "price": 3097,
      "compareAt": 5997,
-     "pricePerKg": 11793,
+     "pricePerKg": 10154,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-shikanji-305g-creatine-nano-400-tropical-tango-305g-creatine-nano-400-blueberry-305g?variant=48575785861337"
     }
@@ -4772,9 +4887,9 @@
     {
      "label": "0.115 kg",
      "kg": 0.115,
-     "price": 1797,
+     "price": 2097,
      "compareAt": 2697,
-     "pricePerKg": 15626,
+     "pricePerKg": 18235,
      "available": false,
      "url": "https://beastlife.in/products/creatine-nano-400-shikanji-115g-creatine-nano-400-tropical-tango-115g-creatine-nano-400-blueberry-115g?variant=48575785730265"
     }
@@ -5025,9 +5140,9 @@
     {
      "label": "5 kg",
      "kg": 5,
-     "price": 3999,
+     "price": 3799,
      "compareAt": 7562,
-     "pricePerKg": 800,
+     "pricePerKg": 760,
      "available": true,
      "url": "https://beastlife.in/products/anabolic-mass-gainer-with-ultrasorb-tech-no-maltodextrin-strawberry-banana-5-kg?variant=48494777827545"
     }
@@ -5048,9 +5163,9 @@
     {
      "label": "0.105 kg",
      "kg": 0.105,
-     "price": 525,
+     "price": 449,
      "compareAt": 799,
-     "pricePerKg": 5000,
+     "pricePerKg": 4276,
      "available": true,
      "url": "https://beastlife.in/products/pre-workout-sex-on-the-beach-105g?variant=47752630501593"
     }
@@ -5071,9 +5186,9 @@
     {
      "label": "3.696 kg",
      "kg": 3.696,
-     "price": 16999,
+     "price": 15999,
      "compareAt": 31996,
-     "pricePerKg": 4599,
+     "pricePerKg": 4329,
      "available": true,
      "url": "https://beastlife.in/products/isorich-blend-whey-protein-with-ultrasorb-tech-3696g?variant=46654013538521"
     }
@@ -5094,9 +5209,9 @@
     {
      "label": "1.848 kg",
      "kg": 1.848,
-     "price": 7299,
+     "price": 6999,
      "compareAt": 11998,
-     "pricePerKg": 3950,
+     "pricePerKg": 3787,
      "available": true,
      "url": "https://beastlife.in/products/beast-life-pro-concentrate-whey-protein-with-ultrasorb-tech-1848gm-rich-chocolate?variant=45671655440601"
     }
@@ -5140,9 +5255,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 2199,
+     "price": 1999,
      "compareAt": 2999,
-     "pricePerKg": 2199,
+     "pricePerKg": 1999,
      "available": true,
      "url": "https://beastlife.in/products/performance-protein-rasmalai-flavour-1kg?variant=48453870485721"
     }
@@ -5163,9 +5278,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 2199,
+     "price": 1999,
      "compareAt": 2999,
-     "pricePerKg": 2199,
+     "pricePerKg": 1999,
      "available": true,
      "url": "https://beastlife.in/products/performance-protein-chocolate-mocha-flavour-1kg?variant=48453869600985"
     }
@@ -5186,9 +5301,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 2199,
+     "price": 1999,
      "compareAt": 2999,
-     "pricePerKg": 2199,
+     "pricePerKg": 1999,
      "available": false,
      "url": "https://beastlife.in/products/performance-protein-birthday-cake-flavour-1kg?variant=48453869207769"
     }
@@ -5209,9 +5324,9 @@
     {
      "label": "0.05 kg",
      "kg": 0.05,
-     "price": 799,
+     "price": 1809,
      "compareAt": 2543,
-     "pricePerKg": 15980,
+     "pricePerKg": 36180,
      "available": false,
      "url": "https://beastlife.in/products/creatine-combo-6-sachets-50g-each-500ml-shaker?variant=48394315497689"
     }
@@ -5232,9 +5347,9 @@
     {
      "label": "0.05 kg",
      "kg": 0.05,
-     "price": 799,
+     "price": 1494,
      "compareAt": 2044,
-     "pricePerKg": 15980,
+     "pricePerKg": 29880,
      "available": false,
      "url": "https://beastlife.in/products/creatine-combo-6-sachets-50g-each?variant=48394307502297"
     }
@@ -5255,9 +5370,9 @@
     {
      "label": "2.5 kg",
      "kg": 2.5,
-     "price": 1999,
+     "price": 1899,
      "compareAt": 3914,
-     "pricePerKg": 800,
+     "pricePerKg": 760,
      "available": true,
      "url": "https://beastlife.in/products/anabolic-mass-gainer-2-5kg?variant=46124557074649"
     }
@@ -5278,9 +5393,9 @@
     {
      "label": "0.924 kg",
      "kg": 0.924,
-     "price": 7998,
+     "price": 7398,
      "compareAt": 13330,
-     "pricePerKg": 8656,
+     "pricePerKg": 8006,
      "available": true,
      "url": "https://beastlife.in/products/2-whey-concentrate-rich-chocolate-2-creatine-100g?variant=45758926061785"
     }
@@ -5324,9 +5439,9 @@
     {
      "label": "4 kg",
      "kg": 4,
-     "price": 7199,
+     "price": 6499,
      "compareAt": 11399,
-     "pricePerKg": 1800,
+     "pricePerKg": 1625,
      "available": true,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-4kg-mango?variant=47598688174297"
     }
@@ -5370,7 +5485,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 400,
+     "price": 649,
      "compareAt": 649,
      "pricePerKg": null,
      "available": true,
@@ -5393,8 +5508,8 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 640,
-     "compareAt": 960,
+     "price": 1298,
+     "compareAt": 1298,
      "pricePerKg": null,
      "available": true,
      "url": "https://beastlife.in/products/sleep-support-combo-melatonin-5-mg-with-valeriana-chamomile-60n-sleep-mask?variant=48253446947033"
@@ -5416,8 +5531,8 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1200,
-     "compareAt": 1469,
+     "price": 1947,
+     "compareAt": 1947,
      "pricePerKg": null,
      "available": true,
      "url": "https://beastlife.in/products/sleep-support-combo-melatonin-5-mg-with-valeriana-chamomile-90n-sleep-mask?variant=48253433479385"
@@ -5439,7 +5554,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 498,
+     "price": 799,
      "compareAt": 799,
      "pricePerKg": null,
      "available": true,
@@ -5462,7 +5577,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 996,
+     "price": 1598,
      "compareAt": 1598,
      "pricePerKg": null,
      "available": true,
@@ -5485,7 +5600,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1494,
+     "price": 2397,
      "compareAt": 2397,
      "pricePerKg": null,
      "available": true,
@@ -5531,9 +5646,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 2199,
+     "price": 1999,
      "compareAt": 2999,
-     "pricePerKg": 2199,
+     "pricePerKg": 1999,
      "available": true,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-1kg-thandai?variant=48018312757465"
     }
@@ -5554,7 +5669,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 2997,
+     "price": 2813,
      "compareAt": 3834,
      "pricePerKg": null,
      "available": true,
@@ -5577,9 +5692,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 2698,
+     "price": 2498,
      "compareAt": 3335,
-     "pricePerKg": 2698,
+     "pricePerKg": 2498,
      "available": true,
      "url": "https://beastlife.in/products/performance-protein-muscle-power-combo-chocolate-flavour-creatine?variant=47469462225113"
     }
@@ -5600,9 +5715,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 2498,
+     "price": 2314,
      "compareAt": 3168,
-     "pricePerKg": 2498,
+     "pricePerKg": 2314,
      "available": true,
      "url": "https://beastlife.in/products/performance-protein-gym-essentials-combo-chocolate-flavour-neon-shaker?variant=47469461995737"
     }
@@ -5692,9 +5807,9 @@
     {
      "label": "0.105 kg",
      "kg": 0.105,
-     "price": 525,
+     "price": 449,
      "compareAt": 799,
-     "pricePerKg": 5000,
+     "pricePerKg": 4276,
      "available": true,
      "url": "https://beastlife.in/products/pre-workout-orange-105g?variant=47752630567129"
     }
@@ -5807,9 +5922,9 @@
     {
      "label": "0.5 kg",
      "kg": 0.5,
-     "price": 1698,
+     "price": 1498,
      "compareAt": 1999,
-     "pricePerKg": 3396,
+     "pricePerKg": 2996,
      "available": true,
      "url": "https://beastlife.in/products/creatine-monohydrate-tropical-tango-500g-plastic-shaker-red?variant=47770969735385"
     }
@@ -5830,9 +5945,9 @@
     {
      "label": "0.5 kg",
      "kg": 0.5,
-     "price": 1698,
+     "price": 1498,
      "compareAt": 1999,
-     "pricePerKg": 3396,
+     "pricePerKg": 2996,
      "available": true,
      "url": "https://beastlife.in/products/creatine-monohydrate-watermelon-500g-plastic-shaker-red?variant=47770969702617"
     }
@@ -5853,9 +5968,9 @@
     {
      "label": "0.5 kg",
      "kg": 0.5,
-     "price": 1698,
+     "price": 1498,
      "compareAt": 1999,
-     "pricePerKg": 3396,
+     "pricePerKg": 2996,
      "available": false,
      "url": "https://beastlife.in/products/creatine-monohydrate-shikanji500g-plastic-shaker-red?variant=47770969669849"
     }
@@ -5876,9 +5991,9 @@
     {
      "label": "0.5 kg",
      "kg": 0.5,
-     "price": 1698,
+     "price": 1498,
      "compareAt": 1999,
-     "pricePerKg": 3396,
+     "pricePerKg": 2996,
      "available": true,
      "url": "https://beastlife.in/products/creatine-monohydrate-peach-500g-plastic-shaker-red?variant=47770969637081"
     }
@@ -5899,9 +6014,9 @@
     {
      "label": "0.5 kg",
      "kg": 0.5,
-     "price": 1698,
+     "price": 1498,
      "compareAt": 1999,
-     "pricePerKg": 3396,
+     "pricePerKg": 2996,
      "available": false,
      "url": "https://beastlife.in/products/creatine-monohydrate-litchi-500g-plastic-shaker-red?variant=47770969571545"
     }
@@ -5922,9 +6037,9 @@
     {
      "label": "0.5 kg",
      "kg": 0.5,
-     "price": 1548,
+     "price": 1498,
      "compareAt": 1799,
-     "pricePerKg": 3096,
+     "pricePerKg": 2996,
      "available": false,
      "url": "https://beastlife.in/products/creatine-monohydrate-unflavoured-500g-plastic-shaker-red?variant=47770969538777"
     }
@@ -5968,9 +6083,9 @@
     {
      "label": "0.105 kg",
      "kg": 0.105,
-     "price": 525,
+     "price": 449,
      "compareAt": 799,
-     "pricePerKg": 5000,
+     "pricePerKg": 4276,
      "available": true,
      "url": "https://beastlife.in/products/pre-workout-shikanji-105g?variant=47752630993113"
     }
@@ -5991,7 +6106,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1107,
+     "price": 2397,
      "compareAt": 2397,
      "pricePerKg": null,
      "available": true,
@@ -6014,7 +6129,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 775,
+     "price": 1598,
      "compareAt": 1598,
      "pricePerKg": null,
      "available": true,
@@ -6152,7 +6267,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 498,
+     "price": 799,
      "compareAt": 799,
      "pricePerKg": null,
      "available": true,
@@ -6175,7 +6290,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 959,
+     "price": 1599,
      "compareAt": 1599,
      "pricePerKg": null,
      "available": false,
@@ -6198,7 +6313,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 2081,
+     "price": 3468,
      "compareAt": 3468,
      "pricePerKg": null,
      "available": true,
@@ -6221,7 +6336,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1199,
+     "price": 1998,
      "compareAt": 1998,
      "pricePerKg": null,
      "available": false,
@@ -6244,7 +6359,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1120,
+     "price": 1866,
      "compareAt": 1866,
      "pricePerKg": null,
      "available": true,
@@ -6267,7 +6382,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1600,
+     "price": 2667,
      "compareAt": 2667,
      "pricePerKg": null,
      "available": true,
@@ -6290,7 +6405,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 799,
+     "price": 1332,
      "compareAt": 1332,
      "pricePerKg": null,
      "available": false,
@@ -6313,7 +6428,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 959,
+     "price": 1599,
      "compareAt": 1599,
      "pricePerKg": null,
      "available": false,
@@ -6336,7 +6451,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 799,
+     "price": 1332,
      "compareAt": 1332,
      "pricePerKg": null,
      "available": true,
@@ -6359,7 +6474,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1199,
+     "price": 1998,
      "compareAt": 1998,
      "pricePerKg": null,
      "available": true,
@@ -6382,7 +6497,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 720,
+     "price": 1200,
      "compareAt": 1200,
      "pricePerKg": null,
      "available": true,
@@ -6405,7 +6520,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1199,
+     "price": 1998,
      "compareAt": 1998,
      "pricePerKg": null,
      "available": true,
@@ -6474,9 +6589,9 @@
     {
      "label": "4 kg",
      "kg": 4,
-     "price": 7199,
+     "price": 6499,
      "compareAt": 11399,
-     "pricePerKg": 1800,
+     "pricePerKg": 1625,
      "available": true,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-4kg-malai-kulfi?variant=47657982460121"
     }
@@ -6543,8 +6658,8 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 640,
-     "compareAt": 800,
+     "price": 888,
+     "compareAt": 888,
      "pricePerKg": null,
      "available": false,
      "url": "https://beastlife.in/products/liposomal-zma-capsules-60n?variant=46746632192217"
@@ -6566,9 +6681,9 @@
     {
      "label": "4 kg",
      "kg": 4,
-     "price": 7199,
+     "price": 6499,
      "compareAt": 11399,
-     "pricePerKg": 1800,
+     "pricePerKg": 1625,
      "available": true,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-4kg-cookies-cream?variant=47598687650009"
     }
@@ -6589,9 +6704,9 @@
     {
      "label": "2 kg",
      "kg": 2,
-     "price": 3999,
+     "price": 3599,
      "compareAt": 5799,
-     "pricePerKg": 2000,
+     "pricePerKg": 1800,
      "available": true,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-2kg-cookies-cream?variant=47598687125721"
     }
@@ -6612,9 +6727,9 @@
     {
      "label": "2 kg",
      "kg": 2,
-     "price": 3999,
+     "price": 3599,
      "compareAt": 5799,
-     "pricePerKg": 2000,
+     "pricePerKg": 1800,
      "available": true,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-2kg-malai-kulfi?variant=47598690140377"
     }
@@ -6704,7 +6819,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 899,
+     "price": 599,
      "compareAt": 899,
      "pricePerKg": null,
      "available": true,
@@ -6773,9 +6888,9 @@
     {
      "label": "2 kg",
      "kg": 2,
-     "price": 4398,
+     "price": 3998,
      "compareAt": 5998,
-     "pricePerKg": 2199,
+     "pricePerKg": 1999,
      "available": true,
      "url": "https://beastlife.in/products/performance-protein-2kg-chocolate-value-pack?variant=47469461569753"
     }
@@ -6796,9 +6911,9 @@
     {
      "label": "4 kg",
      "kg": 4,
-     "price": 7199,
+     "price": 6499,
      "compareAt": 10199,
-     "pricePerKg": 1800,
+     "pricePerKg": 1625,
      "available": true,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-4kg-chocolate?variant=47530455892185"
     }
@@ -6819,9 +6934,9 @@
     {
      "label": "2 kg",
      "kg": 2,
-     "price": 3999,
+     "price": 3599,
      "compareAt": 5199,
-     "pricePerKg": 2000,
+     "pricePerKg": 1800,
      "available": true,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-2kg-chocolate?variant=47530449273049"
     }
@@ -6842,9 +6957,9 @@
     {
      "label": "3 kg",
      "kg": 3,
-     "price": 6597,
+     "price": 5997,
      "compareAt": 8007,
-     "pricePerKg": 2199,
+     "pricePerKg": 1999,
      "available": true,
      "url": "https://beastlife.in/products/performance-protein-3kg-chocolate-value-pack?variant=47503841820889"
     }
@@ -6888,9 +7003,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 2199,
+     "price": 1999,
      "compareAt": 2999,
-     "pricePerKg": 2199,
+     "pricePerKg": 1999,
      "available": true,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-1kg-cookies-cream?variant=47493503320281"
     }
@@ -6911,9 +7026,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 2199,
+     "price": 1999,
      "compareAt": 2999,
-     "pricePerKg": 2199,
+     "pricePerKg": 1999,
      "available": true,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-1kg-mango?variant=47493502599385"
     }
@@ -6957,9 +7072,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 2199,
+     "price": 1999,
      "compareAt": 2999,
-     "pricePerKg": 2199,
+     "pricePerKg": 1999,
      "available": true,
      "url": "https://beastlife.in/products/performance-fermented-yeast-protein-with-ultrasorb-tech-1kg-malai-kulfi?variant=47493501419737"
     }
@@ -7026,7 +7141,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 849,
+     "price": 1110,
      "compareAt": 1110,
      "pricePerKg": null,
      "available": false,
@@ -7049,9 +7164,9 @@
     {
      "label": "0.02 kg",
      "kg": 0.02,
-     "price": 999,
+     "price": 1499,
      "compareAt": 1499,
-     "pricePerKg": 49950,
+     "pricePerKg": 74950,
      "available": true,
      "url": "https://beastlife.in/products/shilajit-resin-20-g?variant=47382125641945"
     }
@@ -7256,9 +7371,9 @@
     {
      "label": "3.696 kg",
      "kg": 3.696,
-     "price": 13299,
+     "price": 11999,
      "compareAt": 23996,
-     "pricePerKg": 3598,
+     "pricePerKg": 3246,
      "available": false,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-with-ultrasorb-tech-3696gm?variant=47347069190361"
     }
@@ -7279,9 +7394,9 @@
     {
      "label": "3.696 kg",
      "kg": 3.696,
-     "price": 13299,
+     "price": 11999,
      "compareAt": 23996,
-     "pricePerKg": 3598,
+     "pricePerKg": 3246,
      "available": false,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-cookies-cream-3696g?variant=47326366499033"
     }
@@ -7302,9 +7417,9 @@
     {
      "label": "1.848 kg",
      "kg": 1.848,
-     "price": 7299,
+     "price": 6999,
      "compareAt": 11998,
-     "pricePerKg": 3950,
+     "pricePerKg": 3787,
      "available": false,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-cookies-cream-1848g?variant=47326360600793"
     }
@@ -7325,9 +7440,9 @@
     {
      "label": "2.5 kg",
      "kg": 2.5,
-     "price": 2498,
+     "price": 2398,
      "compareAt": 4580,
-     "pricePerKg": 999,
+     "pricePerKg": 959,
      "available": true,
      "url": "https://beastlife.in/products/anabolic-mass-gainer-2-5kg-belgian-chocolate-creatine-monohydrate-unflavoured-100g?variant=47332513415385"
     }
@@ -7348,8 +7463,8 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 925,
-     "compareAt": 1156,
+     "price": 1332,
+     "compareAt": 1332,
      "pricePerKg": null,
      "available": false,
      "url": "https://beastlife.in/products/liposomal-vitamin-d3-capsules-60n?variant=46746711785689"
@@ -7394,8 +7509,8 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1566,
-     "compareAt": 1957,
+     "price": 2312,
+     "compareAt": 2312,
      "pricePerKg": null,
      "available": true,
      "url": "https://beastlife.in/products/l-glutathione-capsules-60n?variant=46746711130329"
@@ -7440,8 +7555,8 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 782,
-     "compareAt": 978,
+     "price": 1244,
+     "compareAt": 1244,
      "pricePerKg": null,
      "available": true,
      "url": "https://beastlife.in/products/liposomal-vitamin-c-capsules-60n?variant=46746678165721"
@@ -7486,8 +7601,8 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 640,
-     "compareAt": 800,
+     "price": 888,
+     "compareAt": 888,
      "pricePerKg": null,
      "available": false,
      "url": "https://beastlife.in/products/garcislim-capsules-60n?variant=46746207256793"
@@ -7509,8 +7624,8 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 925,
-     "compareAt": 1156,
+     "price": 1866,
+     "compareAt": 1866,
      "pricePerKg": null,
      "available": true,
      "url": "https://beastlife.in/products/korean-red-ginseng-capsules-60n?variant=46746207224025"
@@ -7578,9 +7693,9 @@
     {
      "label": "0.105 kg",
      "kg": 0.105,
-     "price": 499,
+     "price": 449,
      "compareAt": 799,
-     "pricePerKg": 4752,
+     "pricePerKg": 4276,
      "available": true,
      "url": "https://beastlife.in/products/beastmode-preworkout-fruit-punch-new-formulation?variant=47246483554521"
     }
@@ -7601,8 +7716,8 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 569,
-     "compareAt": 711,
+     "price": 800,
+     "compareAt": 800,
      "pricePerKg": null,
      "available": true,
      "url": "https://beastlife.in/products/melatonin-capsules-60n?variant=46746669711577"
@@ -7625,7 +7740,7 @@
      "label": "Standard",
      "kg": null,
      "price": 400,
-     "compareAt": null,
+     "compareAt": 400,
      "pricePerKg": null,
      "available": true,
      "url": "https://beastlife.in/products/melatonin-capsules-30n?variant=46746632224985"
@@ -7647,8 +7762,8 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 996,
-     "compareAt": 1245,
+     "price": 1332,
+     "compareAt": 1332,
      "pricePerKg": null,
      "available": true,
      "url": "https://beastlife.in/products/triple-magnesium-capsules-60n?variant=46746670039257"
@@ -7693,9 +7808,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 2199,
+     "price": 1999,
      "compareAt": 2669,
-     "pricePerKg": 2199,
+     "pricePerKg": 1999,
      "available": true,
      "url": "https://beastlife.in/products/performance-protein-with-ultrasorb-tech-1-kg-chocolate?variant=46779878146265"
     }
@@ -7716,9 +7831,9 @@
     {
      "label": "0.5 kg",
      "kg": 0.5,
-     "price": 1199,
+     "price": 1099,
      "compareAt": 1599,
-     "pricePerKg": 2398,
+     "pricePerKg": 2198,
      "available": true,
      "url": "https://beastlife.in/products/performance-protein-with-ultrasorb-tech-500g-chocolate?variant=46780132589785"
     }
@@ -7808,8 +7923,8 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1352,
-     "compareAt": 1690,
+     "price": 1778,
+     "compareAt": 1778,
      "pricePerKg": null,
      "available": false,
      "url": "https://beastlife.in/products/liver-detox-capsules-60n?variant=46746202964185"
@@ -7923,8 +8038,8 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 711,
-     "compareAt": 889,
+     "price": 1066,
+     "compareAt": 1066,
      "pricePerKg": null,
      "available": true,
      "url": "https://beastlife.in/products/himalayan-shilajit-capsules-60n?variant=46745598623961"
@@ -8015,8 +8130,8 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 933,
-     "compareAt": 933,
+     "price": 1066,
+     "compareAt": 1066,
      "pricePerKg": null,
      "available": false,
      "url": "https://beastlife.in/products/testo-booster-capsules-60n?variant=46745578504409"
@@ -8038,9 +8153,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 1099,
+     "price": 999,
      "compareAt": 1779,
-     "pricePerKg": 1099,
+     "pricePerKg": 999,
      "available": true,
      "url": "https://beastlife.in/products/anabolic-mass-gainer-with-ultrasorb-tech-no-maltodextrin-malai-kulfi-1kg?variant=46745550192857"
     }
@@ -8222,9 +8337,9 @@
     {
      "label": "5 kg",
      "kg": 5,
-     "price": 4698,
+     "price": 4498,
      "compareAt": 8897,
-     "pricePerKg": 940,
+     "pricePerKg": 900,
      "available": true,
      "url": "https://beastlife.in/products/anabolic-mass-gainer-with-ultrasorb-tech-no-maltodextrin-5kg-with-free-creatine-249g?variant=46672064839897"
     }
@@ -8245,9 +8360,9 @@
     {
      "label": "5 kg",
      "kg": 5,
-     "price": 4598,
+     "price": 4148,
      "compareAt": 8141,
-     "pricePerKg": 920,
+     "pricePerKg": 830,
      "available": true,
      "url": "https://beastlife.in/products/anabolic-mass-gainer-with-ultrasorb-tech-no-maltodextrin-5kg-with-free-chocolate-peanut-butter-800g?variant=46672064282841"
     }
@@ -8268,9 +8383,9 @@
     {
      "label": "5 kg",
      "kg": 5,
-     "price": 3999,
+     "price": 3799,
      "compareAt": 7563,
-     "pricePerKg": 800,
+     "pricePerKg": 760,
      "available": true,
      "url": "https://beastlife.in/products/anabolic-mass-gainer-with-ultrasorb-tech-no-maltodextrin-5kg?variant=46664191213785"
     }
@@ -8774,9 +8889,9 @@
     {
      "label": "3.696 kg",
      "kg": 3.696,
-     "price": 17697,
+     "price": 16913,
      "compareAt": 33294,
-     "pricePerKg": 4788,
+     "pricePerKg": 4576,
      "available": true,
      "url": "https://beastlife.in/products/isorich-blend-whey-protein-with-ultrasorb-tech-3696g-free-gym-bag-and-shaker?variant=46531513123033"
     }
@@ -8797,9 +8912,9 @@
     {
      "label": "3.696 kg",
      "kg": 3.696,
-     "price": 13299,
+     "price": 11999,
      "compareAt": 23996,
-     "pricePerKg": 3598,
+     "pricePerKg": 3246,
      "available": true,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-rich-chocolate-3696g?variant=46498240430297"
     }
@@ -8820,7 +8935,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 549,
+     "price": 666,
      "compareAt": 666,
      "pricePerKg": null,
      "available": true,
@@ -8843,8 +8958,8 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 949,
-     "compareAt": 1245,
+     "price": 1332,
+     "compareAt": 1332,
      "pricePerKg": null,
      "available": true,
      "url": "https://beastlife.in/products/beastlife-multivitamin-tablets-60n?variant=46476554272985"
@@ -8889,7 +9004,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 649,
+     "price": 449,
      "compareAt": 978,
      "pricePerKg": null,
      "available": false,
@@ -8912,7 +9027,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 1798,
+     "price": 1514,
      "compareAt": 1798,
      "pricePerKg": null,
      "available": false,
@@ -8958,8 +9073,8 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 579,
-     "compareAt": 800,
+     "price": 888,
+     "compareAt": 888,
      "pricePerKg": null,
      "available": true,
      "url": "https://beastlife.in/products/3x-strength-veg-omega-3-6-9-flaxseed-oil-60n?variant=46384301080793"
@@ -8981,7 +9096,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 349,
+     "price": 444,
      "compareAt": 444,
      "pricePerKg": null,
      "available": true,
@@ -9192,9 +9307,9 @@
     {
      "label": "3.696 kg",
      "kg": 3.696,
-     "price": 13997,
+     "price": 12913,
      "compareAt": 25294,
-     "pricePerKg": 3787,
+     "pricePerKg": 3494,
      "available": false,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-rich-chocolate-3696g-free-gym-bag-and-shaker?variant=46360356421849"
     }
@@ -9504,9 +9619,9 @@
     {
      "label": "0.5 kg",
      "kg": 0.5,
-     "price": 799,
+     "price": 699,
      "compareAt": 978,
-     "pricePerKg": 1598,
+     "pricePerKg": 1398,
      "available": true,
      "url": "https://beastlife.in/products/anabolic-mass-gainer-with-ultrasorb-tech-no-maltodextrin-strawberry-banana-500g?variant=46248903737561"
     }
@@ -9527,9 +9642,9 @@
     {
      "label": "2.5 kg",
      "kg": 2.5,
-     "price": 1999,
+     "price": 1899,
      "compareAt": 3914,
-     "pricePerKg": 800,
+     "pricePerKg": 760,
      "available": true,
      "url": "https://beastlife.in/products/anabolic-mass-gainer-with-ultrasorb-tech-no-maltodextrin-strawberry-banana-2-5kg?variant=46249966371033"
     }
@@ -9550,9 +9665,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 1099,
+     "price": 999,
      "compareAt": 1779,
-     "pricePerKg": 1099,
+     "pricePerKg": 999,
      "available": true,
      "url": "https://beastlife.in/products/anabolic-mass-gainer-with-ultrasorb-tech-no-maltodextrin-strawberry-banana-1kg?variant=46249965060313"
     }
@@ -9852,9 +9967,9 @@
     {
      "label": "0.924 kg",
      "kg": 0.924,
-     "price": 3999,
+     "price": 3799,
      "compareAt": 5999,
-     "pricePerKg": 4328,
+     "pricePerKg": 4111,
      "available": false,
      "url": "https://beastlife.in/products/beastlife-pro-whey-protein-unflavoured?variant=46188162908377"
     }
@@ -9990,9 +10105,9 @@
     {
      "label": "2.5 kg",
      "kg": 2.5,
-     "price": 2698,
+     "price": 2598,
      "compareAt": 5898,
-     "pricePerKg": 1079,
+     "pricePerKg": 1039,
      "available": true,
      "url": "https://beastlife.in/products/the-dominance-duo-gainer-2-5kg-creatine-240g?variant=46181497110745"
     }
@@ -10013,9 +10128,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 1598,
+     "price": 1498,
      "compareAt": 2748,
-     "pricePerKg": 1598,
+     "pricePerKg": 1498,
      "available": true,
      "url": "https://beastlife.in/products/the-beast-builder-kit-gainer-1kg-creatine-100g?variant=46181493637337"
     }
@@ -10036,9 +10151,9 @@
     {
      "label": "0.5 kg",
      "kg": 0.5,
-     "price": 1298,
+     "price": 1198,
      "compareAt": 1848,
-     "pricePerKg": 2596,
+     "pricePerKg": 2396,
      "available": true,
      "url": "https://beastlife.in/products/the-gain-train-express-gainer-500g-creatine-100g?variant=46181491900633"
     }
@@ -10059,9 +10174,9 @@
     {
      "label": "0.5 kg",
      "kg": 0.5,
-     "price": 799,
+     "price": 699,
      "compareAt": 978,
-     "pricePerKg": 1598,
+     "pricePerKg": 1398,
      "available": true,
      "url": "https://beastlife.in/products/anabolic-mass-gainer-500g?variant=46124521062617"
     }
@@ -10082,9 +10197,9 @@
     {
      "label": "1 kg",
      "kg": 1,
-     "price": 1099,
+     "price": 999,
      "compareAt": 1779,
-     "pricePerKg": 1099,
+     "pricePerKg": 999,
      "available": true,
      "url": "https://beastlife.in/products/anabolic-mass-gainer-1kg?variant=46124553502937"
     }
@@ -10105,9 +10220,9 @@
     {
      "label": "0.1 kg",
      "kg": 0.1,
-     "price": 798,
+     "price": 814,
      "compareAt": 1248,
-     "pricePerKg": 7980,
+     "pricePerKg": 8140,
      "available": true,
      "url": "https://beastlife.in/products/shake-strength-bundle?variant=45952872480985"
     }
@@ -10128,9 +10243,9 @@
     {
      "label": "0.924 kg",
      "kg": 0.924,
-     "price": 4298,
+     "price": 4014,
      "compareAt": 6498,
-     "pricePerKg": 4652,
+     "pricePerKg": 4344,
      "available": true,
      "url": "https://beastlife.in/products/shake-gain-combo?variant=45952827621593"
     }
@@ -10151,9 +10266,9 @@
     {
      "label": "1.848 kg",
      "kg": 1.848,
-     "price": 7998,
+     "price": 7698,
      "compareAt": 13332,
-     "pricePerKg": 4328,
+     "pricePerKg": 4166,
      "available": true,
      "url": "https://beastlife.in/products/prime-power-pair?variant=45893610143961"
     }
@@ -10197,9 +10312,9 @@
     {
      "label": "1.848 kg",
      "kg": 1.848,
-     "price": 7299,
+     "price": 6999,
      "compareAt": 7798,
-     "pricePerKg": 3950,
+     "pricePerKg": 3787,
      "available": false,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-with-ultrasorb-tech-1848gm-real-kesar-pista?variant=45787132428505"
     }
@@ -10243,9 +10358,9 @@
     {
      "label": "0.924 kg",
      "kg": 0.924,
-     "price": 3999,
+     "price": 3799,
      "compareAt": 5999,
-     "pricePerKg": 4328,
+     "pricePerKg": 4111,
      "available": false,
      "url": "https://beastlife.in/products/pro-concentrate-whey-protein-with-ultrasorb-tech-924gm-real-kesar-pista?variant=45786950926553"
     }
@@ -10266,7 +10381,7 @@
     {
      "label": "Standard",
      "kg": null,
-     "price": 9698,
+     "price": 9198,
      "compareAt": 17332,
      "pricePerKg": null,
      "available": true,
@@ -10289,9 +10404,9 @@
     {
      "label": "0.924 kg",
      "kg": 0.924,
-     "price": 4898,
+     "price": 5198,
      "compareAt": 8665,
-     "pricePerKg": 5301,
+     "pricePerKg": 5626,
      "available": true,
      "url": "https://beastlife.in/products/the-extreme-power-combo?variant=45673938813145"
     }
@@ -10312,9 +10427,9 @@
     {
      "label": "1.848 kg",
      "kg": 1.848,
-     "price": 7299,
+     "price": 6999,
      "compareAt": 11998,
-     "pricePerKg": 3950,
+     "pricePerKg": 3787,
      "available": true,
      "url": "https://beastlife.in/products/beast-life-pro-concentrate-whey-protein-with-ultrasorb-tech-1848gm-mango?variant=45671677329625"
     }
@@ -10450,9 +10565,9 @@
     {
      "label": "1.848 kg",
      "kg": 1.848,
-     "price": 8999,
+     "price": 8499,
      "compareAt": 15998,
-     "pricePerKg": 4870,
+     "pricePerKg": 4599,
      "available": true,
      "url": "https://beastlife.in/products/isorich-blend-whey-protein-with-ultrasorb-tech-1848g?variant=45323586633945"
     }
@@ -14944,7 +15059,7 @@
      "price": 549,
      "compareAt": 899,
      "pricePerKg": 1098,
-     "available": false,
+     "available": true,
      "url": "https://rippedupnutrition.com/products/protein-pancake-mix-1kg?variant=34427108917388"
     },
     {

@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "products": [
   {
    "id": "optimum-nutrition__optimum-nutrition-gym-bag-1",
@@ -2624,6 +2624,29 @@
    ]
   },
   {
+   "id": "beastlife__keychain",
+   "slug": "beastlife-keychain",
+   "store": "beastlife",
+   "storeName": "Beastlife",
+   "brand": "BeastLife",
+   "brandSlug": "beastlife",
+   "title": "3D Silicone Glow in Dark Keychain",
+   "category": "other",
+   "image": "https://cdn.shopify.com/s/files/1/0690/7723/7977/files/1-1_2.png?v=1798019560",
+   "url": "https://beastlife.in/products/keychain",
+   "variants": [
+    {
+     "label": "Standard",
+     "kg": null,
+     "price": 149,
+     "compareAt": 199,
+     "pricePerKg": null,
+     "available": true,
+     "url": "https://beastlife.in/products/keychain?variant=52455592427737"
+    }
+   ]
+  },
+  {
    "id": "beastlife__back-day-gym-socks-copy",
    "slug": "beastlife-back-day-gym-socks-copy",
    "store": "beastlife",
@@ -3607,7 +3630,7 @@
      "price": 2199,
      "compareAt": 2999,
      "pricePerKg": 4398,
-     "available": false,
+     "available": true,
      "url": "https://beastlife.in/products/pre-digested-hydrolyzed-pea-protein-lemon-lime-flavour-500g?variant=50513688625369"
     }
    ]
@@ -9494,7 +9517,7 @@
      "price": 1199,
      "compareAt": 1199,
      "pricePerKg": null,
-     "available": true,
+     "available": false,
      "url": "https://beastlife.in/products/pro-whey-protein-rich-chocolate-travel-pack-5x35g-sachets?variant=46338883715289"
     }
    ]
@@ -11039,7 +11062,7 @@
      "price": 1649,
      "compareAt": 2499,
      "pricePerKg": 16490,
-     "available": true,
+     "available": false,
      "url": "https://rippedupnutrition.com/products/nvrold-conquer-tee?variant=50299206402188"
     },
     {
